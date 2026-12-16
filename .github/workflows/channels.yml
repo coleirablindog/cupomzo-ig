@@ -1,0 +1,35 @@
+name: cupomzo channels (Telegram)
+on:
+  schedule:
+    - cron: "*/20 * * * *"   # every 20 min (UTC cron = same cadence in Fortaleza); channels.py exits outside 08:00-23:59 America/Fortaleza
+  workflow_dispatch:
+    inputs:
+      dry_run: { description: "true = build the 3 messages without sending", required: false, default: "false" }
+permissions: { contents: write }
+concurrency: { group: cupomzo-ig, cancel-in-progress: false }
+jobs:
+  channels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+      CHANNEL_DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }   # full history so pull --rebase always works
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pillow
+      - run: python channels.py
+      - name: commit channel state (dedup history)
+        if: always() && env.CHANNEL_DRY_RUN != 'true'
+        run: |
+          mkdir -p channels state
+          git config user.name "cupomzo-bot"; git config user.email "contato@cupomzo.com.br"
+          git add -A channels state
+          git commit -qm "channels batch" || true
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          git fetch -q origin main && git diff --quiet HEAD origin/main -- state channels || { echo "state not pushed"; exit 1; }
