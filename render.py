@@ -242,3 +242,30 @@ if __name__ == "__main__":
     elif a[0] == "offer": offer_card(next(p for p in offers.products(True) if p["id"] == a[1]), a[2])
     elif a[0] == "coupon": coupon_card(next(c for c in offers.coupons() if c["id"] == a[1]), a[2])
     elif a[0] == "promo": promo_card(int(a[1]), a[2])
+
+
+# ------------------------------------------------------------------ stories 9:16
+SW, SH, SAFE = 1080, 1920, 250
+def story_from(card_fn, item, out, top_text="OFERTA DO DIA", bottom_text=None):
+    """9:16 Story: the 4:5 card scaled into the middle safe zone (nothing in the top/bottom 250 px except background)."""
+    tmp = out + ".card.png"; card_fn(item, tmp)
+    card = Image.open(tmp).convert("RGB"); os.remove(tmp)
+    j = os.path.splitext(tmp)[0] + ".jpg"
+    if os.path.exists(j): os.remove(j)
+    img = Image.new("RGBA", (SW, SH), ORANGE); d = ImageDraw.Draw(img)
+    avail_h = SH - 2 * SAFE - 150
+    sc = min((SW - 2 * 60) / card.width, avail_h / card.height)
+    cw, ch = int(card.width * sc), int(card.height * sc)
+    card = card.resize((cw, ch), Image.LANCZOS)
+    y0 = SAFE + 90
+    center(d, SAFE + 10, top_text, F("ExtraBold", 54), WHITE, SW // 2)
+    mask = Image.new("L", (cw, ch), 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=36, fill=255)
+    img.paste(card, ((SW - cw) // 2, y0), mask)
+    if bottom_text:
+        f = F("ExtraBold", 44); w = tw(d, bottom_text, f) + 80; y = y0 + ch + 40
+        d.rounded_rectangle(((SW - w) / 2, y, (SW + w) / 2, y + 90), radius=45, fill=WHITE)
+        center(d, y + 20, bottom_text, f, ORANGE, SW // 2)
+    save(img, out); return out
+
+def offer_story(p, out, top_text="OFERTA DO DIA", bottom_text=None): return story_from(offer_card, p, out, top_text, bottom_text)
+def coupon_story(c, out): return story_from(coupon_card, c, out, "CUPOM DO DIA")

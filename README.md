@@ -20,3 +20,17 @@ Secrets: SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, ANTHROPIC_API_KEY, IG_USER_ID, 
 Variables: DRY_RUN (true), CLAUDE_MODEL, IG_HANDLE, IG_API (instagram | facebook).
 
 Local test: python3 pipeline.py --slot 09:00 [--date YYYY-MM-DD --state /tmp/s.json --outdir /tmp/out]
+
+## Stories
+- Automatic Stories (API, media_type=STORIES, 1080x1920, content kept inside the safe zone) at 10:30, 15:00 and 19:00, always a different product from that day's feed.
+- Link Stories: the 07:30 run writes stories_link/<date>/{1_1100,2_1600,3_2030}.jpg + manifest.json (image, link cupomzo.com.br/ir/<id>, suggested_time) for a separate job that schedules them with the link sticker in Meta Business Suite.
+- The same-day no-repeat rule covers feed + both kinds of Stories.
+
+## Replies
+replies.py (replies.yml, every 20 min): Claude replies to new comments and Directs in pt-BR, pointing to the link in bio. No promises about money/orders. Only sends when DRY_RUN=false; otherwise logs drafts to state/replies.json (DM content never logged).
+
+## Health
+status/status.json (public, no secrets): last run per job (post, replies, refresh_token), ok/fail, consecutive failures, outputs. A failure opens or updates a GitHub issue labelled "health". status/token.json: last token refresh + days left.
+
+## Install workflows
+The box's GitHub token has no "workflow" scope, so the files are in ci-workflows/. Move them to .github/workflows/ (web UI or a token with workflow scope).

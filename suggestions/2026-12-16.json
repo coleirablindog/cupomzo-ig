@@ -718,5 +718,765 @@
   "kind": "mais_vendidos",
   "category": "pet-products",
   "url": "https://www.amazon.com.br/dp/B08BT54MVK"
+ },
+ "B07DTN9W36": {
+  "store": "amazon",
+  "external_id": "B07DTN9W36",
+  "rank": 1,
+  "title": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
+  "live_price": 52.98,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B07DTN9W36"
+ },
+ "B09BDJ5V5D": {
+  "store": "amazon",
+  "external_id": "B09BDJ5V5D",
+  "rank": 6,
+  "title": "Vitafor - Omegafor Plus - 240 Cápsulas | Pureza e qualidade premium | Fonte de ácidos graxos essenciais | Saúde cardiovascular | Suplementação diária",
+  "live_price": 213.99,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B09BDJ5V5D"
+ },
+ "B08XMB1XFJ": {
+  "store": "amazon",
+  "external_id": "B08XMB1XFJ",
+  "rank": 8,
+  "title": "Omo Sabão Líquido Puro Cuidado 5L - Tampa pode Variar",
+  "live_price": 57.73,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B08XMB1XFJ"
+ },
+ "B097NRKZYH": {
+  "store": "amazon",
+  "external_id": "B097NRKZYH",
+  "rank": 9,
+  "title": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
+  "live_price": 25.19,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B097NRKZYH"
+ },
+ "B07D5LZZCC": {
+  "store": "amazon",
+  "external_id": "B07D5LZZCC",
+  "rank": 10,
+  "title": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
+  "live_price": 43.99,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B07D5LZZCC"
+ },
+ "B0BL5CSRBM": {
+  "store": "amazon",
+  "external_id": "B0BL5CSRBM",
+  "rank": 11,
+  "title": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
+  "live_price": 68.9,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B0BL5CSRBM"
+ },
+ "B07DTNP5GX": {
+  "store": "amazon",
+  "external_id": "B07DTNP5GX",
+  "rank": 12,
+  "title": "Gel Higienizante 70% Classic 500Ml, GIOVANNA BABY, Rosa | Mãos higienizadas com álcool 70%",
+  "live_price": 15.0,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B07DTNP5GX"
+ },
+ "B08DZ8WLZ7": {
+  "store": "amazon",
+  "external_id": "B08DZ8WLZ7",
+  "rank": 13,
+  "title": "Papel Higiênico Neve Folha Tripla Leve 32 Pague 28 20 Metros",
+  "live_price": 73.99,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B08DZ8WLZ7"
+ },
+ "B07DTLS9M7": {
+  "store": "amazon",
+  "external_id": "B07DTLS9M7",
+  "rank": 14,
+  "title": "Comfort Amaciante Concentrado Frescor Intenso 1 L",
+  "live_price": 17.99,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B07DTLS9M7"
+ },
+ "B0CDNJ3S3D": {
+  "store": "amazon",
+  "external_id": "B0CDNJ3S3D",
+  "rank": 15,
+  "title": "Creatina Pura, 1kg, Dark Lab, Refil, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certificado de 100% de pureza, 3g por dose.",
+  "live_price": 69.9,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B0CDNJ3S3D"
+ },
+ "B07L5WFHXW": {
+  "store": "amazon",
+  "external_id": "B07L5WFHXW",
+  "rank": 16,
+  "title": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
+  "live_price": 39.0,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B07L5WFHXW"
+ },
+ "B0B94SLNXK": {
+  "store": "amazon",
+  "external_id": "B0B94SLNXK",
+  "rank": 17,
+  "title": "Brilhante Limpeza Total - Sabão Em Pó 2 2Kg",
+  "live_price": 18.99,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B0B94SLNXK"
+ },
+ "B0CMXQGND5": {
+  "store": "amazon",
+  "external_id": "B0CMXQGND5",
+  "rank": 18,
+  "title": "Whey Protein Concentrado Pote (900g), Chocolate Branco, Dux Human Health",
+  "live_price": 220.0,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B0CMXQGND5"
+ },
+ "B09CFXT6ZQ": {
+  "store": "amazon",
+  "external_id": "B09CFXT6ZQ",
+  "rank": 19,
+  "title": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
+  "live_price": 10.59,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B09CFXT6ZQ"
+ },
+ "B08BGQY8RN": {
+  "store": "amazon",
+  "external_id": "B08BGQY8RN",
+  "rank": 20,
+  "title": "Colgate Total Antitártaro Creme Dental com Flúor, 3 x 90 g | Prevenção Eficaz do Acúmulo de Tártaro e Cáries",
+  "live_price": 22.32,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B08BGQY8RN"
+ },
+ "B07DKJSCBQ": {
+  "store": "amazon",
+  "external_id": "B07DKJSCBQ",
+  "rank": 21,
+  "title": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
+  "live_price": 13.94,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B07DKJSCBQ"
+ },
+ "B07GM8DW4W": {
+  "store": "amazon",
+  "external_id": "B07GM8DW4W",
+  "rank": 22,
+  "title": "Absorvente Noturno com Abas Sempre Livre, Cobertura Suave, 32 Unidades | Cobertura Seca, Com Abas, Neutralizador de Odor",
+  "live_price": 17.52,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B07GM8DW4W"
+ },
+ "B0BHL6FKYY": {
+  "store": "amazon",
+  "external_id": "B0BHL6FKYY",
+  "rank": 23,
+  "title": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resistência, Suplementos Naturais - DUX HUMAN HEALTH",
+  "live_price": 25.45,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B0BHL6FKYY"
+ },
+ "B07HZL4D72": {
+  "store": "amazon",
+  "external_id": "B07HZL4D72",
+  "rank": 24,
+  "title": "Ypê Amaciante Tradicional Ultra Aconchego 5L (Embalagem pode variar)",
+  "live_price": 25.45,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B07HZL4D72"
+ },
+ "B07DPFLY6B": {
+  "store": "amazon",
+  "external_id": "B07DPFLY6B",
+  "rank": 25,
+  "title": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
+  "live_price": 12.99,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B07DPFLY6B"
+ },
+ "B07DVJC66X": {
+  "store": "amazon",
+  "external_id": "B07DVJC66X",
+  "rank": 26,
+  "title": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
+  "live_price": 40.0,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B07DVJC66X"
+ },
+ "B07939CW22": {
+  "store": "amazon",
+  "external_id": "B07939CW22",
+  "rank": 27,
+  "title": "Ômega 3 EPA DHA 1g (120 Caps), VitaFor | Fonte de Ômega 3 TG Certificado IFOS",
+  "live_price": 84.45,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B07939CW22"
+ },
+ "B0C6R7MPBB": {
+  "store": "amazon",
+  "external_id": "B0C6R7MPBB",
+  "rank": 28,
+  "title": "Personal Papel Higiênico Vip Folha Tripla, 24 Rolos De 20M",
+  "live_price": 40.26,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B0C6R7MPBB"
+ },
+ "B08T6JZC6D": {
+  "store": "amazon",
+  "external_id": "B08T6JZC6D",
+  "rank": 29,
+  "title": "Repelente para Bebê SBP Baby Loção Corporal com Icaridina 100ml",
+  "live_price": 25.56,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B08T6JZC6D"
+ },
+ "B09GV1QKT6": {
+  "store": "amazon",
+  "external_id": "B09GV1QKT6",
+  "rank": 30,
+  "title": "Ola Bebê Sabão Líquido para Roupas Finas e Delicadas, 3,8 L | Hipoalergênico e Cuidado Especial para Roupas de Bebê",
+  "live_price": 49.86,
+  "kind": "mais_vendidos",
+  "category": "hpc",
+  "url": "https://www.amazon.com.br/dp/B09GV1QKT6"
+ },
+ "B0BTYCRJSS": {
+  "store": "amazon",
+  "external_id": "B0BTYCRJSS",
+  "rank": 6,
+  "title": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Resistência à Água TWS, Personalização de Som via App para Academia, IPX5",
+  "live_price": 120.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0BTYCRJSS"
+ },
+ "B0DVMZVMYQ": {
+  "store": "amazon",
+  "external_id": "B0DVMZVMYQ",
+  "rank": 7,
+  "title": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAT1109WT/00, Bluetooth, Com Microfone, Até 24 horas de bateria, Branco",
+  "live_price": 99.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0DVMZVMYQ"
+ },
+ "B0D8V3QLDD": {
+  "store": "amazon",
+  "external_id": "B0D8V3QLDD",
+  "rank": 8,
+  "title": "Filtro de Linha CLAMPER iCLAMPER Energia 5, 5 Tomadas, Proteção Contra Surtos Elétricos, 10A, Bivolt, Cabo 1m, Transparente",
+  "live_price": 74.25,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0D8V3QLDD"
+ },
+ "B0DVK166SV": {
+  "store": "amazon",
+  "external_id": "B0DVK166SV",
+  "rank": 9,
+  "title": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração simples e Acesso Antecipado à Alexa+",
+  "live_price": 269.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0DVK166SV"
+ },
+ "B0DXR7GNWJ": {
+  "store": "amazon",
+  "external_id": "B0DXR7GNWJ",
+  "rank": 10,
+  "title": "Apple iPhone 16e de 128 GB — Preto",
+  "live_price": 3299.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0DXR7GNWJ"
+ },
+ "B0FPYV6K68": {
+  "store": "amazon",
+  "external_id": "B0FPYV6K68",
+  "rank": 11,
+  "title": "Celular Samsung Galaxy A17, 128GB, 4GB, 50MP Tela 6.7\", IP54 - Preto",
+  "live_price": 1199.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0FPYV6K68"
+ },
+ "B0CP6CR795": {
+  "store": "amazon",
+  "external_id": "B0CP6CR795",
+  "rank": 12,
+  "title": "Apple iPhone 15 (128 GB) — Azul",
+  "live_price": 3799.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0CP6CR795"
+ },
+ "B0GM1LSHQF": {
+  "store": "amazon",
+  "external_id": "B0GM1LSHQF",
+  "rank": 13,
+  "title": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto | Até 76h de Bateria, Drivers de 33 mm, JBL Pure Bass, Carga Rápida, 2 Microfones",
+  "live_price": 189.9,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0GM1LSHQF"
+ },
+ "B0754KMGFN": {
+  "store": "amazon",
+  "external_id": "B0754KMGFN",
+  "rank": 14,
+  "title": "Pilha recarregável AAA 1000mAh Elgin com 4 unidades Palito",
+  "live_price": 26.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0754KMGFN"
+ },
+ "B0GQW2J4SK": {
+  "store": "amazon",
+  "external_id": "B0GQW2J4SK",
+  "rank": 15,
+  "title": "Apple iPhone 17 de 256 GB — Preto",
+  "live_price": 6221.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0GQW2J4SK"
+ },
+ "B0GVTB7BGQ": {
+  "store": "amazon",
+  "external_id": "B0GVTB7BGQ",
+  "rank": 16,
+  "title": "Celular Samsung Galaxy A57 5G 256GB, 8GB RAM, Câmera Tripla de até 50MP, Selfie de 12MP, Tela Super AMOLED 6.7\", NFC, Recursos AI, IP68, Até 6 Atualizações de Android e Segurança (Lilás)",
+  "live_price": 2776.67,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0GVTB7BGQ"
+ },
+ "B0BSVN58JW": {
+  "store": "amazon",
+  "external_id": "B0BSVN58JW",
+  "rank": 17,
+  "title": "Pilha Alcalina AAA com 16 Unidades, Elgin, Alcalina, 1.5V",
+  "live_price": 30.32,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0BSVN58JW"
+ },
+ "B09B2TSNNN": {
+  "store": "amazon",
+  "external_id": "B09B2TSNNN",
+  "rank": 18,
+  "title": "Echo Show 5 (Geração mais recente) | Smart display com Alexa, graves 2x mais potentes e som mais nítido | Cor Preta, com Acesso Antecipado à Alexa+",
+  "live_price": 629.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B09B2TSNNN"
+ },
+ "B09MSQGXFR": {
+  "store": "amazon",
+  "external_id": "B09MSQGXFR",
+  "rank": 19,
+  "title": "Pilha Alcalina AAA com 8 Unidades, Elgin, Alcalina, 1.5V",
+  "live_price": 13.9,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B09MSQGXFR"
+ },
+ "B0FPJ52LSR": {
+  "store": "amazon",
+  "external_id": "B0FPJ52LSR",
+  "rank": 20,
+  "title": "Celular Samsung Galaxy A07 128GB, 4GB, Câm. 50MP, Tela 6.7\"- Preto",
+  "live_price": 899.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0FPJ52LSR"
+ },
+ "B0FF6FZF9Y": {
+  "store": "amazon",
+  "external_id": "B0FF6FZF9Y",
+  "rank": 21,
+  "title": "SMART TV SAMSUNG LED 32\" HD LS32H5000FGXZD 2025 PLATAFORMA TIZEN BIVOLT | 2025, Plataforma Tizen, Bivolt",
+  "live_price": 989.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0FF6FZF9Y"
+ },
+ "B0778VZYVV": {
+  "store": "amazon",
+  "external_id": "B0778VZYVV",
+  "rank": 22,
+  "title": "Duracell Pilha Alcalina AA Pequena Com 16 Unidades – Dura até 10x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
+  "live_price": 75.9,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0778VZYVV"
+ },
+ "B0DHWFBYVC": {
+  "store": "amazon",
+  "external_id": "B0DHWFBYVC",
+  "rank": 23,
+  "title": "Smartphone Motorola Moto g35 5G - 128GB 4GB RAM+8GB Ram Boost e Camera 50MP com AI NFC Tela 6.7\" com Superbrilho - Verde",
+  "live_price": 899.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0DHWFBYVC"
+ },
+ "B0DJFTJ6LX": {
+  "store": "amazon",
+  "external_id": "B0DJFTJ6LX",
+  "rank": 24,
+  "title": "Apple iPhone 16 (128 GB) – Preto",
+  "live_price": 4776.67,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0DJFTJ6LX"
+ },
+ "B0HCRPPXB1": {
+  "store": "amazon",
+  "external_id": "B0HCRPPXB1",
+  "rank": 25,
+  "title": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
+  "live_price": 2150.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0HCRPPXB1"
+ },
+ "B07JQKQ91F": {
+  "store": "amazon",
+  "external_id": "B07JQKQ91F",
+  "rank": 26,
+  "title": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cabo de 1,2 m, Plugue 3,5 mm",
+  "live_price": 40.94,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B07JQKQ91F"
+ },
+ "B07XLML2YS": {
+  "store": "amazon",
+  "external_id": "B07XLML2YS",
+  "rank": 28,
+  "title": "TP-Link Tapo C200, Camera de Segurança Wi-Fi 360º, 1080p Full HD, Visão Noturna, Audio de duas vias, Detecção de Movimentos, Trabalha com Alexa, 512G, Armazenamento na Nuvem",
+  "live_price": 179.9,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B07XLML2YS"
+ },
+ "B0H5F85BZC": {
+  "store": "amazon",
+  "external_id": "B0H5F85BZC",
+  "rank": 29,
+  "title": "Smart TV HD 32\" LG LB650 AI 2026",
+  "live_price": 999.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0H5F85BZC"
+ },
+ "B0FR5NSCF7": {
+  "store": "amazon",
+  "external_id": "B0FR5NSCF7",
+  "rank": 30,
+  "title": "Smartphone Motorola Moto g06-128GB 4GB RAM + 8GB Ram Boost e Camera 50MP com AI Bateria de 5200 mAh Tela 6.9\" - Azul Marinho",
+  "live_price": 887.0,
+  "kind": "mais_vendidos",
+  "category": "electronics",
+  "url": "https://www.amazon.com.br/dp/B0FR5NSCF7"
+ },
+ "B075X3NYJK": {
+  "store": "amazon",
+  "external_id": "B075X3NYJK",
+  "rank": 7,
+  "title": "Tramontina Conjunto 2 Tomadas 2P+T 20 A 250 V 4x2 Lux2 Branco",
+  "live_price": 13.35,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B075X3NYJK"
+ },
+ "B07CV2JXNH": {
+  "store": "amazon",
+  "external_id": "B07CV2JXNH",
+  "rank": 8,
+  "title": "WD-40 Fórmula Original - Produto Multiusos Aerossol 300ml, 200g - Desengripa, lubrifica e protege contra ferrugem",
+  "live_price": 36.2,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B07CV2JXNH"
+ },
+ "B07JN19LDF": {
+  "store": "amazon",
+  "external_id": "B07JN19LDF",
+  "rank": 9,
+  "title": "Force Line Extensão Elétrica Slim 3 Metros 3 Tomadas Tripolar Branca | Extensão de tomada com cabo PP, plugue de 3 pinos e capacidade total de 10A. Bivolt 127/220V. Inclui 1 unidade.",
+  "live_price": 23.86,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B07JN19LDF"
+ },
+ "B076X7J45G": {
+  "store": "amazon",
+  "external_id": "B076X7J45G",
+  "rank": 10,
+  "title": "Tramontina Extensão Múltipla 5 Tomadas 2P+T 10 A 250 V 3 m",
+  "live_price": 35.9,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B076X7J45G"
+ },
+ "B017KU45CG": {
+  "store": "amazon",
+  "external_id": "B017KU45CG",
+  "rank": 11,
+  "title": "SCOTCH 3M Fita de Empacotamento Transparente 45 mm x 45 m 4 Rolos | Resistente a Rupturas, Adesivo Hot Melt de Alta Aderência, Desenrolar Fácil e Suave, Uso Manual ou com Dispensador",
+  "live_price": 24.4,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B017KU45CG"
+ },
+ "B076BJ82Z6": {
+  "store": "amazon",
+  "external_id": "B076BJ82Z6",
+  "rank": 12,
+  "title": "SCOTCH 3M Fita Dupla-face Fixa Forte Transparente 12 mm x 2 m 1 Unidade | Transparente e Discreta, Suporta até 400 g por 15 cm, Fixação Permanente, Ambientes Internos, Substitui Pregos e Parafusos",
+  "live_price": 15.35,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B076BJ82Z6"
+ },
+ "B0GMYQN74L": {
+  "store": "amazon",
+  "external_id": "B0GMYQN74L",
+  "rank": 13,
+  "title": "Furadeira e Parafusadeira Sem Fio 48V com 2 Baterias Recarregáveis, Maleta e Kit de Acessórios, Controle de Torque, Velocidade Variável e LED – Uso Doméstico e Profissional",
+  "live_price": 100.0,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B0GMYQN74L"
+ },
+ "B0F61QC5SR": {
+  "store": "amazon",
+  "external_id": "B0F61QC5SR",
+  "rank": 14,
+  "title": "Luva Nitrilica Preta Premium | Sem Pó Antiderrapante | 100 Unidades Descartável | P, M e G",
+  "live_price": 34.88,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B0F61QC5SR"
+ },
+ "B0GK9Z757L": {
+  "store": "amazon",
+  "external_id": "B0GK9Z757L",
+  "rank": 15,
+  "title": "Kit 2 Câmeras Segurança IP Lâmpada WiFi Full HD 1080p com Visão Noturna Infravermelho 1080P Bivolt, Detecção de Movimento, Áudio Bidirecional, Prova D'água Giratória (2)",
+  "live_price": 104.99,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B0GK9Z757L"
+ },
+ "B0GFP98GKF": {
+  "store": "amazon",
+  "external_id": "B0GFP98GKF",
+  "rank": 16,
+  "title": "Tomada Inteligente Wi Fi Bivolt Smart Plug Com Monitor De Consumo Compatível Com Alexa Google Home App Tuya Smart Life Automação Residencial Linha A Premium",
+  "live_price": 44.9,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B0GFP98GKF"
+ },
+ "B07GH8YBGB": {
+  "store": "amazon",
+  "external_id": "B07GH8YBGB",
+  "rank": 17,
+  "title": "Vonder, Fita Crepe 24 Mm X 50 M.",
+  "live_price": 8.36,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B07GH8YBGB"
+ },
+ "B078KL8GYF": {
+  "store": "amazon",
+  "external_id": "B078KL8GYF",
+  "rank": 18,
+  "title": "SCOTCH 3M Fita de Empacotamento Corta Fácil 45 mm x 40m 1 Rolo | Corte com as Mãos, Resistente a Rupturas, Adesivo Hot Melt com Adesão Progressiva, Desenrolar Fácil e Suave",
+  "live_price": 11.1,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B078KL8GYF"
+ },
+ "B076HX4N2L": {
+  "store": "amazon",
+  "external_id": "B076HX4N2L",
+  "rank": 19,
+  "title": "Loctite Super Bonder Precisão, Cola Instantânea Universal, Transparente, 5g",
+  "live_price": 12.99,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B076HX4N2L"
+ },
+ "B0785W3BLR": {
+  "store": "amazon",
+  "external_id": "B0785W3BLR",
+  "rank": 20,
+  "title": "Resistência Acqua Ultra 220V 7800W 3065B, Lorenzetti, 7589117, Metal, Pequeno",
+  "live_price": 65.65,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B0785W3BLR"
+ },
+ "B075XFJ7JL": {
+  "store": "amazon",
+  "external_id": "B075XFJ7JL",
+  "rank": 21,
+  "title": "SCOTCH 3M Fita Isolante 33+ 19 mm x 20 m Preta 1 Unidade | Isolamento e identificação de fios, Suporta até 105 °C, Não desgruda e não resseca, Acompanha dilatação e contração",
+  "live_price": 32.9,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B075XFJ7JL"
+ },
+ "B0G2MDY695": {
+  "store": "amazon",
+  "external_id": "B0G2MDY695",
+  "rank": 22,
+  "title": "Campainha Sem Fio Com Bateria CIB 101S Preta Intelbras",
+  "live_price": 69.9,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B0G2MDY695"
+ },
+ "B076X58SD9": {
+  "store": "amazon",
+  "external_id": "B076X58SD9",
+  "rank": 23,
+  "title": "Tramontina Extensão Múltipla 3 Tomadas 2P+T 10 A 250 V 5 m",
+  "live_price": 49.9,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B076X58SD9"
+ },
+ "B0GXMT5LW9": {
+  "store": "amazon",
+  "external_id": "B0GXMT5LW9",
+  "rank": 24,
+  "title": "Fita Nano Dupla Face Transparente Extra Forte – Reutilizável, Lavável, Alta Fixação, Sem Resíduos, Fita Adesiva Multiuso para Parede, Vidro, Decoração e Organização (3 Metros)",
+  "live_price": 11.69,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B0GXMT5LW9"
+ },
+ "B0FW81NYQ9": {
+  "store": "amazon",
+  "external_id": "B0FW81NYQ9",
+  "rank": 25,
+  "title": "Adaptador de Tomada T Articulado – 10A e 20A – Até 250V – Bivolt 110V/220V – T - Plugue Benjamin Premium – Articulado e Seguro -Adaptador Flexível para Esconder Atrás do Móvel",
+  "live_price": 17.97,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B0FW81NYQ9"
+ },
+ "B078FGJ8XN": {
+  "store": "amazon",
+  "external_id": "B078FGJ8XN",
+  "rank": 26,
+  "title": "Tramontina Caixa de Sobrepor com 2 Tomadas 2P+T 20 A 250 V - LizFlex",
+  "live_price": 21.4,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B078FGJ8XN"
+ },
+ "B0GXBQW3DP": {
+  "store": "amazon",
+  "external_id": "B0GXBQW3DP",
+  "rank": 27,
+  "title": "Fechadura Inteligente de Embutir Intelbras MFR 3000 V",
+  "live_price": 514.09,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B0GXBQW3DP"
+ },
+ "B0777S9WRF": {
+  "store": "amazon",
+  "external_id": "B0777S9WRF",
+  "rank": 28,
+  "title": "Adaptador Para Tomada Pino Multiplicador Tripolar Branco, Force Line, 0180100004",
+  "live_price": 10.96,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B0777S9WRF"
+ },
+ "B07X82SVST": {
+  "store": "amazon",
+  "external_id": "B07X82SVST",
+  "rank": 29,
+  "title": "Sparta Espatula/Betumadeira De Aco Inoxidavel Lisa 1.1/2 Pol. - 40",
+  "live_price": 2.68,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B07X82SVST"
+ },
+ "B076BBQRRQ": {
+  "store": "amazon",
+  "external_id": "B076BBQRRQ",
+  "rank": 30,
+  "title": "Electrolux Aspirador Água e Pó Compacto AWD01 1400W Função Sopro 220V | Capacidade total 18L aspira sólidos líquidos protetor térmico alcance de 5,9m rodas 360° filtragem acessórios inclusos",
+  "live_price": 209.9,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B076BBQRRQ"
+ },
+ "B07RK4HST7": {
+  "store": "amazon",
+  "external_id": "B07RK4HST7",
+  "rank": 4,
+  "title": "CeraVe, Loção Hidratante Corporal, com textura Fluida e Ácido Hialurônico",
+  "live_price": 88.33,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B07RK4HST7"
+ },
+ "B079VW5KT6": {
+  "store": "amazon",
+  "external_id": "B079VW5KT6",
+  "rank": 5,
+  "title": "EUCERIN Protetor Solar Facial Oil Control FPS60 50ml, Antioleosidade, Rosto, Proteção UVA, UVB e Luz Visível",
+  "live_price": 79.9,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B079VW5KT6"
+ },
+ "B07DBS1RV9": {
+  "store": "amazon",
+  "external_id": "B07DBS1RV9",
+  "rank": 6,
+  "title": "KIKO MILANO, 3D Hydra Lipgloss, Gloss Hidratante Para Os Lábios, Com Efeito 3D, Fórmula Com Extrato de Bidens",
+  "live_price": 109.9,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B07DBS1RV9"
  }
 }

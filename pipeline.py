@@ -10,6 +10,8 @@ import offers, render, captions, trends
 TZ = datetime.timezone(datetime.timedelta(hours=-3))  # America/Fortaleza, no DST
 SCHEDULE = [("07:30", "offer"), ("09:00", "coupon"), ("10:30", "offer"), ("12:00", "offer"), ("13:30", "promo"),
             ("15:00", "coupon"), ("17:00", "offer"), ("19:00", "offer"), ("21:00", "offer")]
+STORY_SLOTS = {"10:30", "15:00", "19:00"}          # extra automatic Story (API, media_type=STORIES) at these runs
+LINK_STORY_SLOT, LINK_STORY_TIMES = "07:30", ["11:00", "16:00", "20:30"]  # daily batch for manual link-sticker Stories
 MODEL = os.environ.get("CLAUDE_MODEL") or "claude-haiku-4-5-20251001"
 IG_HANDLE = os.environ.get("IG_HANDLE") or "cupomzo"
 ALLOWED_HOSTS = ("amazon.com.br", "amzn.to", "mercadolivre.com.br", "mercadolibre.com", "meli.la", "shopee.com.br", "s.shopee.com.br", "shope.ee")
@@ -28,19 +30,23 @@ def toks(title):
 def jacc(a, b):
     a, b = set(a), set(b); return len(a & b) / max(1, len(a | b))
 
+PRODUCT_TYPES = {"offer", "story", "story_link"}
 def is_repeat(item, kind, hist, today, days=7):
-    """Hard rule: never the same product on the same day (id / store item id / similar normalized title, any store).
-    Default: no repeat within 'days' days."""
+    """Hard rule: never the same product on the same day, across feed + auto Stories + link Stories
+    (site id / store item id / coupon code / similar normalized title, any store). Default: no repeat within 'days' days."""
     tk = toks(item.get("title")); ext = item.get("external_id"); code = (item.get("code") or "").strip().upper()
     for h in hist:
-        d = datetime.date.fromisoformat(h["date"]); age = (datetime.date.fromisoformat(today) - d).days
+        age = (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(h["date"])).days
         if age < 0 or age >= max(days, 1): continue
-        if h["type"] != kind and not (kind == "offer" and h["type"] == "offer"): 
-            if kind in ("offer",) or h["type"] in ("offer",): continue
+        if (kind in PRODUCT_TYPES) != (h["type"] in PRODUCT_TYPES) or h["type"] == "promo": continue
         same = h.get("id") == item.get("id") or (ext and h.get("external_id") == ext) or \
                (code and h.get("code") == code) or (tk and jacc(tk, h.get("tokens", [])) >= SAME_TITLE_JACCARD)
         if same: return f"repeat ({'same day' if age == 0 else f'{age}d ago'}): {h.get('title','')[:50]}"
     return None
+
+def record(hist, today, slot, kind, item, dry):
+    hist.append({"date": today, "slot": slot, "type": kind, "id": item.get("id"), "store": item.get("store"), "external_id": item.get("external_id"),
+                 "code": (item.get("code") or "").strip().upper() or None, "title": item.get("title"), "tokens": toks(item.get("title")), "dry_run": dry})
 
 # ---------------------------------------------------------------- live checks
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -95,6 +101,26 @@ def score_coupon(c, now):
     sc = 4.0 * pct + 0.8 * min(val, 200) + (25 if c.get("code") else 0)
     if c.get("hours_left") is not None and c["hours_left"] < 48: sc += 15
     return sc, None
+
+def eligible_offers(P, sig, hist, today, n=8, last_store=None, exclude=()):
+    pool = []
+    for p in P:
+        if p["id"] in exclude: continue
+        sc, why = score_product(p, sig)
+        if sc is None or is_repeat(p, "offer", hist, today): continue
+        p["score"] = round(sc, 1); pool.append(p)
+    pool.sort(key=lambda p: -p["score"])
+    # soft store rotation: only when another store has a deal at least 70% as strong (deal size wins)
+    if last_store and pool and pool[0]["store"] == last_store:
+        alt = next((p for p in pool if p["store"] != last_store), None)
+        if alt and alt["score"] >= 0.7 * pool[0]["score"]: pool.remove(alt); pool.insert(0, alt)
+    cands = []
+    for p in pool:
+        if len(cands) >= n: break
+        ok, why = check_ir(p["site_link"])
+        if not ok or not check_img(p["site_image"]): L("skip (link/photo)", p["title"][:40], why); continue
+        cands.append(p)
+    return cands
 
 # ---------------------------------------------------------------- Claude
 def claude(system, user, max_tokens=900):
@@ -172,7 +198,7 @@ def main():
     kind = dict(SCHEDULE)[slot]
     dry = (os.environ.get("DRY_RUN", "true").lower() != "false")
     hist = json.load(open(a.state)) if os.path.exists(a.state) else []
-    if any(h["date"] == today and h["slot"] == slot for h in hist): L("slot already done", today, slot); return
+    if any(h["date"] == today and h["slot"] == slot and h["type"] not in ("story", "story_link") for h in hist): L("slot already done", today, slot); return
     recent = [{"slot": h["slot"], "type": h["type"], "store": h.get("store"), "title": h.get("title", "")[:60]} for h in hist if h["date"] == today]
     L(f"run {today} {slot} kind={kind} dry_run={dry} model={MODEL}")
 
@@ -189,22 +215,7 @@ def main():
     last_store = next((h.get("store") for h in reversed(hist) if h["date"] == today and h.get("store")), None)
     item = None; caption = None; tags = []; meta = {}
     if kind == "offer":
-        pool = []
-        for p in P:
-            sc, why = score_product(p, sig)
-            if sc is None: continue
-            rep = is_repeat(p, "offer", hist, today)
-            if rep: continue
-            p["score"] = round(sc, 1); pool.append(p)
-        pool.sort(key=lambda p: -p["score"])
-        if last_store and any(p["store"] != last_store for p in pool[:15]):
-            pool = [p for p in pool if p["store"] != last_store] + [p for p in pool if p["store"] == last_store]
-        cands = []
-        for p in pool:
-            if len(cands) >= 8: break
-            ok, why = check_ir(p["site_link"])
-            if not ok or not check_img(p["site_image"]): L("skip (link/photo)", p["title"][:40], why); continue
-            cands.append(p)
+        cands = eligible_offers(P, sig, hist, today, 8, last_store)
         if not cands: raise SystemExit("no eligible offer")
         brief = [{"id": p["id"], "loja": render.STORE[p["store"]][0], "titulo": p["title"][:120], "preco": p["price"], "preco_antigo": p.get("old_price") if p.get("discount_pct") else None,
                   "desconto_pct": p.get("discount_pct"), "economia_brl": p.get("savings"), "categoria": p.get("category"), "trend": p.get("trend"), "score": p["score"]} for p in cands]
@@ -221,7 +232,9 @@ def main():
             if sc is None or is_repeat(c, "coupon", hist, today): continue
             c["score"] = round(sc, 1); pool.append(c)
         pool.sort(key=lambda c: -c["score"])
-        if last_store: pool = [c for c in pool if c["store"] != last_store] + [c for c in pool if c["store"] == last_store]
+        if last_store and pool and pool[0]["store"] == last_store:
+            alt = next((c for c in pool if c["store"] != last_store), None)
+            if alt and alt["score"] >= 0.7 * pool[0]["score"]: pool.remove(alt); pool.insert(0, alt)
         cands = [c for c in pool[:12] if check_ir(c["site_link"])[0]][:8]
         if not cands: raise SystemExit("no eligible coupon")
         brief = [{"id": c["id"], "loja": render.STORE[c["store"]][0], "titulo": c["title"], "desconto": c.get("discount_text"), "codigo": c.get("code") or "automático (ativar na loja)",
@@ -257,10 +270,40 @@ def main():
             "item": {k: item.get(k) for k in ("id", "store", "external_id", "title", "price", "old_price", "discount_pct", "savings", "trend", "score", "code", "discount_text", "expires_at")},
             "claude_usage": meta, "log": log[-40:], "status": "dry_run" if dry else "pending_publish"}
     json.dump(post, open(base + ".json", "w"), ensure_ascii=False, indent=1)
-    hist.append({"date": today, "slot": slot, "type": kind, "id": item.get("id"), "store": item.get("store"), "external_id": item.get("external_id"),
-                 "code": (item.get("code") or "").strip().upper() or None, "title": item.get("title"), "tokens": toks(item.get("title")), "dry_run": dry})
+    record(hist, today, slot, kind, item, dry); outputs = [os.path.relpath(base + ".json", HERE)]
+
+    # ---- automatic Story (different product than anything posted today)
+    if slot in STORY_SLOTS:
+        sc = eligible_offers(P, sig, hist, today, 1, item.get("store"))
+        if sc:
+            st = sc[0]; sb = os.path.join(d, f"{slot.replace(':','')}_story")
+            render.offer_story(st, sb + ".png", "OFERTA DO DIA"); os.remove(sb + ".png")
+            srel = os.path.relpath(sb + ".jpg", HERE)
+            json.dump({"date": today, "slot": slot, "type": "story", "media_type": "STORIES", "dry_run": dry, "image": srel,
+                       "image_url": f"https://raw.githubusercontent.com/{repo}/main/{srel}", "caption": "",
+                       "item": {k: st.get(k) for k in ("id", "store", "external_id", "title", "price", "old_price", "discount_pct", "savings", "trend", "score")},
+                       "status": "dry_run" if dry else "pending_publish"}, open(sb + ".json", "w"), ensure_ascii=False, indent=1)
+            record(hist, today, slot, "story", st, dry); outputs.append(os.path.relpath(sb + ".json", HERE))
+        else: L("no eligible product for story")
+
+    # ---- daily link-sticker Stories batch (scheduled with the link sticker in Meta Business Suite by a separate job)
+    if slot == LINK_STORY_SLOT:
+        ld = os.path.join(os.environ.get("LINK_STORIES_DIR") or os.path.join(HERE, "stories_link"), today); os.makedirs(ld, exist_ok=True)
+        man = []
+        for i, t in enumerate(LINK_STORY_TIMES):
+            sc = eligible_offers(P, sig, hist, today, 1, man[-1]["store"] if man else item.get("store"))
+            if not sc: break
+            st = sc[0]; fb = os.path.join(ld, f"{i+1}_{t.replace(':','')}")
+            render.offer_story(st, fb + ".png", "OFERTA RELÂMPAGO", "Toque no link e aproveite"); os.remove(fb + ".png")
+            man.append({"image": os.path.basename(fb + ".jpg"), "link": st["site_link"], "suggested_time": f"{today}T{t}:00-03:00",
+                        "store": st["store"], "title": st["title"], "price": st.get("price"), "old_price": st.get("old_price") if st.get("discount_pct") else None,
+                        "discount_pct": st.get("discount_pct"), "link_sticker_text": "Ver oferta"})
+            record(hist, today, slot, "story_link", st, dry)
+        json.dump({"date": today, "note": "link = cupomzo.com.br/ir/<id> (redirects to the store)", "stories": man},
+                  open(os.path.join(ld, "manifest.json"), "w"), ensure_ascii=False, indent=1)
+
     hist = [h for h in hist if (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(h["date"])).days < 30]
     os.makedirs(os.path.dirname(a.state), exist_ok=True); json.dump(hist, open(a.state, "w"), ensure_ascii=False, indent=1)
-    print(os.path.relpath(base + ".json", HERE))
+    for o in outputs: print(o)
 
 if __name__ == "__main__": main()

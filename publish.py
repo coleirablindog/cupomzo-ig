@@ -22,6 +22,8 @@ def refresh():
     d = call("GET", "refresh_access_token", base="https://graph.instagram.com", grant_type="ig_refresh_token", access_token=token())
     new, days = d["access_token"], int(d.get("expires_in", 0)) // 86400
     print(f"token refreshed, expires in ~{days} days")
+    os.makedirs("status", exist_ok=True)
+    json.dump({"refreshed_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "expires_in_days": days}, open("status/token.json", "w"))
     if new != token():
         if os.environ.get("GH_PAT") and os.environ.get("GITHUB_REPOSITORY"):
             subprocess.run(["gh", "secret", "set", "IG_ACCESS_TOKEN", "-R", os.environ["GITHUB_REPOSITORY"]], input=new.encode(),
@@ -40,7 +42,10 @@ def publish(path):
             if urllib.request.urlopen(post["image_url"], timeout=20).status == 200: break
         except Exception: pass
         time.sleep(10)
-    c = call("POST", f"{uid}/media", image_url=post["image_url"], caption=post["caption"], access_token=tok)["id"]
+    if post.get("type") == "story":   # automatic Story: media_type=STORIES, no caption, no link sticker via API
+        c = call("POST", f"{uid}/media", image_url=post["image_url"], media_type="STORIES", access_token=tok)["id"]
+    else:
+        c = call("POST", f"{uid}/media", image_url=post["image_url"], caption=post["caption"], access_token=tok)["id"]
     for _ in range(24):
         st = call("GET", c, fields="status_code", access_token=tok).get("status_code")
         if st == "FINISHED": break
