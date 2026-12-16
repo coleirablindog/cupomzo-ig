@@ -84,9 +84,9 @@ def caption(p, lightning=None):
     title = esc(short_title(p.get("title")))
     lines = [store_tag(p.get("store"))]
     if lightning:
-        lines += ["<b>⚡ PROMOÇÃO RELÂMPAGO</b>", f"<b>{title}</b>", ""]
+        lines += ["", "<b>⚡ PROMOÇÃO RELÂMPAGO</b>", "", f"<b>{title}</b>", ""]
     else:
-        lines += [f"⚡ <b>{title}</b>", ""]
+        lines += ["", f"⚡ <b>{title}</b>", ""]
     if p.get("old_price") and p["old_price"] > p["price"]:
         price = f"💰 De <s>{brl(p['old_price'])}</s> por <b>{brl(p['price'])}</b>"
     else:
@@ -94,7 +94,7 @@ def caption(p, lightning=None):
     lines += [price]
     if lightning:
         lines.append(f"⏰ Termina em {lightning}")
-    lines += [f"🔗 {esc(post_link(p))}", "", "📣 Anúncio", "⚠️ Oferta por tempo limitado."]
+    lines += ["", f"🔗 {esc(post_link(p))}", "", "📣 Anúncio", "", "⚠️ Oferta por tempo limitado."]
     cap = "\n".join(lines)
     check_caption(cap)
     return cap
@@ -119,7 +119,7 @@ def coupon_scope(c):
 def coupon_caption(c):
     store = STORES.get(c["store"], c["store"])
     disc = (c.get("discount_text") or "").strip()
-    lines = [store_tag(c.get("store")), f"🔥 <b>Cupom {esc(store)} em {esc(coupon_scope(c))}</b>", "", f"🏷️ <b>{esc(disc)}</b>"]
+    lines = [store_tag(c.get("store")), "", f"🔥 <b>Cupom {esc(store)} em {esc(coupon_scope(c))}</b>", "", f"🏷️ <b>{esc(disc)}</b>"]
     if c.get("min_purchase_brl"):
         try: lines.append(f"🛒 Compra mínima: {brl(float(c['min_purchase_brl']))}")
         except Exception: pass
@@ -127,7 +127,7 @@ def coupon_caption(c):
         lines += ["", f"Cupom: <code>{esc(c['code'].strip())}</code>"]
     else:
         lines += ["", "Cupom aplicado na página da loja (ative antes de comprar)."]
-    lines += ["", f"Resgate aqui: {esc(c['site_link'])}", "", "📣 Anúncio", "⚠️ Oferta por tempo limitado."]
+    lines += ["", f"Resgate aqui: {esc(c['site_link'])}", "", "📣 Anúncio", "", "⚠️ Oferta por tempo limitado."]
     cap = "\n".join(lines)
     check_caption(cap)
     return cap

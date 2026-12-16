@@ -240,5 +240,131 @@
    "smartwatch"
   ],
   "telegram_message_id": 14
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "02:12",
+  "kind": "offer",
+  "id": "71883a05-4a47-4aa4-bd0b-70191e4e8291",
+  "store": "amazon",
+  "external_id": "B08R91NTHY",
+  "code": null,
+  "title": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
+  "tokens": [
+   "12l",
+   "220v",
+   "air",
+   "fritadeira",
+   "fryer",
+   "pfr2200p",
+   "philco",
+   "pt"
+  ],
+  "telegram_message_id": 15
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "02:12",
+  "kind": "offer",
+  "id": "a0cba3f4-a7a9-4ee4-89ec-14d67ec108ea",
+  "store": "mercadolivre",
+  "external_id": "MLB43514990",
+  "code": null,
+  "title": "Lixeira Inteligente Automática Redonda Recarregável USB‐C Sensor para Cozinha Banheiro Escritório",
+  "tokens": [
+   "automatica",
+   "banheiro",
+   "cozinha",
+   "escritorio",
+   "inteligente",
+   "lixeira",
+   "recarregavel",
+   "redonda",
+   "sensor",
+   "usbc"
+  ],
+  "telegram_message_id": 16
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "02:12",
+  "kind": "offer",
+  "id": "0ae8d959-32a3-45b7-b42d-ed3da6dd311c",
+  "store": "amazon",
+  "external_id": "B0CVCLGV1W",
+  "code": null,
+  "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+  "tokens": [
+   "display",
+   "fit3",
+   "galaxy",
+   "grafite",
+   "samsung",
+   "smartwatch"
+  ],
+  "telegram_message_id": 17
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "02:40",
+  "kind": "offer",
+  "id": "71883a05-4a47-4aa4-bd0b-70191e4e8291",
+  "store": "amazon",
+  "external_id": "B08R91NTHY",
+  "code": null,
+  "title": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
+  "tokens": [
+   "12l",
+   "220v",
+   "air",
+   "fritadeira",
+   "fryer",
+   "pfr2200p",
+   "philco",
+   "pt"
+  ],
+  "telegram_message_id": 18
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "02:40",
+  "kind": "offer",
+  "id": "a0cba3f4-a7a9-4ee4-89ec-14d67ec108ea",
+  "store": "mercadolivre",
+  "external_id": "MLB43514990",
+  "code": null,
+  "title": "Lixeira Inteligente Automática Redonda Recarregável USB‐C Sensor para Cozinha Banheiro Escritório",
+  "tokens": [
+   "automatica",
+   "banheiro",
+   "cozinha",
+   "escritorio",
+   "inteligente",
+   "lixeira",
+   "recarregavel",
+   "redonda",
+   "sensor",
+   "usbc"
+  ],
+  "telegram_message_id": 19
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "02:40",
+  "kind": "offer",
+  "id": "0ae8d959-32a3-45b7-b42d-ed3da6dd311c",
+  "store": "amazon",
+  "external_id": "B0CVCLGV1W",
+  "code": null,
+  "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+  "tokens": [
+   "display",
+   "fit3",
+   "galaxy",
+   "grafite",
+   "samsung",
+   "smartwatch"
+  ],
+  "telegram_message_id": 20
  }
 ]
