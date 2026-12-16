@@ -839,5 +839,65 @@
    "xbox"
   ],
   "telegram_message_id": 41
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "13:00",
+  "kind": "offer",
+  "id": "110fcb18-e149-4cf7-bb33-7083fa05c680",
+  "store": "mercadolivre",
+  "external_id": "MLB62829561",
+  "code": null,
+  "title": "Soundcore V40i Fones de Ouvido Bluetooth 5.4 Ganchos Ajustáveis 4 Níveis",
+  "tokens": [
+   "ajustaveis",
+   "bluetooth",
+   "fones",
+   "ganchos",
+   "niveis",
+   "ouvido",
+   "soundcore",
+   "v40i"
+  ],
+  "telegram_message_id": 42
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "13:00",
+  "kind": "offer",
+  "id": "4efe5d89-3142-4c3a-8ed4-ddd9cdca48b3",
+  "store": "amazon",
+  "external_id": "B0FFV49J9T",
+  "code": null,
+  "title": "Tênis de Corrida Puma Scendo Pro 2 Unissex",
+  "tokens": [
+   "corrida",
+   "pro",
+   "puma",
+   "scendo",
+   "tenis",
+   "unissex"
+  ],
+  "telegram_message_id": 43
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "13:00",
+  "kind": "coupon",
+  "id": "mercadolivre-maisofertas35",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "MAISOFERTAS35",
+  "title": "35% OFF em produtos selecionados com cupom Mercado Livre",
+  "tokens": [
+   "35",
+   "cupom",
+   "livre",
+   "mercado",
+   "off",
+   "produtos",
+   "selecionados"
+  ],
+  "telegram_message_id": 44
  }
 ]

@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-16",
+ "time": "13:00",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "110fcb18-e149-4cf7-bb33-7083fa05c680",
+   "external_id": "MLB62829561",
+   "code": null,
+   "title": "Soundcore V40i Fones de Ouvido Bluetooth 5.4 Ganchos Ajustáveis 4 Níveis",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Soundcore V40i Fones de Ouvido Bluetooth 5.4 Ganchos Ajustáveis 4!</b>\n\n💰 De <s>R$ 999,00</s> por <b>R$ 305,00</b>\n\n🔗 https://meli.la/1yMgWrE\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 42
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "4efe5d89-3142-4c3a-8ed4-ddd9cdca48b3",
+   "external_id": "B0FFV49J9T",
+   "code": null,
+   "title": "Tênis de Corrida Puma Scendo Pro 2 Unissex",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Tênis de Corrida Puma Scendo Pro 2 Unissex!</b>\n\n💰 De <s>R$ 699,99</s> por <b>R$ 313,49</b>\n\n🔗 https://cupomzo.com.br/r/MCKRU\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 43
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "mercadolivre",
+   "id": "mercadolivre-maisofertas35",
+   "external_id": null,
+   "code": "MAISOFERTAS35",
+   "title": "35% OFF em produtos selecionados com cupom Mercado Livre",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n🔥 <b>Cupom Mercado Livre em produtos selecionados</b>\n\n🏷️ <b>35% OFF</b>\n\nCupom: <code>MAISOFERTAS35</code>\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/mercadolivre-maisofertas35\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 44
+    }
+   }
+  }
+ ]
+}
