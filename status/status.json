@@ -1,0 +1,14 @@
+{
+ "post": {
+  "consecutive_failures": 1,
+  "last_run": "2026-12-15T23:04:59-03:00",
+  "last_result": "fail",
+  "detail": "run failed",
+  "dry_run": "false",
+  "run_url": "https://github.com/coleirablindog/cupomzo-ig/actions/runs/49698224983",
+  "last_outputs": [
+   "out/2026-12-15/0730_offer.json"
+  ]
+ },
+ "updated": "2026-12-15T23:04:59-03:00"
+}

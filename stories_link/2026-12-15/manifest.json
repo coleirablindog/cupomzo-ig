@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-15",
+ "note": "link = cupomzo.com.br/ir/<id> (redirects to the store)",
+ "stories": [
+  {
+   "image": "1_1100.jpg",
+   "link": "https://cupomzo.com.br/ir/9d41435c-5fc7-428b-9e9d-d8dac57999b5",
+   "suggested_time": "2026-12-15T11:00:00-03:00",
+   "store": "mercadolivre",
+   "title": "Drone E99pro Com Câmera Uhd Quadricóptero Controle Remoto Laranja",
+   "price": 195.6,
+   "old_price": 489.0,
+   "discount_pct": 60,
+   "link_sticker_text": "Ver oferta"
+  },
+  {
+   "image": "2_1600.jpg",
+   "link": "https://cupomzo.com.br/ir/0d8d940d-5ee0-4192-9c25-d4b5472acb84",
+   "suggested_time": "2026-12-15T16:00:00-03:00",
+   "store": "mercadolivre",
+   "title": "Secador de cabelo TaiffClássica Style prata",
+   "price": 317.95,
+   "old_price": 658.73,
+   "discount_pct": 52,
+   "link_sticker_text": "Ver oferta"
+  },
+  {
+   "image": "3_2030.jpg",
+   "link": "https://cupomzo.com.br/ir/b788370a-3e3d-412f-a622-4318fedfb67a",
+   "suggested_time": "2026-12-15T20:30:00-03:00",
+   "store": "mercadolivre",
+   "title": "Ventilador de Teto com Controle, 42\" e Luz LED para Ambientes Internos",
+   "price": 244.51,
+   "old_price": 499.0,
+   "discount_pct": 51,
+   "link_sticker_text": "Ver oferta"
+  }
+ ]
+}

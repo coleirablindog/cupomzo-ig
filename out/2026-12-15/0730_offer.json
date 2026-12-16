@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-15",
+ "slot": "07:30",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-15/0730_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-15/0730_offer.jpg",
+ "caption": "Kit colcha casal 3 peças por R$ 59,85! 🛏️ Boutis dupla face com porta travesseiro. Economia de R$ 128 nessa promoção. Link na bio cupomzo.com.br 💰 Preços e disponibilidade podem mudar a qualquer momento.\n\n#colcha #jogodecama #boutis #casaedecoracao #decoracaodecasa #promocao #achadinhos #cupomdedesconto #ofertas #mercadolivre #cupomzo #economize",
+ "item": {
+  "id": "b824ee7f-38f0-4f7d-ac48-100dc78e6c08",
+  "store": "mercadolivre",
+  "external_id": "MLB65809367",
+  "title": "Kit Cobre Leito Colcha Casal 3 Peças Boutis Lisas Dupla Face Porta Travesseiro Aba Americana Oslo Rosé",
+  "price": 59.85,
+  "old_price": 187.9,
+  "discount_pct": 68,
+  "savings": 128.05,
+  "trend": null,
+  "score": 336.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 1894,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 302,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-15 07:30 kind=offer dry_run=False model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/ captcha page",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/beauty",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/beauty captcha page",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/appliances",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/appliances",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 108 products with photo, 73 active coupons; amazon trending asins: 96",
+  "claude usage claude-haiku-4-5-20251001 1894 in 302 out"
+ ],
+ "status": "pending_publish"
+}

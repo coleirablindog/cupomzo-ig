@@ -1,0 +1,89 @@
+[
+ {
+  "date": "2026-12-15",
+  "slot": "07:30",
+  "type": "offer",
+  "id": "b824ee7f-38f0-4f7d-ac48-100dc78e6c08",
+  "store": "mercadolivre",
+  "external_id": "MLB65809367",
+  "code": null,
+  "title": "Kit Cobre Leito Colcha Casal 3 Peças Boutis Lisas Dupla Face Porta Travesseiro Aba Americana Oslo Rosé",
+  "tokens": [
+   "aba",
+   "americana",
+   "boutis",
+   "casal",
+   "cobre",
+   "colcha",
+   "dupla",
+   "face",
+   "leito",
+   "lisas",
+   "oslo",
+   "porta",
+   "rose",
+   "travesseiro"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "07:30",
+  "type": "story_link",
+  "id": "9d41435c-5fc7-428b-9e9d-d8dac57999b5",
+  "store": "mercadolivre",
+  "external_id": "MLB67886808",
+  "code": null,
+  "title": "Drone E99pro Com Câmera Uhd Quadricóptero Controle Remoto Laranja",
+  "tokens": [
+   "camera",
+   "controle",
+   "drone",
+   "e99pro",
+   "laranja",
+   "quadricoptero",
+   "remoto",
+   "uhd"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "07:30",
+  "type": "story_link",
+  "id": "0d8d940d-5ee0-4192-9c25-d4b5472acb84",
+  "store": "mercadolivre",
+  "external_id": "MLB26578444",
+  "code": null,
+  "title": "Secador de cabelo TaiffClássica Style prata",
+  "tokens": [
+   "cabelo",
+   "prata",
+   "secador",
+   "style",
+   "taiffclassica"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "07:30",
+  "type": "story_link",
+  "id": "b788370a-3e3d-412f-a622-4318fedfb67a",
+  "store": "mercadolivre",
+  "external_id": "MLB67490678",
+  "code": null,
+  "title": "Ventilador de Teto com Controle, 42\" e Luz LED para Ambientes Internos",
+  "tokens": [
+   "42",
+   "ambientes",
+   "controle",
+   "internos",
+   "led",
+   "luz",
+   "teto",
+   "ventilador"
+  ],
+  "dry_run": false
+ }
+]
