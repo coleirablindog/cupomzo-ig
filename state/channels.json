@@ -963,5 +963,86 @@
    "tela"
   ],
   "telegram_message_id": 47
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "13:40",
+  "kind": "offer",
+  "id": "2a2def0e-0753-4d60-909e-f6fa42336077",
+  "store": "mercadolivre",
+  "external_id": "MLB81498028",
+  "code": null,
+  "title": "Fone de Ouvido com Tradução Simultânea por IA MONOISE P-G2 Pro Sem Fio Open Ear para Corrida Bluetooth 6.0 4…",
+  "tokens": [
+   "bluetooth",
+   "corrida",
+   "ear",
+   "fio",
+   "fone",
+   "g2",
+   "ia",
+   "monoise",
+   "open",
+   "ouvido",
+   "pro",
+   "sem",
+   "simultanea",
+   "traducao"
+  ],
+  "telegram_message_id": 48
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "13:40",
+  "kind": "offer",
+  "id": "f1c0dea7-97a2-4fc9-943a-b3529a5d1488",
+  "store": "shopee",
+  "external_id": "1624177702.50467882199",
+  "code": null,
+  "title": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m 2,7m e 3m 2.500 galhos Premium e Tradicional",
+  "tokens": [
+   "1m",
+   "3m",
+   "4m",
+   "500",
+   "5m",
+   "7m",
+   "8m",
+   "arvore",
+   "galhos",
+   "natal",
+   "pinheiro",
+   "premium",
+   "tradicional"
+  ],
+  "telegram_message_id": 49
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "13:40",
+  "kind": "offer",
+  "id": "59112b2b-79ec-4743-9145-85803b8b8115",
+  "store": "mercadolivre",
+  "external_id": "MLB74279776",
+  "code": null,
+  "title": "Fone De Ouvido Headset Gamer Sem Fio Olafvi Captain 700 Pro Branco Bluetooth Microfone Pc Videogame",
+  "tokens": [
+   "700",
+   "bluetooth",
+   "branco",
+   "captain",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "microfone",
+   "olafvi",
+   "ouvido",
+   "pc",
+   "pro",
+   "sem",
+   "videogame"
+  ],
+  "telegram_message_id": 50
  }
 ]
