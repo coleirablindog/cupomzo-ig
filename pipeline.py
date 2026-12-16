@@ -191,6 +191,7 @@ def main():
     ap.add_argument("--state", default=os.path.join(HERE, "state", "posted.json")); ap.add_argument("--outdir", default=os.path.join(HERE, "out"))
     a = ap.parse_args()
     now = datetime.datetime.now(TZ)
+    for _d in ("status", "stories_link", "suggestions", "out", "state"): os.makedirs(os.path.join(HERE, _d), exist_ok=True)  # ensure output dirs exist
     today = a.date or now.date().isoformat()
     if a.slot: slot = a.slot
     else:  # latest slot at or before now (cron may be delayed)
