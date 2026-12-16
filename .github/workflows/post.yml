@@ -1,15 +1,15 @@
 name: cupomzo-ig post
 on:
-  schedule:  # America/Fortaleza (UTC-3, no DST): 07:30 09:00 10:30 12:00 13:30 15:00 17:00 19:00 21:00
-    - cron: "30 10 * * *"
-    - cron: "0 12 * * *"
-    - cron: "30 13 * * *"
-    - cron: "0 15 * * *"
-    - cron: "30 16 * * *"
-    - cron: "0 18 * * *"
-    - cron: "0 20 * * *"
-    - cron: "0 22 * * *"
-    - cron: "0 0 * * *"
+  schedule:  # America/Fortaleza (UTC-3): 08:00 09:30 11:00 12:30 14:00 15:30 17:30 19:30 21:30 - each run = 1 feed post + 1 Story
+    - cron: "0 11 * * *"
+    - cron: "30 12 * * *"
+    - cron: "0 14 * * *"
+    - cron: "30 15 * * *"
+    - cron: "0 17 * * *"
+    - cron: "30 18 * * *"
+    - cron: "30 20 * * *"
+    - cron: "30 22 * * *"
+    - cron: "30 0 * * *"
   workflow_dispatch:
     inputs:
       slot: { description: "HH:MM slot (blank = latest slot now)", required: false, default: "" }
