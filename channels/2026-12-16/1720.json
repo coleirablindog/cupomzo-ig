@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-16",
+ "time": "17:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "18e2f27b-09da-4c25-94d4-6783f4156572",
+   "external_id": "MLB73395543",
+   "code": null,
+   "title": "Fones de ouvido para jogos sem fio Bogast PS5/PS4/PC com microfone com cancelamento de ruído",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fones de ouvido para jogos sem fio Bogast PS5/PS4/PC com microfone!</b>\n\n💰 De <s>R$ 637,17</s> por <b>R$ 218,26</b>\n\n🔗 https://meli.la/2GAocUK\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 54
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "shopee",
+   "id": "f71e4645-e103-4067-8d6f-7623f70546f7",
+   "external_id": "1063352009.20299494383",
+   "code": null,
+   "title": "Esfregador Giratório Elétrico Escova Limpeza Elétrica 360 Graus 25W",
+   "caption": "🏷️ <b>SHOPEE</b>\n\n⚡ <b>Esfregador Giratório Elétrico Escova Limpeza Elétrica 360 Graus 25W!</b>\n\n💰 De <s>R$ 303,81</s> por <b>R$ 78,99</b>\n\n🔗 https://s.shopee.com.br/8Kru5LBZyz\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 55
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73581",
+   "external_id": null,
+   "code": null,
+   "title": "Cupom de desconto Amazon: 20% OFF em Artigos Natalinos",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Artigos Natalinos</b>\n\n🏷️ <b>20% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73581\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 56
+    }
+   }
+  }
+ ]
+}

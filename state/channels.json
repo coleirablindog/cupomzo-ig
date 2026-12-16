@@ -1131,5 +1131,72 @@
    "sem"
   ],
   "telegram_message_id": 53
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:20",
+  "kind": "offer",
+  "id": "18e2f27b-09da-4c25-94d4-6783f4156572",
+  "store": "mercadolivre",
+  "external_id": "MLB73395543",
+  "code": null,
+  "title": "Fones de ouvido para jogos sem fio Bogast PS5/PS4/PC com microfone com cancelamento de ruído",
+  "tokens": [
+   "bogast",
+   "cancelamento",
+   "fio",
+   "fones",
+   "jogos",
+   "microfone",
+   "ouvido",
+   "pc",
+   "ps4",
+   "ps5",
+   "ruido",
+   "sem"
+  ],
+  "telegram_message_id": 54
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:20",
+  "kind": "offer",
+  "id": "f71e4645-e103-4067-8d6f-7623f70546f7",
+  "store": "shopee",
+  "external_id": "1063352009.20299494383",
+  "code": null,
+  "title": "Esfregador Giratório Elétrico Escova Limpeza Elétrica 360 Graus 25W",
+  "tokens": [
+   "25w",
+   "360",
+   "eletrica",
+   "eletrico",
+   "escova",
+   "esfregador",
+   "giratorio",
+   "graus",
+   "limpeza"
+  ],
+  "telegram_message_id": 55
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:20",
+  "kind": "coupon",
+  "id": "amazon-auto-73581",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Cupom de desconto Amazon: 20% OFF em Artigos Natalinos",
+  "tokens": [
+   "20",
+   "amazon",
+   "artigos",
+   "cupom",
+   "desconto",
+   "natalinos",
+   "off"
+  ],
+  "telegram_message_id": 56
  }
 ]
