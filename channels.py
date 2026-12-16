@@ -16,6 +16,7 @@ import offers, trends, pipeline as pl
 
 TZ = pl.TZ
 N_POSTS = 3
+MAX_TRIES = 120
 PAUSE_S = 4
 DEDUP_HOURS = 24
 COUPON_EVERY = 3          # a coupon post replaces one offer when >= 3 runs happened since the last coupon
@@ -320,6 +321,14 @@ def main():
     meta = json.load(open(META_P)) if os.path.exists(META_P) else {"runs_since_coupon": 0}
     P_all = offers.products(True)
     P = [p for p in P_all if p.get("price") and (p.get("image_url") or "").startswith("https://")]
+    # 2026-12-16 fix: drop offers already posted in the last 24 h (channel) / today (IG) and ML offers without
+    # a meli.la link BEFORE ranking, so the MAX_TRIES cap below is spent on offers that can actually be posted.
+    # Previously the top ~40 ranked offers were all repeats by the evening and runs sent only 1-2 of 3.
+    _chist = load_channel_history()
+    _igp = os.path.join(HERE, "state", "posted.json")
+    _ig = json.load(open(_igp)) if os.path.exists(_igp) else []
+    P = [p for p in P if not (p.get("store") == "mercadolivre" and not has_short_affiliate(p))
+         and not posted_recently(p, _chist, now) and not posted_ig_today(p, _ig, today)]
     snd = senders(dry)
     sent = []   # dicts: kind, item, cap, results
 
@@ -351,7 +360,7 @@ def main():
         sig, _ = trends.collect(seed=today + hm)
         picks, tried = [], set()
         run_hist = []
-        while len(picks) < n_offers and len(tried) < 40:
+        while len(picks) < n_offers and len(tried) < MAX_TRIES:
             c = pl.eligible_offers(P, sig, [], today, 1, picks[-1]["store"] if picks else None, exclude=tried)
             if not c: break
             p = c[0]; tried.add(p["id"])
