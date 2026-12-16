@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-16",
+ "time": "10:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "0d8d940d-5ee0-4192-9c25-d4b5472acb84",
+   "external_id": "MLB26578444",
+   "code": null,
+   "title": "Secador de cabelo TaiffClássica Style prata",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Secador de cabelo TaiffClássica Style prata!</b>\n\n💰 De <s>R$ 658,73</s> por <b>R$ 277,33</b>\n\n🔗 https://meli.la/1YNtGU6\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 27
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "33103177-c606-4b7c-93f1-927658ac26fa",
+   "external_id": "B0CH5KMZPJ",
+   "code": null,
+   "title": "WAP Air Fryer Barbecue Digital 12 em 1 10L 1800W 127V",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>WAP Air Fryer Barbecue Digital 12 em 1 10L 1800W 127V!</b>\n\n💰 De <s>R$ 1.909,90</s> por <b>R$ 944,91</b>\n\n🔗 https://cupomzo.com.br/r/nAupK\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 28
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "9d41435c-5fc7-428b-9e9d-d8dac57999b5",
+   "external_id": "MLB67886808",
+   "code": null,
+   "title": "Drone E99pro Com Câmera Uhd Quadricóptero Controle Remoto Laranja",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Drone E99pro Com Câmera Uhd Quadricóptero Controle Remoto Laranja!</b>\n\n💰 De <s>R$ 489,00</s> por <b>R$ 195,60</b>\n\n🔗 https://meli.la/2iifgrc\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 29
+    }
+   }
+  }
+ ]
+}

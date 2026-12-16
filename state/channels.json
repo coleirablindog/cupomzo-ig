@@ -523,5 +523,66 @@
    "sem"
   ],
   "telegram_message_id": 26
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "10:20",
+  "kind": "offer",
+  "id": "0d8d940d-5ee0-4192-9c25-d4b5472acb84",
+  "store": "mercadolivre",
+  "external_id": "MLB26578444",
+  "code": null,
+  "title": "Secador de cabelo TaiffClássica Style prata",
+  "tokens": [
+   "cabelo",
+   "prata",
+   "secador",
+   "style",
+   "taiffclassica"
+  ],
+  "telegram_message_id": 27
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "10:20",
+  "kind": "offer",
+  "id": "33103177-c606-4b7c-93f1-927658ac26fa",
+  "store": "amazon",
+  "external_id": "B0CH5KMZPJ",
+  "code": null,
+  "title": "WAP Air Fryer Barbecue Digital 12 em 1 10L 1800W 127V",
+  "tokens": [
+   "10l",
+   "12",
+   "127v",
+   "1800w",
+   "air",
+   "barbecue",
+   "digital",
+   "fryer",
+   "wap"
+  ],
+  "telegram_message_id": 28
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "10:20",
+  "kind": "offer",
+  "id": "9d41435c-5fc7-428b-9e9d-d8dac57999b5",
+  "store": "mercadolivre",
+  "external_id": "MLB67886808",
+  "code": null,
+  "title": "Drone E99pro Com Câmera Uhd Quadricóptero Controle Remoto Laranja",
+  "tokens": [
+   "camera",
+   "controle",
+   "drone",
+   "e99pro",
+   "laranja",
+   "quadricoptero",
+   "remoto",
+   "uhd"
+  ],
+  "telegram_message_id": 29
  }
 ]
