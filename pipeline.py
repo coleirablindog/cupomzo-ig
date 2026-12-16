@@ -113,6 +113,9 @@ def eligible_offers(P, sig, hist, today, n=8, last_store=None, exclude=()):
         if sc is None or is_repeat(p, "offer", hist, today): continue
         p["score"] = round(sc, 1); pool.append(p)
     pool.sort(key=lambda p: -p["score"])
+    # top deals only (Lu 2026-12-16): drop weak offers (<15% off and not a top-10 best-seller) unless that would starve the run
+    strong = [p for p in pool if (p.get("discount_pct") or 0) >= 15 or (sig.get(p.get("external_id") or "") or {}).get("rank", 99) <= 10]
+    if len(strong) >= max(n, 3): pool = strong
     # soft store rotation: only when another store has a deal at least 70% as strong (deal size wins)
     if last_store and pool and pool[0]["store"] == last_store:
         alt = next((p for p in pool if p["store"] != last_store), None)
