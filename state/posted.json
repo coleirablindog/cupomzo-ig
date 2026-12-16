@@ -349,5 +349,108 @@
    "vichy"
   ],
   "dry_run": true
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "08:00",
+  "type": "offer",
+  "id": "71883a05-4a47-4aa4-bd0b-70191e4e8291",
+  "store": "amazon",
+  "external_id": "B08R91NTHY",
+  "code": null,
+  "title": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
+  "tokens": [
+   "12l",
+   "220v",
+   "air",
+   "fritadeira",
+   "fryer",
+   "pfr2200p",
+   "philco",
+   "pt"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "08:00",
+  "type": "story",
+  "id": "a0cba3f4-a7a9-4ee4-89ec-14d67ec108ea",
+  "store": "mercadolivre",
+  "external_id": "MLB43514990",
+  "code": null,
+  "title": "Lixeira Inteligente Automática Redonda Recarregável USB‐C Sensor para Cozinha Banheiro Escritório",
+  "tokens": [
+   "automatica",
+   "banheiro",
+   "cozinha",
+   "escritorio",
+   "inteligente",
+   "lixeira",
+   "recarregavel",
+   "redonda",
+   "sensor",
+   "usbc"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "08:00",
+  "type": "story_link",
+  "id": "7b3bf98a-b8b3-4078-8d81-d4f6162611a4",
+  "store": "mercadolivre",
+  "external_id": "MLB81899971",
+  "code": null,
+  "title": "Ventilador de Teto 28\" ORAZA",
+  "tokens": [
+   "28",
+   "oraza",
+   "teto",
+   "ventilador"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "08:00",
+  "type": "story_link",
+  "id": "0af223e9-59f6-4818-935c-8c7363021204",
+  "store": "amazon",
+  "external_id": "B0GG4WYRNM",
+  "code": null,
+  "title": "Bicicleta Ergométrica Bike Spinning Bike Treino em Casa Academia Exercícios…",
+  "tokens": [
+   "academia",
+   "bicicleta",
+   "bike",
+   "casa",
+   "ergometrica",
+   "exercicios",
+   "spinning",
+   "treino"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "08:00",
+  "type": "story_link",
+  "id": "c475b992-ad6d-44df-add0-db4a7adb3866",
+  "store": "mercadolivre",
+  "external_id": "MLB15782426",
+  "code": null,
+  "title": "Micro-ondas LG 30L Branco Limpa Fácil - 127V",
+  "tokens": [
+   "127v",
+   "30l",
+   "branco",
+   "facil",
+   "lg",
+   "limpa",
+   "micro",
+   "ondas"
+  ],
+  "dry_run": false
  }
 ]

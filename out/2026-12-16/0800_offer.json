@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-16",
+ "slot": "08:00",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-16/0800_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/0800_offer.jpg",
+ "caption": "Fritadeira Air Fryer Philco 12L saiu por R$ 419! 🔥 Era R$ 1.199,90, agora economiza R$ 780,90 de verdade. Perfeita pra cozinhar rápido e saudável sem culpa. Link na bio: cupomzo.com.br 👍\n\nPreços e disponibilidade podem mudar a qualquer momento.\n\n#promocao #achadinhos #cupomdedesconto #ofertas #airfryer #fritadeira #eletrodomesticos #philco #amazon #cozinha #desconto #achadinho #cupomzo",
+ "item": {
+  "id": "71883a05-4a47-4aa4-bd0b-70191e4e8291",
+  "store": "amazon",
+  "external_id": "B08R91NTHY",
+  "title": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
+  "price": 419.0,
+  "old_price": 1199.9,
+  "discount_pct": 65,
+  "savings": 780.9,
+  "trend": null,
+  "score": 460.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 1794,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 281,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-16 08:00 kind=offer dry_run=False model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/ captcha page",
+  "ERR https://www.amazon.com.br/gp/bestsellers/toys captcha page",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/toys captcha page",
+  "ERR https://www.amazon.com.br/gp/bestsellers/hpc captcha page",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/hpc captcha page",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 361 products with photo, 67 active coupons; amazon trending asins: 36",
+  "claude usage claude-haiku-4-5-20251001 1794 in 281 out"
+ ],
+ "status": "pending_publish"
+}

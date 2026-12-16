@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-16",
+ "slot": "08:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-16/0800_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/0800_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "a0cba3f4-a7a9-4ee4-89ec-14d67ec108ea",
+  "store": "mercadolivre",
+  "external_id": "MLB43514990",
+  "title": "Lixeira Inteligente Automática Redonda Recarregável USB‐C Sensor para Cozinha Banheiro Escritório",
+  "price": 62.99,
+  "old_price": 259.0,
+  "discount_pct": 76,
+  "savings": 196.01,
+  "trend": null,
+  "score": 402.0
+ },
+ "status": "pending_publish"
+}

@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-16",
+ "note": "link = cupomzo.com.br/ir/<id> (redirects to the store)",
+ "stories": [
+  {
+   "image": "1_1100.jpg",
+   "link": "https://cupomzo.com.br/ir/7b3bf98a-b8b3-4078-8d81-d4f6162611a4",
+   "suggested_time": "2026-12-16T11:00:00-03:00",
+   "store": "mercadolivre",
+   "title": "Ventilador de Teto 28\" ORAZA",
+   "price": 199.6,
+   "old_price": 499.0,
+   "discount_pct": 60,
+   "link_sticker_text": "Ver oferta"
+  },
+  {
+   "image": "2_1600.jpg",
+   "link": "https://cupomzo.com.br/ir/0af223e9-59f6-4818-935c-8c7363021204",
+   "suggested_time": "2026-12-16T16:00:00-03:00",
+   "store": "amazon",
+   "title": "Bicicleta Ergométrica Bike Spinning Bike Treino em Casa Academia Exercícios…",
+   "price": 449.99,
+   "old_price": 899.0,
+   "discount_pct": 50,
+   "link_sticker_text": "Ver oferta"
+  },
+  {
+   "image": "3_2030.jpg",
+   "link": "https://cupomzo.com.br/ir/c475b992-ad6d-44df-add0-db4a7adb3866",
+   "suggested_time": "2026-12-16T20:30:00-03:00",
+   "store": "mercadolivre",
+   "title": "Micro-ondas LG 30L Branco Limpa Fácil - 127V",
+   "price": 551.08,
+   "old_price": 999.99,
+   "discount_pct": 45,
+   "link_sticker_text": "Ver oferta"
+  }
+ ]
+}
