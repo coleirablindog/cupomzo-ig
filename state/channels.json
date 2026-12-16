@@ -1250,5 +1250,83 @@
   "tokens": [],
   "telegram_message_id": 59,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:23",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-jmlh18",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "JMLH18",
+  "title": "Cupom Mercado Livre: 15% OFF em Móveis acima de R$ 299",
+  "tokens": [],
+  "telegram_message_id": 60,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:23",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-bdmel18",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "BDMEL18",
+  "title": "Cupom Mercado Livre: 15% OFF em Livros e Jogos acima de R$ 200",
+  "tokens": [],
+  "telegram_message_id": 60,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:23",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-melivo",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "MELIVO",
+  "title": "Cupom Mercado Livre: 10% OFF em Lojas Oficiais acima de R$ 89",
+  "tokens": [],
+  "telegram_message_id": 60,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:23",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-hitnomeli",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "HITNOMELI",
+  "title": "Cupom Mercado Livre: 15% OFF em produtos selecionados acima de R$ 199",
+  "tokens": [],
+  "telegram_message_id": 61,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:23",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-natal15mercado",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "NATAL15MERCADO",
+  "title": "Cupom Mercado Livre: 15% OFF em Supermercado acima de R$ 199",
+  "tokens": [],
+  "telegram_message_id": 61,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:23",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-blocosml",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "BLOCOSML",
+  "title": "Cupom Mercado Livre: 15% OFF em produtos selecionados acima de R$ 79",
+  "tokens": [],
+  "telegram_message_id": 61,
+  "source": "juaocupons"
  }
 ]
