@@ -1506,5 +1506,52 @@
    "retangular"
   ],
   "telegram_message_id": 69
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:45",
+  "kind": "offer",
+  "id": "8f9c8566-4f2c-4a87-b1b0-cd35427c4207",
+  "store": "mercadolivre",
+  "external_id": "MLB62701541",
+  "code": null,
+  "title": "Soundcore C50i da Anker Fone de Ouvido Bluetooth 6.0 Open Ear FlexiClip Titânio Ultraconforto Anti-queda Drivers 12mm…",
+  "tokens": [
+   "12mm",
+   "anker",
+   "anti",
+   "bluetooth",
+   "c50i",
+   "drivers",
+   "ear",
+   "flexiclip",
+   "fone",
+   "open",
+   "ouvido",
+   "queda",
+   "soundcore",
+   "titanio",
+   "ultraconforto"
+  ],
+  "telegram_message_id": 70
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:45",
+  "kind": "coupon",
+  "id": "amazon-auto-73406",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Cupom Amazon: 15% OFF em Frutas e Verduras",
+  "tokens": [
+   "15",
+   "amazon",
+   "cupom",
+   "frutas",
+   "off",
+   "verduras"
+  ],
+  "telegram_message_id": 71
  }
 ]

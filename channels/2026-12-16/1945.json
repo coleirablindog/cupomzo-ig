@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-16",
+ "time": "19:45",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "8f9c8566-4f2c-4a87-b1b0-cd35427c4207",
+   "external_id": "MLB62701541",
+   "code": null,
+   "title": "Soundcore C50i da Anker Fone de Ouvido Bluetooth 6.0 Open Ear FlexiClip Titânio Ultraconforto Anti-queda Drivers 12mm…",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Soundcore C50i da Anker Fone de Ouvido Bluetooth 6.0 Open Ear!</b>\n\n💰 De <s>R$ 949,00</s> por <b>R$ 370,00</b>\n\n🔗 https://meli.la/1mjByFp\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 70
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73406",
+   "external_id": null,
+   "code": null,
+   "title": "Cupom Amazon: 15% OFF em Frutas e Verduras",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Frutas e Verduras</b>\n\n🏷️ <b>15% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73406\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 71
+    }
+   }
+  }
+ ]
+}
