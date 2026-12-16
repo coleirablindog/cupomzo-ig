@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-16",
+ "slot": "10:18",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-16/1018_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/1018_offer.jpg",
+ "caption": "Fone Soundcore V20i da Anker por R$ 319! 🔥 Era R$ 899,00, agora com 65% OFF. Modelo aberto, esportivo, com Bluetooth 5.4 e ganchos ajustáveis pra treinar com conforto. 🎧\n\nLink na bio: cupomzo.com.br\n\nPreços e disponibilidade podem mudar a qualquer momento.\n\n#cupomzo #promocao #achadinhos #ofertas #fonedeouvido #fonebluetooth #foneesportivo #soundcore #anker #mercadolivre #desconto #ofertadodia",
+ "item": {
+  "id": "8fe06046-df8d-4380-94d1-17985046261f",
+  "store": "mercadolivre",
+  "external_id": "MLB44787399",
+  "title": "Soundcore V20i da Anker, Fone de Ouvido Bluetooth 5.4 Aberto Esportivo",
+  "price": 319.0,
+  "old_price": 899.0,
+  "discount_pct": 65,
+  "savings": 580.0
+ },
+ "manual": "Luana request: Soundcore V20i",
+ "status": "pending_publish"
+}
