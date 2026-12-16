@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-16",
+ "slot": "17:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-16/1730_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/1730_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "ff6e5e2f-f8aa-43e2-bfd3-84b5f0871c0c",
+  "store": "shopee",
+  "external_id": "1654822470.22799185652",
+  "title": "Smartwatch JIOYE Redondo com Chamada Bluetooth, à Prova d'Água, Fitness",
+  "price": 218.0,
+  "old_price": 703.23,
+  "discount_pct": 69,
+  "savings": 485.23,
+  "trend": null,
+  "score": 476.0
+ },
+ "status": "pending_publish"
+}

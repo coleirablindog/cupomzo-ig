@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-16",
+ "slot": "17:30",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-16/1730_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/1730_offer.jpg",
+ "caption": "Drone profissional 4K com tela no controle! Perfeito pra quem quer começar na área. Saiu de R$ 1.998 pra R$ 628,55. Economia de mais de R$ 1.300! 🚁 Link na bio ou cupomzo.com.br. Preços e disponibilidade podem mudar a qualquer momento.\n\n#drone #drone4k #droneprofissional #droneprincipiante #ofertas #achadinhos #cupomdedesconto #promocao #mercadolivre #tecnologia #gadgets #cupomzo",
+ "item": {
+  "id": "375582fc-6ba6-4a99-bd9f-0b2b516c1c6d",
+  "store": "mercadolivre",
+  "external_id": "MLB5395202325",
+  "title": "Drone Profissional Câmera 4k Tela No Controle Para Iniciante Drone S156 Original",
+  "price": 628.55,
+  "old_price": 1998.0,
+  "discount_pct": 69,
+  "savings": 1369.45,
+  "trend": null,
+  "score": 476.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 2867,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 273,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-16 17:30 kind=offer dry_run=False model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/",
+  "ERR https://www.amazon.com.br/gp/bestsellers/toys captcha page",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/toys captcha page",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/computers",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/computers captcha page",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 857 products with photo, 77 active coupons; amazon trending asins: 64",
+  "claude usage claude-haiku-4-5-20251001 2867 in 273 out"
+ ],
+ "status": "pending_publish"
+}
