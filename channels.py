@@ -2,8 +2,8 @@
 """Cupomzo canais (Telegram agora; WhatsApp depois).
 Cada execucao publica 3 mensagens no canal: ofertas (maiores descontos + tendencia) e, a cada 3-4 execucoes,
 1 post de cupom (Amazon/Mercado Livre) no lugar de uma oferta.
-Links: link curto de afiliado (amzn.to / meli.la / s.shopee.com.br) quando existe no banco; senao o redirect
-do site cupomzo.com.br/ir/<id>. Nunca a URL longa da loja.
+Links: link curto de afiliado (amzn.to / link.amazon / meli.la / s.shopee.com.br) quando existe no banco; senao o
+redirect curto do site cupomzo.com.br/r/<short_code> (codigo criado no banco so para produtos postados); se falhar, /ir/<id>. Nunca a URL longa da loja.
 Dedup: nunca repetir um produto postado no canal nas ultimas 24 h (nem o mesmo produto na mesma execucao);
 historico em state/channels.json + channels/<data>/*.json (commitados pelo workflow).
 Janela: 08:00-23:59 America/Fortaleza. Fora dela sai sem enviar (exceto --force, so para teste manual).
@@ -21,8 +21,9 @@ DEDUP_HOURS = 24
 COUPON_EVERY = 3          # a coupon post replaces one offer when >= 3 runs happened since the last coupon
 COUPON_STORES = ("amazon", "mercadolivre")
 STORES = {"amazon": "Amazon", "mercadolivre": "Mercado Livre", "shopee": "Shopee"}
-SHORT_HOSTS = ("amzn.to", "meli.la", "s.shopee.com.br", "shope.ee")
+SHORT_HOSTS = ("amzn.to", "link.amazon", "meli.la", "s.shopee.com.br", "shope.ee")
 FORBIDDEN = ["luanawandecy", "afiliad", "comiss", "ganhamos", "recebemos"]
+ASSIGN_SHORT_CODES = True    # False in dry-run: never writes short codes to the DB
 STATE_P = os.path.join(HERE, "state", "channels.json")
 META_P = os.path.join(HERE, "state", "channels_meta.json")
 
@@ -34,11 +35,19 @@ def esc(s):
 
 # ---------------------------------------------------------------- links
 def post_link(item):
-    """Short affiliate link if the DB has one, else the Cupomzo redirect. Never a long marketplace URL."""
+    """Short affiliate link if the DB has one, else the short Cupomzo redirect cupomzo.com.br/r/<short_code>
+    (assigned in the DB on first use, only for products posted on Telegram). Falls back to /ir/<id> if the
+    short code cannot be obtained. Never a long marketplace URL."""
     aff = (item.get("affiliate_url") or "").strip()
     host = (urllib.parse.urlparse(aff).hostname or "").lower()
     if aff.startswith("https://") and host in SHORT_HOSTS:
         return aff
+    code = (item.get("short_code") or "").strip()
+    if not code and item.get("id") and ASSIGN_SHORT_CODES:
+        code = offers.ensure_short_code(item["id"]) or ""
+        if code: item["short_code"] = code
+    if re.fullmatch(r"[A-Za-z0-9]{4,6}", code):
+        return f"https://cupomzo.com.br/r/{code}"
     return item["site_link"]
 
 # ---------------------------------------------------------------- titles
@@ -294,6 +303,8 @@ def main():
     ap.add_argument("--coupon", action="store_true", help="force a coupon post in this run")
     a = ap.parse_args()
     dry = a.dry_run or os.environ.get("CHANNEL_DRY_RUN", "").lower() == "true"
+    global ASSIGN_SHORT_CODES
+    ASSIGN_SHORT_CODES = not dry
     now = datetime.datetime.now(TZ); today = now.date().isoformat(); hm = now.strftime("%H:%M")
     in_window = "08:00" <= hm <= "23:59"
     if not in_window and not (a.force or dry):

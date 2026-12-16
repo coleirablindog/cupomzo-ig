@@ -21,7 +21,7 @@ def _get(path):
         if len(d) < 1000: return out
         off += 1000
 
-PCOLS = "id,store,external_id,title,price_brl,old_price_brl,image_url,category,rank,highlight,product_url,affiliate_url,first_seen_at,last_seen_at,price_seen_at"
+PCOLS = "id,store,external_id,title,price_brl,old_price_brl,image_url,category,rank,highlight,product_url,affiliate_url,short_code,first_seen_at,last_seen_at,price_seen_at"
 CCOLS = "id,store,code,title,description,discount_text,min_purchase_brl,expires_at,verified_at,url,affiliate_url"
 
 def products(require_photo=True):
@@ -51,3 +51,17 @@ if __name__ == "__main__":
     print("coupons", len(C), collections.Counter(c["store"] for c in C), "with code", sum(1 for c in C if c["code"]), "with expiry", sum(1 for c in C if c["expires_at"]))
     json.dump(products(True), open(os.path.join(HERE, "products.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(C, open(os.path.join(HERE, "coupons.json"), "w"), ensure_ascii=False, indent=1)
+
+def ensure_short_code(product_id):
+    """Return products.short_code for this product, assigning one in the DB if missing (RPC, idempotent).
+    Used only for products that are about to be posted on Telegram. Returns None on failure."""
+    e = _env()
+    req = urllib.request.Request(f"{e['SUPABASE_URL']}/rest/v1/rpc/cupomzo_assign_short_code",
+                                 data=json.dumps({"p_id": product_id}).encode(), method="POST",
+                                 headers={"apikey": e["SUPABASE_PUBLISHABLE_KEY"], "Content-Type": "application/json",
+                                          "User-Agent": "cupomzo-ig/1.0"})
+    try:
+        code = json.load(urllib.request.urlopen(req, timeout=30))
+    except Exception:
+        return None
+    return code if isinstance(code, str) and code else None
