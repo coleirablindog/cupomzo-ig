@@ -57,7 +57,7 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 _op = urllib.request.build_opener(NoRedirect)
 def check_ir(url):
     try:
-        r = _op.open(urllib.request.Request(url, headers={"User-Agent": trends.UA}), timeout=15); return False, f"no redirect {r.status}"
+        r = _op.open(urllib.request.Request(url, headers={"User-Agent": "cupomzo-linkcheck-bot/1.0"}), timeout=15)  # bot UA: site marks ua_bot, so link checks are not counted as clicks; return False, f"no redirect {r.status}"
     except urllib.error.HTTPError as e:
         loc = e.headers.get("Location") or ""
         host = urllib.parse.urlparse(loc).hostname or ""
