@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+supabase.env
+products.json
+coupons.json
+*.png
+.github/
