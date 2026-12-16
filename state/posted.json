@@ -520,5 +520,58 @@
   "store": "mercadolivre",
   "external_id": "MLB44787399",
   "title": "Soundcore V20i da Anker, Fone de Ouvido Bluetooth 5.4 Aberto Esportivo"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "11:00",
+  "type": "offer",
+  "id": "4451dfe8-e5d6-46bb-a756-a300cb4d564d",
+  "store": "mercadolivre",
+  "external_id": "MLB62802757",
+  "code": null,
+  "title": "Headset Gamer 2.4GHz 5.3GHz com Microfone Fone de Ouvido Bluetooth Sem Fio PS5 PC XBOX Adaptador Receptor 7.1 LED RGB…",
+  "tokens": [
+   "3ghz",
+   "4ghz",
+   "adaptador",
+   "bluetooth",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "led",
+   "microfone",
+   "ouvido",
+   "pc",
+   "ps5",
+   "receptor",
+   "rgb",
+   "sem",
+   "xbox"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "11:00",
+  "type": "story",
+  "id": "d319b368-0d39-4930-bee8-fcd5a89ec295",
+  "store": "amazon",
+  "external_id": "B0FT4NW811",
+  "code": null,
+  "title": "Cadeira Gamer Fox Racer Luna com Apoio de Pés UT-B200 Azul",
+  "tokens": [
+   "apoio",
+   "azul",
+   "b200",
+   "cadeira",
+   "fox",
+   "gamer",
+   "luna",
+   "pes",
+   "racer",
+   "ut"
+  ],
+  "dry_run": false
  }
 ]

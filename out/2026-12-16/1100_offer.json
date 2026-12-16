@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-16",
+ "slot": "11:00",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-16/1100_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/1100_offer.jpg",
+ "caption": "Headset gamer 2.4GHz e 5.3GHz com microfone, Bluetooth, 7.1 e LED RGB! Compatível com PS5, PC e XBOX. De R$ 1.312 por R$ 258,77. Economia de R$ 1.053! 🎮🔥 Link na bio ou cupomzo.com.br. Preços e disponibilidade podem mudar a qualquer momento.\n\n#promocao #achadinhos #cupomdedesconto #ofertas #headsetgamer #fonedeouvidogamer #gamer #ps5 #xbox #pc #mercadolivre #cupomzo",
+ "item": {
+  "id": "4451dfe8-e5d6-46bb-a756-a300cb4d564d",
+  "store": "mercadolivre",
+  "external_id": "MLB62802757",
+  "title": "Headset Gamer 2.4GHz 5.3GHz com Microfone Fone de Ouvido Bluetooth Sem Fio PS5 PC XBOX Adaptador Receptor 7.1 LED RGB…",
+  "price": 258.77,
+  "old_price": 1312.0,
+  "discount_pct": 80,
+  "savings": 1053.23,
+  "trend": null,
+  "score": 520.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 2407,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 276,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-16 11:00 kind=offer dry_run=False model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/ captcha page",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/computers",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/computers",
+  "ERR https://www.amazon.com.br/gp/bestsellers/hi captcha page",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/hi captcha page",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 603 products with photo, 67 active coupons; amazon trending asins: 64",
+  "claude usage claude-haiku-4-5-20251001 2407 in 276 out"
+ ],
+ "status": "pending_publish"
+}

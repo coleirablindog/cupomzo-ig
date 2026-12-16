@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-16",
+ "slot": "11:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-16/1100_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/1100_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "d319b368-0d39-4930-bee8-fcd5a89ec295",
+  "store": "amazon",
+  "external_id": "B0FT4NW811",
+  "title": "Cadeira Gamer Fox Racer Luna com Apoio de Pés UT-B200 Azul",
+  "price": 439.0,
+  "old_price": 1099.0,
+  "discount_pct": 60,
+  "savings": 660.0,
+  "trend": null,
+  "score": 440.0
+ },
+ "status": "pending_publish"
+}
