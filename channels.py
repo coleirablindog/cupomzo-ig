@@ -71,7 +71,7 @@ def caption(p, lightning=None):
     title = esc(short_title(p.get("title")))
     lines = []
     if lightning:
-        lines += ["⚡ <b>OFERTA RELÂMPAGO</b>", f"<b>{title}</b>", ""]
+        lines += ["<b>⚡ PROMOÇÃO RELÂMPAGO</b>", f"<b>{title}</b>", ""]
     else:
         lines += [f"⚡ <b>{title}</b>", ""]
     if p.get("old_price") and p["old_price"] > p["price"]:
