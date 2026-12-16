@@ -573,5 +573,55 @@
    "ut"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "12:30",
+  "type": "offer",
+  "id": "cd36e5ff-a44a-4bba-9660-97a3a9436c12",
+  "store": "mercadolivre",
+  "external_id": "MLB7505325802",
+  "code": null,
+  "title": "Fone De Ouvido Monster Ac530 Bluetooth Sem Fio 6.0 Esportes Preto",
+  "tokens": [
+   "ac530",
+   "bluetooth",
+   "esportes",
+   "fio",
+   "fone",
+   "monster",
+   "ouvido",
+   "preto",
+   "sem"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "12:30",
+  "type": "story",
+  "id": "81c10ba0-132f-4409-97d3-c42ed72d9921",
+  "store": "amazon",
+  "external_id": "B0DBR9RZLV",
+  "code": null,
+  "title": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4, Rápido e Compacto para Upgrade de PC ou Notebook – SNV3S/500G",
+  "tokens": [
+   "2280",
+   "500g",
+   "500gb",
+   "compacto",
+   "gen4",
+   "kingston",
+   "notebook",
+   "nv3",
+   "nvme",
+   "ou",
+   "pc",
+   "rapido",
+   "snv3s",
+   "ssd",
+   "upgrade"
+  ],
+  "dry_run": false
  }
 ]

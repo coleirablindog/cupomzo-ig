@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-16",
+ "slot": "12:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-16/1230_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/1230_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "81c10ba0-132f-4409-97d3-c42ed72d9921",
+  "store": "amazon",
+  "external_id": "B0DBR9RZLV",
+  "title": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4, Rápido e Compacto para Upgrade de PC ou Notebook – SNV3S/500G",
+  "price": 664.05,
+  "old_price": 1659.34,
+  "discount_pct": 60,
+  "savings": 995.29,
+  "trend": null,
+  "score": 440.0
+ },
+ "status": "pending_publish"
+}

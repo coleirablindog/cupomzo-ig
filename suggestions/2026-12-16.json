@@ -2208,5 +2208,45 @@
   "kind": "mais_vendidos",
   "category": "computers",
   "url": "https://www.amazon.com.br/dp/B0FHCHBRGF"
+ },
+ "B0G2MFNXN5": {
+  "store": "amazon",
+  "external_id": "B0G2MFNXN5",
+  "rank": 17,
+  "title": "Campainha Sem Fio sem Bateria CIB 101S Branca Intelbras",
+  "live_price": 58.75,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B0G2MFNXN5"
+ },
+ "B092SPZFYT": {
+  "store": "amazon",
+  "external_id": "B092SPZFYT",
+  "rank": 25,
+  "title": "Conjunto de chaves de fenda de precisão 115 em 1 kit de ferramentas de reparo com kit de driver magnético, conjunto de chaves de fenda de precisão eletrônica com bolsa portátil para computador de reparo, telefone celular, PC, iPhone, tablets",
+  "live_price": 25.89,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B092SPZFYT"
+ },
+ "B089KSTHQ2": {
+  "store": "amazon",
+  "external_id": "B089KSTHQ2",
+  "rank": 28,
+  "title": "Tuut, Linha Inox, Ralo de Pia/Tanque Reforçado, 9cm",
+  "live_price": 7.58,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B089KSTHQ2"
+ },
+ "B077TXJS16": {
+  "store": "amazon",
+  "external_id": "B077TXJS16",
+  "rank": 30,
+  "title": "Tramontina Caixa de Sobrepor 1 Tomada 2P+T 10 A 250 V LizFlex Branca",
+  "live_price": 10.66,
+  "kind": "mais_vendidos",
+  "category": "hi",
+  "url": "https://www.amazon.com.br/dp/B077TXJS16"
  }
 }
