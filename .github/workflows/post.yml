@@ -1,0 +1,69 @@
+name: cupomzo-ig post
+on:
+  schedule:  # America/Fortaleza (UTC-3, no DST): 07:30 09:00 10:30 12:00 13:30 15:00 17:00 19:00 21:00
+    - cron: "30 10 * * *"
+    - cron: "0 12 * * *"
+    - cron: "30 13 * * *"
+    - cron: "0 15 * * *"
+    - cron: "30 16 * * *"
+    - cron: "0 18 * * *"
+    - cron: "0 20 * * *"
+    - cron: "0 22 * * *"
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      slot: { description: "HH:MM slot (blank = latest slot now)", required: false, default: "" }
+permissions: { contents: write, issues: write }
+concurrency: { group: cupomzo-ig, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-haiku-4-5-20251001' }}
+      DRY_RUN: ${{ vars.DRY_RUN || 'true' }}
+      IG_HANDLE: ${{ vars.IG_HANDLE || 'cupomzo' }}
+      IG_API: ${{ vars.IG_API || 'instagram' }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+      TREND_CATS: "2"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pillow
+      - name: generate
+        run: |
+          ARGS=""; [ -n "${{ github.event.inputs.slot }}" ] && ARGS="--slot ${{ github.event.inputs.slot }}"
+          python pipeline.py $ARGS > posts.txt; cat posts.txt
+      - name: commit post + state (image must be public before publishing)
+        run: |
+          git config user.name "cupomzo-bot"; git config user.email "contato@cupomzo.com.br"
+          git add -A out state suggestions stories_link status 2>/dev/null; git commit -qm "post" || true
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+      - name: publish (only when DRY_RUN=false)
+        run: |
+          for p in $(grep json posts.txt || true); do python publish.py "$p"; done
+          git config user.name "cupomzo-bot"; git config user.email "contato@cupomzo.com.br"
+          git add -A out state suggestions stories_link status 2>/dev/null; git commit -qm "published" || true
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+      - name: health (failure) -> status file + issue
+        if: failure()
+        run: |
+          python health.py post fail "run failed"
+          git config user.name "cupomzo-bot"; git config user.email "contato@cupomzo.com.br"
+          git add -A out state suggestions stories_link status 2>/dev/null; git commit -qm "status: post failed" || true
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+          N=$(gh issue list --state open --label health --search "post failing" --json number -q '.[0].number')
+          if [ -z "$N" ]; then gh label create health -c d73a4a 2>/dev/null || true; gh issue create -t "post failing" -l health -b "Run failed: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"; else gh issue comment "$N" -b "Failed again: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"; fi
+      - name: health (ok)
+        if: success()
+        run: |
+          python health.py post ok
+          git config user.name "cupomzo-bot"; git config user.email "contato@cupomzo.com.br"
+          git add -A out state suggestions stories_link status 2>/dev/null; git commit -qm "status: post ok" || true
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
