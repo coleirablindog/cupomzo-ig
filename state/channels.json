@@ -716,5 +716,58 @@
    "wf"
   ],
   "telegram_message_id": 35
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "11:20",
+  "kind": "offer",
+  "id": "9e367a87-cc4b-4df0-8b84-5d40e627449e",
+  "store": "amazon",
+  "external_id": "B0FJT5N7WF",
+  "code": null,
+  "title": "NBA 2K26 - PlayStation 5",
+  "tokens": [
+   "2k26",
+   "nba",
+   "playstation"
+  ],
+  "telegram_message_id": 36
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "11:20",
+  "kind": "offer",
+  "id": "b5ef73bf-38c8-465f-9e73-cdd85bb4de50",
+  "store": "mercadolivre",
+  "external_id": "MLB52847750",
+  "code": null,
+  "title": "Fones de Ouvido Bluetooth soundcore P41i da Anker",
+  "tokens": [
+   "anker",
+   "bluetooth",
+   "fones",
+   "ouvido",
+   "p41i",
+   "soundcore"
+  ],
+  "telegram_message_id": 37
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "11:20",
+  "kind": "offer",
+  "id": "05f3cd27-c23f-44a5-b5d6-8bfc21563a4e",
+  "store": "amazon",
+  "external_id": "B0H1T7241Z",
+  "code": null,
+  "title": "Barbie Casa dos Sonhos, Casa de Bonecas, 3+ Anos",
+  "tokens": [
+   "anos",
+   "barbie",
+   "bonecas",
+   "casa",
+   "sonhos"
+  ],
+  "telegram_message_id": 38
  }
 ]
