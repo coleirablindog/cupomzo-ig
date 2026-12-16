@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-16",
+ "time": "13:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "bb46e293-ad3c-4629-837b-4ca7e781de54",
+   "external_id": "MLB75611474",
+   "code": null,
+   "title": "Mini Drone de Combate BevaCat com Giro de 360° e 2 Baterias",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Mini Drone de Combate BevaCat com Giro de 360° e 2 Baterias!</b>\n\n💰 De <s>R$ 480,00</s> por <b>R$ 116,99</b>\n\n🔗 https://meli.la/2Bbrqgo\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 45
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "shopee",
+   "id": "ff6e5e2f-f8aa-43e2-bfd3-84b5f0871c0c",
+   "external_id": "1654822470.22799185652",
+   "code": null,
+   "title": "Smartwatch JIOYE Redondo com Chamada Bluetooth, à Prova d'Água, Fitness",
+   "caption": "🏷️ <b>SHOPEE</b>\n\n⚡ <b>Smartwatch JIOYE Redondo com Chamada Bluetooth, à Prova d'Água!</b>\n\n💰 De <s>R$ 703,23</s> por <b>R$ 218,00</b>\n\n🔗 https://s.shopee.com.br/1BOjXzm7Jc\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 46
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "375582fc-6ba6-4a99-bd9f-0b2b516c1c6d",
+   "external_id": "MLB5395202325",
+   "code": null,
+   "title": "Drone Profissional Câmera 4k Tela No Controle Para Iniciante Drone S156 Original",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Drone Profissional Câmera 4k Tela No Controle!</b>\n\n💰 De <s>R$ 1.998,00</s> por <b>R$ 628,55</b>\n\n🔗 https://meli.la/2AtRcnw\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 47
+    }
+   }
+  }
+ ]
+}
