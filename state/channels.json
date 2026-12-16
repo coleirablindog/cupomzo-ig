@@ -1553,5 +1553,23 @@
    "verduras"
   ],
   "telegram_message_id": 71
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "20:00",
+  "kind": "offer",
+  "id": "71636088-ce8e-4f71-bcb2-0a82ff18114d",
+  "store": "mercadolivre",
+  "external_id": "MLB43514330",
+  "code": null,
+  "title": "Cooktop itamaxi Itatiaia 5 Bocas Preto",
+  "tokens": [
+   "bocas",
+   "cooktop",
+   "itamaxi",
+   "itatiaia",
+   "preto"
+  ],
+  "telegram_message_id": 72
  }
 ]

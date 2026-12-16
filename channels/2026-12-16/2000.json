@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-16",
+ "time": "20:00",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "71636088-ce8e-4f71-bcb2-0a82ff18114d",
+   "external_id": "MLB43514330",
+   "code": null,
+   "title": "Cooktop itamaxi Itatiaia 5 Bocas Preto",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Cooktop itamaxi Itatiaia 5 Bocas Preto!</b>\n\n💰 De <s>R$ 879,99</s> por <b>R$ 357,00</b>\n\n🔗 https://meli.la/2SGLRCq\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 72
+    }
+   }
+  }
+ ]
+}
