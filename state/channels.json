@@ -1593,5 +1593,73 @@
    "ze"
   ],
   "telegram_message_id": 73
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "20:40",
+  "kind": "offer",
+  "id": "84af82a9-b6ec-42d6-b879-2fdec16fc18d",
+  "store": "mercadolivre",
+  "external_id": "MLB54067306",
+  "code": null,
+  "title": "Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi-Fi Alexa Google",
+  "tokens": [
+   "alexa",
+   "aspira",
+   "aspirador",
+   "fi",
+   "google",
+   "pano",
+   "passa",
+   "positivo",
+   "pra90",
+   "robo",
+   "varre",
+   "wi"
+  ],
+  "telegram_message_id": 74
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "20:40",
+  "kind": "offer",
+  "id": "afe786d9-48f0-4bd3-8c8a-543a2979e9d1",
+  "store": "amazon",
+  "external_id": "B00NHQF6MG",
+  "code": null,
+  "title": "LEGO Classic Caixa Grande De Peças Criativas",
+  "tokens": [
+   "caixa",
+   "classic",
+   "criativas",
+   "grande",
+   "lego"
+  ],
+  "telegram_message_id": 75
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "20:40",
+  "kind": "offer",
+  "id": "a725d766-e3c8-41b0-8720-2cd47da2283f",
+  "store": "mercadolivre",
+  "external_id": "MLB74423603",
+  "code": null,
+  "title": "Robô Aspirador de Pó V50 10000Pa, Varre Aspira e Passa Pano Mapeamento Avançado, Velds",
+  "tokens": [
+   "10000pa",
+   "aspira",
+   "aspirador",
+   "avancado",
+   "mapeamento",
+   "pano",
+   "passa",
+   "po",
+   "robo",
+   "v50",
+   "varre",
+   "velds"
+  ],
+  "telegram_message_id": 76
  }
 ]

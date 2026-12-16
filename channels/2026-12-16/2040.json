@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-16",
+ "time": "20:40",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "84af82a9-b6ec-42d6-b879-2fdec16fc18d",
+   "external_id": "MLB54067306",
+   "code": null,
+   "title": "Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi-Fi Alexa Google",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi!</b>\n\n💰 De <s>R$ 934,29</s> por <b>R$ 290,00</b>\n\n🔗 https://meli.la/2pK9VMx\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 74
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "afe786d9-48f0-4bd3-8c8a-543a2979e9d1",
+   "external_id": "B00NHQF6MG",
+   "code": null,
+   "title": "LEGO Classic Caixa Grande De Peças Criativas",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>LEGO Classic Caixa Grande De Peças Criativas!</b>\n\n💰 De <s>R$ 599,99</s> por <b>R$ 258,77</b>\n\n🔗 https://cupomzo.com.br/r/qqVz4\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 75
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "a725d766-e3c8-41b0-8720-2cd47da2283f",
+   "external_id": "MLB74423603",
+   "code": null,
+   "title": "Robô Aspirador de Pó V50 10000Pa, Varre Aspira e Passa Pano Mapeamento Avançado, Velds",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Robô Aspirador de Pó V50 10000Pa!</b>\n\n💰 De <s>R$ 2.499,00</s> por <b>R$ 1.049,00</b>\n\n🔗 https://meli.la/1VsjL3g\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 76
+    }
+   }
+  }
+ ]
+}
