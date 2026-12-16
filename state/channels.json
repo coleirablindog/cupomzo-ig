@@ -1198,5 +1198,57 @@
    "off"
   ],
   "telegram_message_id": 56
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:22",
+  "kind": "coupon",
+  "id": "shopee-jc-br1nd3f3l1z",
+  "store": "shopee",
+  "external_id": null,
+  "code": "BR1ND3F3L1Z",
+  "title": "Cupom Shopee: R$ 20 OFF em produtos selecionados acima de R$ 60",
+  "tokens": [],
+  "telegram_message_id": 57,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:22",
+  "kind": "coupon",
+  "id": "shopee-jc-4jud4extra",
+  "store": "shopee",
+  "external_id": null,
+  "code": "4JUD4EXTRA",
+  "title": "Cupom Shopee: R$ 10 OFF em produtos selecionados acima de R$ 40",
+  "tokens": [],
+  "telegram_message_id": 58,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:22",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-bsjmel1",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "BSJMEL1",
+  "title": "Cupom Mercado Livre: 20% OFF em produtos selecionados acima de R$ 149",
+  "tokens": [],
+  "telegram_message_id": 59,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "17:22",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-nbkp10",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "NBKP10",
+  "title": "Cupom Mercado Livre: 15% OFF em produtos selecionados acima de R$ 159",
+  "tokens": [],
+  "telegram_message_id": 59,
+  "source": "juaocupons"
  }
 ]
