@@ -1400,5 +1400,69 @@
    "turbo"
   ],
   "telegram_message_id": 64
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:20",
+  "kind": "offer",
+  "id": "ce91cd55-c346-4958-8edc-9d471e552e1c",
+  "store": "mercadolivre",
+  "external_id": "MLB67748548",
+  "code": null,
+  "title": "Soundcore Liberty Buds da Anker",
+  "tokens": [
+   "anker",
+   "buds",
+   "liberty",
+   "soundcore"
+  ],
+  "telegram_message_id": 65
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:20",
+  "kind": "offer",
+  "id": "27b4f7b9-c7a3-49ad-b35e-5a4a68e75298",
+  "store": "amazon",
+  "external_id": "B08JPLVFF7",
+  "code": null,
+  "title": "Cafeteira Expresso Nescafé Dolce Gusto, Arno, Genio S Basic DGS1, 220v",
+  "tokens": [
+   "220v",
+   "arno",
+   "basic",
+   "cafeteira",
+   "dgs1",
+   "dolce",
+   "expresso",
+   "genio",
+   "gusto",
+   "nescafe"
+  ],
+  "telegram_message_id": 66
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:20",
+  "kind": "offer",
+  "id": "bd39a15b-6636-4f2d-a6b3-337e85374fb9",
+  "store": "mercadolivre",
+  "external_id": "MLB44009823",
+  "code": null,
+  "title": "Cooktop Fit Line Fischer 4 Bocas Chama Rapida Trempe Iron Vidro Preto",
+  "tokens": [
+   "bocas",
+   "chama",
+   "cooktop",
+   "fischer",
+   "fit",
+   "iron",
+   "line",
+   "preto",
+   "rapida",
+   "trempe",
+   "vidro"
+  ],
+  "telegram_message_id": 67
  }
 ]
