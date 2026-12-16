@@ -658,5 +658,55 @@
    "mini"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "15:30",
+  "type": "coupon",
+  "id": "amazon-auto-73401",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Use o cupom Amazon e ganhe 40% OFF em Itens Selecionados",
+  "tokens": [
+   "40",
+   "amazon",
+   "cupom",
+   "ganhe",
+   "itens",
+   "off",
+   "selecionados",
+   "use"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "15:30",
+  "type": "story",
+  "id": "18deb3df-8ba9-436b-84db-1a26facabc79",
+  "store": "mercadolivre",
+  "external_id": "MLB64888914",
+  "code": null,
+  "title": "Headset Fone Gamer Bogast Cm7009 Microfone Removível Surround 40mm P3 Ps4 Ps5 Xbox Pc Celular Fone Com Fio P3",
+  "tokens": [
+   "40mm",
+   "bogast",
+   "celular",
+   "cm7009",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "microfone",
+   "p3",
+   "pc",
+   "ps4",
+   "ps5",
+   "removivel",
+   "surround",
+   "xbox"
+  ],
+  "dry_run": false
  }
 ]

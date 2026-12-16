@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-16",
+ "slot": "15:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-16/1530_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/1530_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "18deb3df-8ba9-436b-84db-1a26facabc79",
+  "store": "mercadolivre",
+  "external_id": "MLB64888914",
+  "title": "Headset Fone Gamer Bogast Cm7009 Microfone Removível Surround 40mm P3 Ps4 Ps5 Xbox Pc Celular Fone Com Fio P3",
+  "price": 176.31,
+  "old_price": 599.28,
+  "discount_pct": 71,
+  "savings": 422.97,
+  "trend": null,
+  "score": 484.0
+ },
+ "status": "pending_publish"
+}
