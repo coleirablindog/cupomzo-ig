@@ -452,5 +452,55 @@
    "ondas"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "09:30",
+  "type": "coupon",
+  "id": "shopee-live-20261216-doacoes",
+  "store": "shopee",
+  "external_id": null,
+  "code": null,
+  "title": "Shopee Doações: 50% de cashback em moedas (até R$ 50), resgate na página da Shopee",
+  "tokens": [
+   "50",
+   "ate",
+   "cashback",
+   "doacoes",
+   "moedas",
+   "na",
+   "pagina",
+   "resgate",
+   "shopee"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "09:30",
+  "type": "story",
+  "id": "9a59ae36-f19d-4949-9d0a-84f77f8f7091",
+  "store": "mercadolivre",
+  "external_id": "MLB73225147",
+  "code": null,
+  "title": "Drone Profissional GT8 4K Ultra HD Câmera Dupla FPV Controle Com Display 2 Baterias Recarregáveis GPS Sensor…",
+  "tokens": [
+   "4k",
+   "baterias",
+   "camera",
+   "controle",
+   "display",
+   "drone",
+   "dupla",
+   "fpv",
+   "gps",
+   "gt8",
+   "hd",
+   "profissional",
+   "recarregaveis",
+   "sensor",
+   "ultra"
+  ],
+  "dry_run": false
  }
 ]
