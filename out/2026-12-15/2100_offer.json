@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-15",
+ "slot": "21:00",
+ "type": "offer",
+ "dry_run": true,
+ "image": "out/2026-12-15/2100_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-15/2100_offer.jpg",
+ "caption": "Shampoo Antiqueda Dercos Energy+ Vichy 400g por R$ 114,94! Era R$ 186,90, economia de R$ 71,96 🧴✨ Fórmula com Aminexil para estimular e fortalecer os cabelos. Link na bio cupomzo.com.br Preços e disponibilidade podem mudar a qualquer momento.\n\n#shampoo #antiqueda #beleza #cabelosaudavel #vichy #desconto #ofertas #promocao #achadinhos #cupomdedesconto #belezabrasileira #cuidadoscabelo #mercadolivre #cupomzo",
+ "item": {
+  "id": "cf5cee61-9479-44f0-b168-edd4998b01da",
+  "store": "mercadolivre",
+  "external_id": "MLB19315994",
+  "title": "Shampoo Antiqueda Estimulante com Aminexil, Dercos Energy+ Vichy, 400g",
+  "price": 114.94,
+  "old_price": 186.9,
+  "discount_pct": 39,
+  "savings": 71.96,
+  "trend": null,
+  "score": 192.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 2552,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 285,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-15 21:00 kind=offer dry_run=True model=claude-haiku-4-5-20251001",
+  "ERR https://www.amazon.com.br/gp/bestsellers/ captcha page",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/",
+  "ERR https://www.amazon.com.br/gp/bestsellers/hi captcha page",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/hi captcha page",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 108 products with photo, 73 active coupons; amazon trending asins: 0",
+  "claude usage claude-haiku-4-5-20251001 2552 in 285 out"
+ ],
+ "status": "dry_run"
+}

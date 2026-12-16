@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-15",
+ "slot": "17:00",
+ "type": "offer",
+ "dry_run": true,
+ "image": "out/2026-12-15/1700_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-15/1700_offer.jpg",
+ "caption": "Capa de colchão elástica queen impermeável e matelada saindo por R$ 34,90! Economiza R$ 44 com 56% de desconto. Perfeita pra proteger contra manchas e umidade. 🛏️💰\n\nPreços e disponibilidade podem mudar a qualquer momento.\n\nLink na bio ou cupomzo.com.br\n\n#capadecolchao #colchao #protecao #impermeavel #casaedecoracao #promocao #achadinhos #cupomdedesconto #ofertas #mercadolivre #cupomzo #desconto #qualidade #manutencao",
+ "item": {
+  "id": "7c7d986f-57df-4fc8-a657-4eec927bc75a",
+  "store": "mercadolivre",
+  "external_id": "MLB4039471005",
+  "title": "Capa Protetor De Colchão Elástico Queen Impermeável Matelado",
+  "price": 34.9,
+  "old_price": 78.9,
+  "discount_pct": 56,
+  "savings": 44.0,
+  "trend": null,
+  "score": 246.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 2450,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 282,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-15 17:00 kind=offer dry_run=True model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/home",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/home",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 108 products with photo, 73 active coupons; amazon trending asins: 66",
+  "claude usage claude-haiku-4-5-20251001 2450 in 282 out"
+ ],
+ "status": "dry_run"
+}

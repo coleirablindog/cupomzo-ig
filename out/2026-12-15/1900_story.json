@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-15",
+ "slot": "19:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": true,
+ "image": "out/2026-12-15/1900_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-15/1900_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "b4a69930-c0e2-4840-914f-8674ff913faa",
+  "store": "mercadolivre",
+  "external_id": "MLB47366653",
+  "title": "Fogão de Mesa Elétrico INMA de 2 Bocas com Proteção contra Superaquecimento",
+  "price": 99.99,
+  "old_price": 168.65,
+  "discount_pct": 41,
+  "savings": 68.66,
+  "trend": null,
+  "score": 198.3
+ },
+ "status": "dry_run"
+}

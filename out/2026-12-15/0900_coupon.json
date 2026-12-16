@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-15",
+ "slot": "09:00",
+ "type": "coupon",
+ "dry_run": true,
+ "image": "out/2026-12-15/0900_coupon.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-15/0900_coupon.jpg",
+ "caption": "50% de cashback em produtos selecionados da Shopee! 🎉 É só ativar o cupom na loja e aproveitar. Regras e validade podem mudar na loja. Link na bio ou cupomzo.com.br 👍\n\n#cupomshopee #cashback #promocao #achadinhos #cupomdedesconto #ofertas #desconto #shopeeoferta #cupomzo",
+ "item": {
+  "id": "shopee-auto-73419",
+  "store": "shopee",
+  "external_id": null,
+  "title": "Use o cupom Shopee e ganhe 50% de cashback em produtos selecionados",
+  "price": null,
+  "old_price": null,
+  "discount_pct": null,
+  "savings": null,
+  "trend": null,
+  "score": 200.0,
+  "code": null,
+  "discount_text": "50% de cashback",
+  "expires_at": "2027-01-01T02:59:59+00:00"
+ },
+ "claude_usage": {
+  "input_tokens": 1824,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 191,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-15 09:00 kind=coupon dry_run=True model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/fashion",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/fashion",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 108 products with photo, 73 active coupons; amazon trending asins: 60",
+  "claude usage claude-haiku-4-5-20251001 1824 in 191 out"
+ ],
+ "status": "dry_run"
+}

@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-15",
+ "slot": "10:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": true,
+ "image": "out/2026-12-15/1030_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-15/1030_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "3dd53de2-134a-4879-8514-cc7b87c5c5c2",
+  "store": "mercadolivre",
+  "external_id": "MLB40562780",
+  "title": "Fone de Ouvido Bluetooth 5.4 soundcore P30i da Anker, Cancelamento de Ruído Adaptativo, Graves Poderosos, 45H de Reprodução, Estojo 2-em-1 com Suporte para Celular, IP54, Fone sem fio TWS, Rosa",
+  "price": 189.0,
+  "old_price": 389.0,
+  "discount_pct": 51,
+  "savings": 200.0,
+  "trend": null,
+  "score": 304.0
+ },
+ "status": "dry_run"
+}

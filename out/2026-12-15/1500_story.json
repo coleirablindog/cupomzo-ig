@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-15",
+ "slot": "15:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": true,
+ "image": "out/2026-12-15/1500_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-15/1500_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "8bb9bb30-2490-4e04-a185-1b60926bac04",
+  "store": "mercadolivre",
+  "external_id": "MLB72651911",
+  "title": "Bebedouro Gato Fonte Agua Gatos e Cães Silencioso Torneira Pet",
+  "price": 42.5,
+  "old_price": 99.9,
+  "discount_pct": 57,
+  "savings": 57.4,
+  "trend": null,
+  "score": 256.7
+ },
+ "status": "dry_run"
+}
