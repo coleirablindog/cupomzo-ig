@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-16",
+ "slot": "19:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-16/1930_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/1930_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "f1c0dea7-97a2-4fc9-943a-b3529a5d1488",
+  "store": "shopee",
+  "external_id": "1624177702.50467882199",
+  "title": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m 2,7m e 3m 2.500 galhos Premium e Tradicional",
+  "price": 99.9,
+  "old_price": 399.6,
+  "discount_pct": 75,
+  "savings": 299.7,
+  "trend": null,
+  "score": 449.9
+ },
+ "status": "pending_publish"
+}

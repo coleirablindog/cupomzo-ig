@@ -752,5 +752,63 @@
    "smartwatch"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:30",
+  "type": "offer",
+  "id": "d035ddc9-df24-4063-afb9-9f329845b6c5",
+  "store": "mercadolivre",
+  "external_id": "MLB72668460",
+  "code": null,
+  "title": "Robô Aspirador Kuanttum S10 Passa Pano 10000Pa Mapeamento Laser LDS Mapa Interativo Wi-Fi App Tuya Alexa Google Filtro…",
+  "tokens": [
+   "10000pa",
+   "alexa",
+   "app",
+   "aspirador",
+   "fi",
+   "filtro",
+   "google",
+   "interativo",
+   "kuanttum",
+   "laser",
+   "lds",
+   "mapa",
+   "mapeamento",
+   "pano",
+   "passa",
+   "robo",
+   "s10",
+   "tuya",
+   "wi"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:30",
+  "type": "story",
+  "id": "f1c0dea7-97a2-4fc9-943a-b3529a5d1488",
+  "store": "shopee",
+  "external_id": "1624177702.50467882199",
+  "code": null,
+  "title": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m 2,7m e 3m 2.500 galhos Premium e Tradicional",
+  "tokens": [
+   "1m",
+   "3m",
+   "4m",
+   "500",
+   "5m",
+   "7m",
+   "8m",
+   "arvore",
+   "galhos",
+   "natal",
+   "pinheiro",
+   "premium",
+   "tradicional"
+  ],
+  "dry_run": false
  }
 ]
