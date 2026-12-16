@@ -67,9 +67,13 @@ def short_title(t, n=70):
     return " ".join(words).rstrip(" .,:;-–|!") + "!"
 
 # ---------------------------------------------------------------- captions
+def store_tag(store):
+    name = STORES.get(store or "", store or "LOJA")
+    return f"🏷️ <b>{esc(name.upper())}</b>"
+
 def caption(p, lightning=None):
     title = esc(short_title(p.get("title")))
-    lines = []
+    lines = [store_tag(p.get("store"))]
     if lightning:
         lines += ["<b>⚡ PROMOÇÃO RELÂMPAGO</b>", f"<b>{title}</b>", ""]
     else:
@@ -106,7 +110,7 @@ def coupon_scope(c):
 def coupon_caption(c):
     store = STORES.get(c["store"], c["store"])
     disc = (c.get("discount_text") or "").strip()
-    lines = [f"🔥 <b>Cupom {esc(store)} em {esc(coupon_scope(c))}</b>", "", f"🏷️ <b>{esc(disc)}</b>"]
+    lines = [store_tag(c.get("store")), f"🔥 <b>Cupom {esc(store)} em {esc(coupon_scope(c))}</b>", "", f"🏷️ <b>{esc(disc)}</b>"]
     if c.get("min_purchase_brl"):
         try: lines.append(f"🛒 Compra mínima: {brl(float(c['min_purchase_brl']))}")
         except Exception: pass
