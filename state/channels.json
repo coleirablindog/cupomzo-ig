@@ -1328,5 +1328,77 @@
   "tokens": [],
   "telegram_message_id": 61,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:00",
+  "kind": "offer",
+  "id": "e8522c62-3a6e-42b2-8f3a-c77d274be70e",
+  "store": "mercadolivre",
+  "external_id": "MLB79386651",
+  "code": null,
+  "title": "Fone Bluetooth Open Ear Clip Esportivo Sem Fio para Academia e Corrida Monoise Q15 4 Microfones ENC Graves Potentes…",
+  "tokens": [
+   "academia",
+   "bluetooth",
+   "clip",
+   "corrida",
+   "ear",
+   "enc",
+   "esportivo",
+   "fio",
+   "fone",
+   "graves",
+   "microfones",
+   "monoise",
+   "open",
+   "potentes",
+   "q15",
+   "sem"
+  ],
+  "telegram_message_id": 62
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:00",
+  "kind": "offer",
+  "id": "e1c65a13-ead5-4107-a80c-f9e7d5c6607c",
+  "store": "amazon",
+  "external_id": "B09ZHD2YXP",
+  "code": null,
+  "title": "Philips Walita Cafeteira Espresso Superautomática Série 1200, 15 Bar, 110V",
+  "tokens": [
+   "110v",
+   "1200",
+   "15",
+   "bar",
+   "cafeteira",
+   "espresso",
+   "philips",
+   "serie",
+   "superautomatica",
+   "walita"
+  ],
+  "telegram_message_id": 63
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:00",
+  "kind": "offer",
+  "id": "3273e661-c794-4e73-b073-c913649b20ae",
+  "store": "mercadolivre",
+  "external_id": "MLB36753783",
+  "code": null,
+  "title": "Cooktop De Indução Pctq1 Função Turbo 4 Bocas Philco",
+  "tokens": [
+   "bocas",
+   "cooktop",
+   "funcao",
+   "inducao",
+   "pctq1",
+   "philco",
+   "turbo"
+  ],
+  "telegram_message_id": 64
  }
 ]
