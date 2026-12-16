@@ -651,5 +651,70 @@
    "use"
   ],
   "telegram_message_id": 32
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "11:00",
+  "kind": "offer",
+  "id": "f4d5b82e-548b-45a2-97d9-23ddc18ebca5",
+  "store": "amazon",
+  "external_id": "B0C51C4ZTZ",
+  "code": null,
+  "title": "Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch",
+  "tokens": [
+   "127v",
+   "13",
+   "750w",
+   "bosch",
+   "furadeira",
+   "gsb",
+   "impacto",
+   "maleta",
+   "re"
+  ],
+  "telegram_message_id": 33
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "11:00",
+  "kind": "offer",
+  "id": "f3985401-2069-4582-86e6-445a8b48a32e",
+  "store": "mercadolivre",
+  "external_id": "MLB81806448",
+  "code": null,
+  "title": "Ventilador De Teto 36\" Antuvi Silencioso 3 Pás Com Luz Led E Controle Remoto",
+  "tokens": [
+   "36",
+   "antuvi",
+   "controle",
+   "led",
+   "luz",
+   "pas",
+   "remoto",
+   "silencioso",
+   "teto",
+   "ventilador"
+  ],
+  "telegram_message_id": 34
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "11:00",
+  "kind": "offer",
+  "id": "34ab8dc9-7803-4a25-b74d-ac4a64f2d5ae",
+  "store": "amazon",
+  "external_id": "B0F2JMYPQ9",
+  "code": null,
+  "title": "WAP Parafusadeira e Furadeira de Impacto WF 12K4.2 3/8\" 12V",
+  "tokens": [
+   "12k4",
+   "12v",
+   "furadeira",
+   "impacto",
+   "parafusadeira",
+   "wap",
+   "wf"
+  ],
+  "telegram_message_id": 35
  }
 ]
