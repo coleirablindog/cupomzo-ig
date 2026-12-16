@@ -8,10 +8,13 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import offers, render, captions, trends
 
 TZ = datetime.timezone(datetime.timedelta(hours=-3))  # America/Fortaleza, no DST
-SCHEDULE = [("07:30", "offer"), ("09:00", "coupon"), ("10:30", "offer"), ("12:00", "offer"), ("13:30", "promo"),
-            ("15:00", "coupon"), ("17:00", "offer"), ("19:00", "offer"), ("21:00", "offer")]
-STORY_SLOTS = {"10:30", "15:00", "19:00"}          # extra automatic Story (API, media_type=STORIES) at these runs
-LINK_STORY_SLOT, LINK_STORY_TIMES = "07:30", ["11:00", "16:00", "20:30"]  # daily batch for manual link-sticker Stories
+# America/Fortaleza. Janela permitida para qualquer postagem: 08:00 ate 00:00.
+# 9 posts no feed por dia, cada rodada tambem publica 1 Story automatico (9 Stories/dia).
+SCHEDULE = [("08:00", "offer"), ("09:30", "coupon"), ("11:00", "offer"), ("12:30", "offer"), ("14:00", "promo"),
+            ("15:30", "coupon"), ("17:30", "offer"), ("19:30", "offer"), ("21:30", "offer")]
+WINDOW_START, WINDOW_END = "08:00", "23:59"
+STORY_SLOTS = {s for s, _ in SCHEDULE}             # 1 Story automatico (API, media_type=STORIES) por rodada = 9/dia
+LINK_STORY_SLOT, LINK_STORY_TIMES = "08:00", ["11:00", "16:00", "20:30"]  # lote diario para Stories com link (manual)
 MODEL = os.environ.get("CLAUDE_MODEL") or "claude-haiku-4-5-20251001"
 IG_HANDLE = os.environ.get("IG_HANDLE") or "cupomzo"
 ALLOWED_HOSTS = ("amazon.com.br", "amzn.to", "mercadolivre.com.br", "mercadolibre.com", "meli.la", "shopee.com.br", "s.shopee.com.br", "shope.ee")
@@ -196,6 +199,11 @@ def main():
     if a.slot: slot = a.slot
     else:  # latest slot at or before now (cron may be delayed)
         hm = now.strftime("%H:%M"); past = [s for s, _ in SCHEDULE if s <= hm]; slot = past[-1] if past else SCHEDULE[0][0]
+    hm_now = now.strftime("%H:%M")
+    if not a.date and not (WINDOW_START <= hm_now <= WINDOW_END):
+        L("outside posting window 08:00-00:00 Fortaleza; nothing posted", hm_now); return
+    if slot not in dict(SCHEDULE):
+        L("slot not in schedule (old cron time?); nothing posted", slot); return
     kind = dict(SCHEDULE)[slot]
     dry = (os.environ.get("DRY_RUN", "true").lower() != "false")
     hist = json.load(open(a.state)) if os.path.exists(a.state) else []
