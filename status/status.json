@@ -1,14 +1,16 @@
 {
  "post": {
-  "consecutive_failures": 1,
-  "last_run": "2026-12-15T23:04:59-03:00",
-  "last_result": "fail",
-  "detail": "run failed",
+  "consecutive_failures": 0,
+  "last_run": "2026-12-16T08:15:42-03:00",
+  "last_result": "ok",
+  "detail": "",
   "dry_run": "false",
-  "run_url": "https://github.com/coleirablindog/cupomzo-ig/actions/runs/49698224983",
+  "run_url": "https://github.com/coleirablindog/cupomzo-ig/actions/runs/49783526875",
   "last_outputs": [
-   "out/2026-12-15/0730_offer.json"
-  ]
+   "out/2026-12-16/0800_offer.json",
+   "out/2026-12-16/0800_story.json"
+  ],
+  "last_ok": "2026-12-16T08:15:42-03:00"
  },
- "updated": "2026-12-15T23:04:59-03:00"
+ "updated": "2026-12-16T08:15:42-03:00"
 }
