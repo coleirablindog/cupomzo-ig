@@ -1464,5 +1464,47 @@
    "vidro"
   ],
   "telegram_message_id": 67
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:40",
+  "kind": "offer",
+  "id": "c62ee475-b5e9-4727-95c3-189bf6d95797",
+  "store": "mercadolivre",
+  "external_id": "MLB68574984",
+  "code": null,
+  "title": "Fone De Ouvido Bluetooth 6.1 soundcore Space 2 da Anker",
+  "tokens": [
+   "anker",
+   "bluetooth",
+   "fone",
+   "ouvido",
+   "soundcore",
+   "space"
+  ],
+  "telegram_message_id": 68
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "19:40",
+  "kind": "offer",
+  "id": "25c8872d-dd34-45da-b713-30196e42babc",
+  "store": "shopee",
+  "external_id": "1146529360.58166421663",
+  "code": null,
+  "title": "Espelho Retangular com Moldura em Couro Decorativo para Hall Closet Quarto, 100x35 90x40",
+  "tokens": [
+   "100x35",
+   "90x40",
+   "closet",
+   "couro",
+   "decorativo",
+   "espelho",
+   "hall",
+   "moldura",
+   "quarto",
+   "retangular"
+  ],
+  "telegram_message_id": 69
  }
 ]

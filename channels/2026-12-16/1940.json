@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-16",
+ "time": "19:40",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "c62ee475-b5e9-4727-95c3-189bf6d95797",
+   "external_id": "MLB68574984",
+   "code": null,
+   "title": "Fone De Ouvido Bluetooth 6.1 soundcore Space 2 da Anker",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone De Ouvido Bluetooth 6.1 soundcore Space 2 da Anker!</b>\n\n💰 De <s>R$ 2.099,00</s> por <b>R$ 799,00</b>\n\n🔗 https://meli.la/236fAtz\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 68
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "shopee",
+   "id": "25c8872d-dd34-45da-b713-30196e42babc",
+   "external_id": "1146529360.58166421663",
+   "code": null,
+   "title": "Espelho Retangular com Moldura em Couro Decorativo para Hall Closet Quarto, 100x35 90x40",
+   "caption": "🏷️ <b>SHOPEE</b>\n\n⚡ <b>Espelho Retangular com Moldura em Couro Decorativo!</b>\n\n💰 De <s>R$ 222,73</s> por <b>R$ 49,00</b>\n\n🔗 https://s.shopee.com.br/3qPUiqQ2x7\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 69
+    }
+   }
+  }
+ ]
+}
