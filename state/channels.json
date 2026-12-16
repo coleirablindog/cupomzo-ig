@@ -1,0 +1,61 @@
+[
+ {
+  "date": "2026-12-16",
+  "slot": "01:09",
+  "id": "71883a05-4a47-4aa4-bd0b-70191e4e8291",
+  "store": "amazon",
+  "external_id": "B08R91NTHY",
+  "title": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
+  "tokens": [
+   "12l",
+   "220v",
+   "air",
+   "fritadeira",
+   "fryer",
+   "pfr2200p",
+   "philco",
+   "pt"
+  ],
+  "telegram_message_id": 3
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "01:09",
+  "id": "a0cba3f4-a7a9-4ee4-89ec-14d67ec108ea",
+  "store": "mercadolivre",
+  "external_id": "MLB43514990",
+  "title": "Lixeira Inteligente Automática Redonda Recarregável USB‐C Sensor para Cozinha Banheiro Escritório",
+  "tokens": [
+   "automatica",
+   "banheiro",
+   "cozinha",
+   "escritorio",
+   "inteligente",
+   "lixeira",
+   "recarregavel",
+   "redonda",
+   "sensor",
+   "usbc"
+  ],
+  "telegram_message_id": 4
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "01:09",
+  "id": "d34ee3dd-d901-4aea-b8b9-5901c48f702a",
+  "store": "amazon",
+  "external_id": "B0FDX5NC1G",
+  "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+  "tokens": [
+   "40mm",
+   "ai",
+   "bt",
+   "galaxy",
+   "grafite",
+   "samsung",
+   "smartwatch",
+   "watch8"
+  ],
+  "telegram_message_id": 5
+ }
+]
