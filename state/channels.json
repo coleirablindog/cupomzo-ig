@@ -769,5 +769,75 @@
    "sonhos"
   ],
   "telegram_message_id": 38
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "12:37",
+  "kind": "offer",
+  "id": "cd36e5ff-a44a-4bba-9660-97a3a9436c12",
+  "store": "mercadolivre",
+  "external_id": "MLB7505325802",
+  "code": null,
+  "title": "Fone De Ouvido Monster Ac530 Bluetooth Sem Fio 6.0 Esportes Preto",
+  "tokens": [
+   "ac530",
+   "bluetooth",
+   "esportes",
+   "fio",
+   "fone",
+   "monster",
+   "ouvido",
+   "preto",
+   "sem"
+  ],
+  "telegram_message_id": 39
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "12:37",
+  "kind": "offer",
+  "id": "8c3c0190-f29c-4b4d-802f-fd4362bfbb30",
+  "store": "amazon",
+  "external_id": "B0DXR7GNWJ",
+  "code": null,
+  "title": "Apple iPhone 16e de 128 GB — Preto",
+  "tokens": [
+   "128",
+   "16e",
+   "apple",
+   "gb",
+   "iphone",
+   "preto"
+  ],
+  "telegram_message_id": 40
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "12:37",
+  "kind": "offer",
+  "id": "18deb3df-8ba9-436b-84db-1a26facabc79",
+  "store": "mercadolivre",
+  "external_id": "MLB64888914",
+  "code": null,
+  "title": "Headset Fone Gamer Bogast Cm7009 Microfone Removível Surround 40mm P3 Ps4 Ps5 Xbox Pc Celular Fone Com Fio P3",
+  "tokens": [
+   "40mm",
+   "bogast",
+   "celular",
+   "cm7009",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "microfone",
+   "p3",
+   "pc",
+   "ps4",
+   "ps5",
+   "removivel",
+   "surround",
+   "xbox"
+  ],
+  "telegram_message_id": 41
  }
 ]
