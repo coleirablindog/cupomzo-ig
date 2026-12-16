@@ -623,5 +623,40 @@
    "upgrade"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "14:00",
+  "type": "promo",
+  "id": "promo-2026-12-16",
+  "store": null,
+  "external_id": null,
+  "code": null,
+  "title": "promo site",
+  "tokens": [
+   "promo",
+   "site"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "14:00",
+  "type": "story",
+  "id": "bb46e293-ad3c-4629-837b-4ca7e781de54",
+  "store": "mercadolivre",
+  "external_id": "MLB75611474",
+  "code": null,
+  "title": "Mini Drone de Combate BevaCat com Giro de 360° e 2 Baterias",
+  "tokens": [
+   "360",
+   "baterias",
+   "bevacat",
+   "combate",
+   "drone",
+   "giro",
+   "mini"
+  ],
+  "dry_run": false
  }
 ]

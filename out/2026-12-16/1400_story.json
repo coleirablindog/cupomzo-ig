@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-16",
+ "slot": "14:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-16/1400_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/1400_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "bb46e293-ad3c-4629-837b-4ca7e781de54",
+  "store": "mercadolivre",
+  "external_id": "MLB75611474",
+  "title": "Mini Drone de Combate BevaCat com Giro de 360° e 2 Baterias",
+  "price": 116.99,
+  "old_price": 480.0,
+  "discount_pct": 76,
+  "savings": 363.01,
+  "trend": null,
+  "score": 485.5
+ },
+ "status": "pending_publish"
+}
