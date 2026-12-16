@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-16",
+ "time": "01:19",
+ "forced": true,
+ "offers": [
+  {
+   "store": "amazon",
+   "id": "71883a05-4a47-4aa4-bd0b-70191e4e8291",
+   "title": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
+   "caption": "⚡ <b>Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V!</b>\n\n💰 De <s>R$ 1.199,90</s> por <b>R$ 419,00</b>\n🔗 https://cupomzo.com.br/ir/71883a05-4a47-4aa4-bd0b-70191e4e8291\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 6
+    }
+   }
+  },
+  {
+   "store": "mercadolivre",
+   "id": "a0cba3f4-a7a9-4ee4-89ec-14d67ec108ea",
+   "title": "Lixeira Inteligente Automática Redonda Recarregável USB‐C Sensor para Cozinha Banheiro Escritório",
+   "caption": "⚡ <b>Lixeira Inteligente Automática Redonda Recarregável USB‐C Sensor para!</b>\n\n💰 De <s>R$ 259,00</s> por <b>R$ 62,99</b>\n🔗 https://cupomzo.com.br/ir/a0cba3f4-a7a9-4ee4-89ec-14d67ec108ea\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 7
+    }
+   }
+  },
+  {
+   "store": "amazon",
+   "id": "0ae8d959-32a3-45b7-b42d-ed3da6dd311c",
+   "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+   "caption": "⚡ <b>Smartwatch Samsung Galaxy Fit3 Display 1.6&quot; Grafite!</b>\n\n💰 De <s>R$ 549,00</s> por <b>R$ 193,80</b>\n🔗 https://cupomzo.com.br/ir/0ae8d959-32a3-45b7-b42d-ed3da6dd311c\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 8
+    }
+   }
+  }
+ ]
+}
