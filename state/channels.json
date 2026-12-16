@@ -1571,5 +1571,27 @@
    "preto"
   ],
   "telegram_message_id": 72
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "20:20",
+  "kind": "offer",
+  "id": "4caba42a-4b09-43b1-9dbd-9fb0d31b3a96",
+  "store": "mercadolivre",
+  "external_id": "MLB79784522",
+  "code": null,
+  "title": "Drone Controle Remoto Futebol Voador Ze-k26max Um Presente Preto",
+  "tokens": [
+   "controle",
+   "drone",
+   "futebol",
+   "k26max",
+   "presente",
+   "preto",
+   "remoto",
+   "voador",
+   "ze"
+  ],
+  "telegram_message_id": 73
  }
 ]
