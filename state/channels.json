@@ -584,5 +584,72 @@
    "uhd"
   ],
   "telegram_message_id": 29
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "10:40",
+  "kind": "offer",
+  "id": "d319b368-0d39-4930-bee8-fcd5a89ec295",
+  "store": "amazon",
+  "external_id": "B0FT4NW811",
+  "code": null,
+  "title": "Cadeira Gamer Fox Racer Luna com Apoio de Pés UT-B200 Azul",
+  "tokens": [
+   "apoio",
+   "azul",
+   "b200",
+   "cadeira",
+   "fox",
+   "gamer",
+   "luna",
+   "pes",
+   "racer",
+   "ut"
+  ],
+  "telegram_message_id": 30
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "10:40",
+  "kind": "offer",
+  "id": "979509de-c0c3-4ada-8480-44c4a9f835b4",
+  "store": "mercadolivre",
+  "external_id": "MLB41370035",
+  "code": null,
+  "title": "Fone de Ouvido Monster E62 Open-Ear Bluetooth, com Cancelamento de Ruído e Microfone",
+  "tokens": [
+   "bluetooth",
+   "cancelamento",
+   "e62",
+   "ear",
+   "fone",
+   "microfone",
+   "monster",
+   "open",
+   "ouvido",
+   "ruido"
+  ],
+  "telegram_message_id": 31
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "10:40",
+  "kind": "coupon",
+  "id": "amazon-auto-73401",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Use o cupom Amazon e ganhe 40% OFF em Itens Selecionados",
+  "tokens": [
+   "40",
+   "amazon",
+   "cupom",
+   "ganhe",
+   "itens",
+   "off",
+   "selecionados",
+   "use"
+  ],
+  "telegram_message_id": 32
  }
 ]
