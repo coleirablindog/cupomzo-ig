@@ -34,6 +34,11 @@ def esc(s):
     return html.escape(str(s), quote=False)   # Telegram HTML text: only & < > need escaping; quotes stay readable
 
 # ---------------------------------------------------------------- links
+def has_short_affiliate(item):
+    aff = (item.get("affiliate_url") or "").strip()
+    host = (urllib.parse.urlparse(aff).hostname or "").lower()
+    return aff.startswith("https://") and host in SHORT_HOSTS
+
 def post_link(item):
     """Short affiliate link if the DB has one, else the short Cupomzo redirect cupomzo.com.br/r/<short_code>
     (assigned in the DB on first use, only for products posted on Telegram). Falls back to /ir/<id> if the
@@ -350,6 +355,9 @@ def main():
             c = pl.eligible_offers(P, sig, [], today, 1, picks[-1]["store"] if picks else None, exclude=tried)
             if not c: break
             p = c[0]; tried.add(p["id"])
+            # Lu 2026-12-16: Mercado Livre posts must use the product's meli.la short link; skip ML products without one
+            if p.get("store") == "mercadolivre" and not has_short_affiliate(p):
+                print("skip ML sem meli.la", p["id"], p["title"][:50]); continue
             if posted_recently(p, chist + run_hist, now) or posted_ig_today(p, ig, today) or \
                any(pl.jacc(pl.toks(p["title"]), pl.toks(q["title"])) >= pl.SAME_TITLE_JACCARD for q in picks):
                 continue
