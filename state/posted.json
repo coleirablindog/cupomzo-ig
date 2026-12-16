@@ -502,5 +502,23 @@
    "ultra"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "10:18",
+  "type": "offer",
+  "id": "8fe06046-df8d-4380-94d1-17985046261f",
+  "store": "mercadolivre",
+  "external_id": "MLB44787399",
+  "title": "Soundcore V20i da Anker, Fone de Ouvido Bluetooth 5.4 Aberto Esportivo"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "10:18",
+  "type": "story",
+  "id": "8fe06046-df8d-4380-94d1-17985046261f",
+  "store": "mercadolivre",
+  "external_id": "MLB44787399",
+  "title": "Soundcore V20i da Anker, Fone de Ouvido Bluetooth 5.4 Aberto Esportivo"
  }
 ]
