@@ -1483,5 +1483,50 @@
    "unissex"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "17:30",
+  "type": "offer",
+  "id": "386855af-124e-450c-869c-8319dee294a2",
+  "store": "mercadolivre",
+  "external_id": "MLB67993151",
+  "code": null,
+  "title": "Robô Aspirador Pó S10 Wifi Aplicativo Tuya 10.000Pa Laser Lds Robot Vacuum Cor Branco Bivolt",
+  "tokens": [
+   "000pa",
+   "10",
+   "aplicativo",
+   "aspirador",
+   "bivolt",
+   "branco",
+   "cor",
+   "laser",
+   "lds",
+   "po",
+   "robo",
+   "robot",
+   "s10",
+   "tuya",
+   "vacuum",
+   "wifi"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "17:30",
+  "type": "story",
+  "id": "ef97412b-43b5-4797-9fc1-45c7c4bb3918",
+  "store": "amazon",
+  "external_id": "B0GV216S7D",
+  "code": null,
+  "title": "Tênis Mizuno Virtue 2",
+  "tokens": [
+   "mizuno",
+   "tenis",
+   "virtue"
+  ],
+  "dry_run": false
  }
 ]

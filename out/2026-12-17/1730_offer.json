@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-17",
+ "slot": "17:30",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-17/1730_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/1730_offer.jpg",
+ "caption": "Robô aspirador com 70% de desconto! Sai por R$ 890,10 (era R$ 2.999). Wi-Fi, app Tuya, sucção 10.000Pa e laser LDS. Economia de mais de R$ 2 mil! 🤖💨 Link na bio cupomzo.com.br\n\nPreços e disponibilidade podem mudar a qualquer momento.\n\n#robotaspirador #aspiradorrobo #limpeza #eletrodomesticos #promocao #achadinhos #cupomdedesconto #ofertas #mercadolivre #desconto70 #casainteligente #wifi #tuya #cupomzo",
+ "item": {
+  "id": "386855af-124e-450c-869c-8319dee294a2",
+  "store": "mercadolivre",
+  "external_id": "MLB67993151",
+  "title": "Robô Aspirador Pó S10 Wifi Aplicativo Tuya 10.000Pa Laser Lds Robot Vacuum Cor Branco Bivolt",
+  "price": 890.1,
+  "old_price": 2999.0,
+  "discount_pct": 70,
+  "savings": 2108.9,
+  "trend": null,
+  "score": 480.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 3068,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 317,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-17 17:30 kind=offer dry_run=False model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/",
+  "ERR https://www.amazon.com.br/gp/bestsellers/hpc captcha page",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/hpc",
+  "ERR https://www.amazon.com.br/gp/bestsellers/pet-products captcha page",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/pet-products",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 1179 products with photo, 109 active coupons; amazon trending asins: 36",
+  "claude usage claude-haiku-4-5-20251001 3068 in 317 out"
+ ],
+ "status": "pending_publish"
+}

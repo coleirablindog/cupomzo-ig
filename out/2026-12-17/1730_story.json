@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "slot": "17:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-17/1730_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/1730_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "ef97412b-43b5-4797-9fc1-45c7c4bb3918",
+  "store": "amazon",
+  "external_id": "B0GV216S7D",
+  "title": "Tênis Mizuno Virtue 2",
+  "price": 184.35,
+  "old_price": 499.99,
+  "discount_pct": 63,
+  "savings": 315.64,
+  "trend": null,
+  "score": 409.8
+ },
+ "status": "pending_publish"
+}

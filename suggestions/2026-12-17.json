@@ -1098,5 +1098,65 @@
   "kind": "mais_vendidos",
   "category": "geral",
   "url": "https://www.amazon.com.br/dp/B081FKSGPP"
+ },
+ "B0CZTTSHB7": {
+  "store": "amazon",
+  "external_id": "B0CZTTSHB7",
+  "rank": 1,
+  "title": "Ou Borrifador Multiuso de Plástico 500ml Bege Linha Flow",
+  "live_price": 16.98,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B0CZTTSHB7"
+ },
+ "B077PJDFP5": {
+  "store": "amazon",
+  "external_id": "B077PJDFP5",
+  "rank": 2,
+  "title": "Cloro Genco L.E Mult 3x1-10kg",
+  "live_price": 194.9,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B077PJDFP5"
+ },
+ "B0782RLL5F": {
+  "store": "amazon",
+  "external_id": "B0782RLL5F",
+  "rank": 3,
+  "title": "Raid Repelente Elétrico Líquido 45 Noites, 2 Refis de 32,9ml",
+  "live_price": 24.79,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B0782RLL5F"
+ },
+ "B07VR6ZRCM": {
+  "store": "amazon",
+  "external_id": "B07VR6ZRCM",
+  "rank": 4,
+  "title": "Forth Formicida em Gel, Seringa, Exterminação de Formigas Doceiras, Ação Sistêmica, 10g",
+  "live_price": 12.67,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B07VR6ZRCM"
+ },
+ "B07G5J99H1": {
+  "store": "amazon",
+  "external_id": "B07G5J99H1",
+  "rank": 5,
+  "title": "Inseticida Aerossol JIMO Cupim, Contra Brocas e Formigas, 400ml | Alto Poder Residual e de Penetração",
+  "live_price": 36.16,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B07G5J99H1"
+ },
+ "B07TWXS41Y": {
+  "store": "amazon",
+  "external_id": "B07TWXS41Y",
+  "rank": 6,
+  "title": "Forth Baraticida, Isca em Gel, Imidacloprid, Seringa, Bico Dosador, 10g",
+  "live_price": 6.5,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B07TWXS41Y"
  }
 }
