@@ -3479,5 +3479,70 @@
    "videogame"
   ],
   "telegram_message_id": 155
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "15:00",
+  "kind": "offer",
+  "id": "51aae903-568a-43d5-b11a-06c080a26a04",
+  "store": "mercadolivre",
+  "external_id": "MLB40168015",
+  "code": null,
+  "title": "Fone de Ouvido Filwans HZero Over-ear Bluetooth com Cancelamento de Ruído e Bateria de 80h",
+  "tokens": [
+   "80h",
+   "bateria",
+   "bluetooth",
+   "cancelamento",
+   "ear",
+   "filwans",
+   "fone",
+   "hzero",
+   "ouvido",
+   "over",
+   "ruido"
+  ],
+  "telegram_message_id": 156
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "15:00",
+  "kind": "offer",
+  "id": "05f3cd27-c23f-44a5-b5d6-8bfc21563a4e",
+  "store": "amazon",
+  "external_id": "B0H1T7241Z",
+  "code": null,
+  "title": "Barbie Casa dos Sonhos, Casa de Bonecas, 3+ Anos",
+  "tokens": [
+   "anos",
+   "barbie",
+   "bonecas",
+   "casa",
+   "sonhos"
+  ],
+  "telegram_message_id": 157
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "15:00",
+  "kind": "offer",
+  "id": "979509de-c0c3-4ada-8480-44c4a9f835b4",
+  "store": "mercadolivre",
+  "external_id": "MLB41370035",
+  "code": null,
+  "title": "Fone de Ouvido Monster E62 Open-Ear Bluetooth, com Cancelamento de Ruído e Microfone",
+  "tokens": [
+   "bluetooth",
+   "cancelamento",
+   "e62",
+   "ear",
+   "fone",
+   "microfone",
+   "monster",
+   "open",
+   "ouvido",
+   "ruido"
+  ],
+  "telegram_message_id": 158
  }
 ]
