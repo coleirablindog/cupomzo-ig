@@ -1320,5 +1320,51 @@
    "verona"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "11:00",
+  "type": "offer",
+  "id": "cce4b3fa-9885-4598-9ad9-c348b6b96c14",
+  "store": "mercadolivre",
+  "external_id": "MLB7910917552",
+  "code": null,
+  "title": "Fone Bluetooth Tradutor Ai Esportivo Gancho Preto Masculino Preto",
+  "tokens": [
+   "ai",
+   "bluetooth",
+   "esportivo",
+   "fone",
+   "gancho",
+   "masculino",
+   "preto",
+   "tradutor"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "11:00",
+  "type": "story",
+  "id": "36b285ef-404f-4a90-b92d-6f3aa6da5586",
+  "store": "amazon",
+  "external_id": "B0DLXVM1SZ",
+  "code": null,
+  "title": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e…",
+  "tokens": [
+   "20v",
+   "238i",
+   "42",
+   "bateria",
+   "bivolt",
+   "furadeira",
+   "impacto",
+   "maleta",
+   "parafusadeira",
+   "pfv",
+   "velocidades",
+   "vonder"
+  ],
+  "dry_run": false
  }
 ]

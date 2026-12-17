@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "slot": "11:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-17/1100_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/1100_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "36b285ef-404f-4a90-b92d-6f3aa6da5586",
+  "store": "amazon",
+  "external_id": "B0DLXVM1SZ",
+  "title": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e…",
+  "price": 208.99,
+  "old_price": 543.78,
+  "discount_pct": 62,
+  "savings": 334.79,
+  "trend": null,
+  "score": 415.4
+ },
+ "status": "pending_publish"
+}
