@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-17",
+ "time": "09:00",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "56aa324d-6e01-4e96-8ba1-71ece4b715f7",
+   "external_id": "MLB29349067",
+   "code": null,
+   "title": "Mini Drone SJRC L600 Pro Max 8K com Câmera e 2 Baterias",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Mini Drone SJRC L600 Pro Max 8K com Câmera e 2 Baterias!</b>\n\n💰 De <s>R$ 4.588,00</s> por <b>R$ 1.249,00</b>\n\n🔗 https://meli.la/1UG5x3A\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 122
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "743f24d2-4fbc-4ff2-9da2-cd9a071b30eb",
+   "external_id": "B0BQ7KJ9NV",
+   "code": null,
+   "title": "Monitor UHD Samsung 32\", 4K, HDMI, Display Port, Freesync, Preto, Série UJ59",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Monitor UHD Samsung 32\", 4K, HDMI, Display Port, Freesync, Preto!</b>\n\n💰 De <s>R$ 2.099,00</s> por <b>R$ 1.170,87</b>\n\n🔗 https://cupomzo.com.br/r/wXEaY\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 123
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73580",
+   "external_id": null,
+   "code": null,
+   "title": "Garanta 20% OFF em Brinquedos com cupom Amazon",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Brinquedos</b>\n\n🏷️ <b>20% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73580\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 124
+    }
+   }
+  }
+ ]
+}

@@ -2701,5 +2701,71 @@
    "turbo"
   ],
   "telegram_message_id": 121
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "09:00",
+  "kind": "offer",
+  "id": "56aa324d-6e01-4e96-8ba1-71ece4b715f7",
+  "store": "mercadolivre",
+  "external_id": "MLB29349067",
+  "code": null,
+  "title": "Mini Drone SJRC L600 Pro Max 8K com Câmera e 2 Baterias",
+  "tokens": [
+   "8k",
+   "baterias",
+   "camera",
+   "drone",
+   "l600",
+   "max",
+   "mini",
+   "pro",
+   "sjrc"
+  ],
+  "telegram_message_id": 122
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "09:00",
+  "kind": "offer",
+  "id": "743f24d2-4fbc-4ff2-9da2-cd9a071b30eb",
+  "store": "amazon",
+  "external_id": "B0BQ7KJ9NV",
+  "code": null,
+  "title": "Monitor UHD Samsung 32\", 4K, HDMI, Display Port, Freesync, Preto, Série UJ59",
+  "tokens": [
+   "32",
+   "4k",
+   "display",
+   "freesync",
+   "hdmi",
+   "monitor",
+   "port",
+   "preto",
+   "samsung",
+   "serie",
+   "uhd",
+   "uj59"
+  ],
+  "telegram_message_id": 123
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "09:00",
+  "kind": "coupon",
+  "id": "amazon-auto-73580",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Garanta 20% OFF em Brinquedos com cupom Amazon",
+  "tokens": [
+   "20",
+   "amazon",
+   "brinquedos",
+   "cupom",
+   "garanta",
+   "off"
+  ],
+  "telegram_message_id": 124
  }
 ]
