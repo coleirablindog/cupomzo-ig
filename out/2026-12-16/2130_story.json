@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-16",
+ "slot": "21:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-16/2130_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-16/2130_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "f4d5b82e-548b-45a2-97d9-23ddc18ebca5",
+  "store": "amazon",
+  "external_id": "B0C51C4ZTZ",
+  "title": "Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch",
+  "price": 349.0,
+  "old_price": 882.0,
+  "discount_pct": 60,
+  "savings": 533.0,
+  "trend": null,
+  "score": 440.0
+ },
+ "status": "pending_publish"
+}
