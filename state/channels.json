@@ -3261,5 +3261,18 @@
    "xbox"
   ],
   "telegram_message_id": 145
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "13:08",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-presentebr80",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "PRESENTEBR80",
+  "title": "Cupom Mercado Livre: 20% OFF em produtos selecionados",
+  "tokens": [],
+  "telegram_message_id": 146,
+  "source": "juaocupons"
  }
 ]
