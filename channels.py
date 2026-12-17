@@ -6,8 +6,8 @@ Links: link curto de afiliado (amzn.to / link.amazon / meli.la / s.shopee.com.br
 redirect curto do site cupomzo.com.br/r/<short_code> (codigo criado no banco so para produtos postados); se falhar, /ir/<id>. Nunca a URL longa da loja.
 Dedup: nunca repetir um produto postado no canal nas ultimas 24 h (nem o mesmo produto na mesma execucao);
 historico em state/channels.json + channels/<data>/*.json (commitados pelo workflow).
-Janela: 24 h (Lu 2026-12-16). 08:00-23:59 America/Fortaleza: 3 mensagens a cada 20 min (como antes).
-00:00-06:59: 1 lote por hora (00h..06h) com 4 ofertas, sem cupom. 07:00-07:59: nada enviado.
+Janela: 24 h (Lu 2026-12-16). 07:00-23:59 America/Fortaleza: 3 mensagens a cada 20 min.
+00:00-06:59: 1 lote por hora (00h..06h) com 4 ofertas, sem cupom.
 Fora da janela sai sem enviar (exceto --force, so para teste manual).
 Uso: python channels.py [--dry-run] [--force] [--repost ID,ID,ID] [--coupon]
 Env: SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL_ID
@@ -20,7 +20,7 @@ TZ = pl.TZ
 N_POSTS = 3
 N_OFFERS_NIGHT = 4        # Lu 2026-12-16: madrugada (00:00-06:59) = 1 lote por hora com 4 ofertas
 NIGHT_LAST_HOUR = 6       # horas 00..06 sao madrugada
-DAY_START_HOUR = 8        # 07h fica sem envio (cadastro diurno comeca as 08:00)
+DAY_START_HOUR = 7        # cadencia diurna comeca as 07:00 (Lu 2026-12-16)
 MAX_TRIES = 120
 PAUSE_S = 4
 DEDUP_HOURS = 24
@@ -328,7 +328,7 @@ def main():
     night = now.hour <= NIGHT_LAST_HOUR
     in_window = night or now.hour >= DAY_START_HOUR
     if not in_window and not (a.force or dry):
-        print("fora da janela (07:00-07:59 sem envio); nada enviado", hm); return 0
+        print("fora da janela; nada enviado", hm); return 0
     chist = load_channel_history()
     if night and not a.repost and night_batch_done(chist, now):
         print(f"madrugada: lote das {now.hour:02d}h ja enviado; nada enviado", hm); return 0
