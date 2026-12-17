@@ -3916,5 +3916,44 @@
    "visor"
   ],
   "telegram_message_id": 172
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "19:16",
+  "kind": "coupon",
+  "id": "amazon-jc-primeeletro",
+  "store": "amazon",
+  "external_id": null,
+  "code": "PRIMEELETRO",
+  "title": "Cupom Amazon: 15% OFF em Eletrônicos",
+  "tokens": [],
+  "telegram_message_id": 173,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "19:16",
+  "kind": "coupon",
+  "id": "amazon-jc-bebidas15off",
+  "store": "amazon",
+  "external_id": null,
+  "code": "BEBIDAS15OFF",
+  "title": "Cupom Amazon: 15% OFF em Bebidas Alcoólicas",
+  "tokens": [],
+  "telegram_message_id": 173,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "19:16",
+  "kind": "coupon",
+  "id": "amazon-jc-cc15",
+  "store": "amazon",
+  "external_id": null,
+  "code": "CC15",
+  "title": "Cupom Amazon: 15% OFF em Casa e Cozinha",
+  "tokens": [],
+  "telegram_message_id": 173,
+  "source": "juaocupons"
  }
 ]
