@@ -2191,5 +2191,93 @@
    "wap"
   ],
   "telegram_message_id": 98
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "01:00",
+  "kind": "offer",
+  "id": "6060ad3a-2c1f-4d55-9743-dd93438eb9f9",
+  "store": "mercadolivre",
+  "external_id": "MLB77374525",
+  "code": null,
+  "title": "Mini Drone Voador BevaCat K26 Max Vermelho com 2 Baterias",
+  "tokens": [
+   "baterias",
+   "bevacat",
+   "drone",
+   "k26",
+   "max",
+   "mini",
+   "vermelho",
+   "voador"
+  ],
+  "telegram_message_id": 99
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "01:00",
+  "kind": "offer",
+  "id": "c4a96160-ee51-4aa0-82d7-340f31316c0a",
+  "store": "amazon",
+  "external_id": "B0CP6CR795",
+  "code": null,
+  "title": "Apple iPhone 15 (128 GB) — Azul",
+  "tokens": [
+   "128",
+   "15",
+   "apple",
+   "azul",
+   "gb",
+   "iphone"
+  ],
+  "telegram_message_id": 100
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "01:00",
+  "kind": "offer",
+  "id": "aee86c16-ad61-4726-b959-0c1d41fcdcb0",
+  "store": "mercadolivre",
+  "external_id": "MLB44656031",
+  "code": null,
+  "title": "Cooktop 5 Bocas Mueller Mcg5bc Mesa De Vidro Tripla Chama Super Automático Preto",
+  "tokens": [
+   "automatico",
+   "bocas",
+   "chama",
+   "cooktop",
+   "mcg5bc",
+   "mesa",
+   "mueller",
+   "preto",
+   "super",
+   "tripla",
+   "vidro"
+  ],
+  "telegram_message_id": 101
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "01:00",
+  "kind": "offer",
+  "id": "c258bfaf-835b-4864-81f9-3d379c2d1c89",
+  "store": "shopee",
+  "external_id": "1209650911.22198011290",
+  "code": null,
+  "title": "Smartwatch T800 Ultra 2 com Resposta ao Gesto e Carregador Sem Fio, à Prova d'Água",
+  "tokens": [
+   "agua",
+   "ao",
+   "carregador",
+   "fio",
+   "gesto",
+   "prova",
+   "resposta",
+   "sem",
+   "smartwatch",
+   "t800",
+   "ultra"
+  ],
+  "telegram_message_id": 102
  }
 ]
