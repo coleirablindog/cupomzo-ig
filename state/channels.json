@@ -2035,5 +2035,71 @@
    "off"
   ],
   "telegram_message_id": 91
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "23:55",
+  "kind": "offer",
+  "id": "f9fc6d32-610b-476e-ba35-2e763b59f2fc",
+  "store": "mercadolivre",
+  "external_id": "MLB46219793",
+  "code": null,
+  "title": "Monster E31-b Fone De Ouvido Esportivo Bluetooth Preto Preto",
+  "tokens": [
+   "bluetooth",
+   "e31",
+   "esportivo",
+   "fone",
+   "monster",
+   "ouvido",
+   "preto"
+  ],
+  "telegram_message_id": 92
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "23:55",
+  "kind": "offer",
+  "id": "90605e49-7f85-4b19-a26d-abdc705580ba",
+  "store": "shopee",
+  "external_id": "768604265.20846672583",
+  "code": null,
+  "title": "Clareador de Virilha e Axila Creme Clareador Partes Intimas - Clear Beauty Original",
+  "tokens": [
+   "axila",
+   "beauty",
+   "clareador",
+   "clear",
+   "creme",
+   "intimas",
+   "original",
+   "partes",
+   "virilha"
+  ],
+  "telegram_message_id": 93
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "23:55",
+  "kind": "offer",
+  "id": "61f96115-278a-43fb-a8d3-ddd92f35f380",
+  "store": "mercadolivre",
+  "external_id": "MLB4916685281",
+  "code": null,
+  "title": "Ventilador De Teto 95cm Led Controle Remoto 6 Velocidades 95 Cm Branco 127/220v 5",
+  "tokens": [
+   "127",
+   "220v",
+   "95",
+   "95cm",
+   "branco",
+   "controle",
+   "led",
+   "remoto",
+   "teto",
+   "velocidades",
+   "ventilador"
+  ],
+  "telegram_message_id": 94
  }
 ]
