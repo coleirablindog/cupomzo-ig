@@ -39,7 +39,12 @@
    "trial": false,
    "product_ids": [],
    "products": [],
-   "status": "pending"
+   "status": "published",
+   "container_id": "18038684285684172",
+   "container_created_at": "2026-12-17T09:50:20-03:00",
+   "ig_media_id": "17959271820037723",
+   "published_at": "2026-12-17T09:50:23-03:00",
+   "permalink": "https://www.instagram.com/stories/cupomzo/4054145418929825994"
   },
   {
    "id": "2026-12-17-story_amazon",
@@ -53,7 +58,12 @@
    "trial": false,
    "product_ids": [],
    "products": [],
-   "status": "pending"
+   "status": "published",
+   "container_id": "18038684333684172",
+   "container_created_at": "2026-12-17T09:50:27-03:00",
+   "ig_media_id": "18143621128726175",
+   "published_at": "2026-12-17T09:50:34-03:00",
+   "permalink": "https://www.instagram.com/stories/cupomzo/4054145483991874316"
   },
   {
    "id": "2026-12-17-story_shopee",
@@ -67,7 +77,12 @@
    "trial": false,
    "product_ids": [],
    "products": [],
-   "status": "pending"
+   "status": "published",
+   "container_id": "18038684393684172",
+   "container_created_at": "2026-12-17T09:50:39-03:00",
+   "ig_media_id": "17950554087377328",
+   "published_at": "2026-12-17T09:50:45-03:00",
+   "permalink": "https://www.instagram.com/stories/cupomzo/4054145576753090671"
   },
   {
    "id": "2026-12-17-story_mercadolivre",
@@ -81,7 +96,12 @@
    "trial": false,
    "product_ids": [],
    "products": [],
-   "status": "pending"
+   "status": "published",
+   "container_id": "18038684528684172",
+   "container_created_at": "2026-12-17T09:50:50-03:00",
+   "ig_media_id": "17913253536599069",
+   "published_at": "2026-12-17T09:50:57-03:00",
+   "permalink": "https://www.instagram.com/stories/cupomzo/4054145672534178895"
   },
   {
    "id": "2026-12-17-story_como_usar",
