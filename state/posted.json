@@ -991,7 +991,7 @@
  },
  {
   "date": "2026-12-17",
-  "slot": "queue-reel-19:20",
+  "slot": "queue-reel-20:23",
   "type": "offer",
   "id": "b624189e-5d7d-4b66-8abe-002657c9bee4",
   "store": "amazon",
@@ -1007,7 +1007,7 @@
    "stanley"
   ],
   "dry_run": false,
-  "reserved": true,
+  "reserved": false,
   "queue_id": "2026-12-17-reel2"
  },
  {
