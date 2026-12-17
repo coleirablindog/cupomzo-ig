@@ -2458,5 +2458,96 @@
    "smartwatch"
   ],
   "telegram_message_id": 110
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "06:00",
+  "kind": "offer",
+  "id": "00f272c5-fd8b-41d3-84c3-74f446472a66",
+  "store": "mercadolivre",
+  "external_id": "MLB65260733",
+  "code": null,
+  "title": "Impressora 3D Bambu Lab A1 Mini PF002-M Bivolt",
+  "tokens": [
+   "3d",
+   "a1",
+   "bambu",
+   "bivolt",
+   "impressora",
+   "lab",
+   "mini",
+   "pf002"
+  ],
+  "telegram_message_id": 111
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "06:00",
+  "kind": "offer",
+  "id": "65bd6df8-b9b1-46da-8c19-2ab1b11e0e50",
+  "store": "amazon",
+  "external_id": "B07Q58T4F2",
+  "code": null,
+  "title": "Massageador Elétrico Profissional Sem Fio - Relaxmedic",
+  "tokens": [
+   "eletrico",
+   "fio",
+   "massageador",
+   "profissional",
+   "relaxmedic",
+   "sem"
+  ],
+  "telegram_message_id": 112
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "06:00",
+  "kind": "offer",
+  "id": "4a934449-2892-4119-b07e-2752fe390d3b",
+  "store": "mercadolivre",
+  "external_id": "MLB5195850061",
+  "code": null,
+  "title": "Ventilador Wifi De Teto 4 Pás Coibeu Com Remoto Tuya Led 50 Cm Branco 127/220v 4",
+  "tokens": [
+   "127",
+   "220v",
+   "50",
+   "branco",
+   "coibeu",
+   "led",
+   "pas",
+   "remoto",
+   "teto",
+   "tuya",
+   "ventilador",
+   "wifi"
+  ],
+  "telegram_message_id": 113
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "06:00",
+  "kind": "offer",
+  "id": "8b2df326-7e1a-4e77-98a8-b5c79542d627",
+  "store": "amazon",
+  "external_id": "B0DK9WK3ZQ",
+  "code": null,
+  "title": "Vonder, Parafusadeira/Furadeira a Bateria PFV 238, 20V, Bivolt, Velocidade Variável, com Maleta e Acessórios, Amarelo",
+  "tokens": [
+   "20v",
+   "238",
+   "acessorios",
+   "amarelo",
+   "bateria",
+   "bivolt",
+   "furadeira",
+   "maleta",
+   "parafusadeira",
+   "pfv",
+   "variavel",
+   "velocidade",
+   "vonder"
+  ],
+  "telegram_message_id": 114
  }
 ]
