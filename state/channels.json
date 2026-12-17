@@ -1898,5 +1898,80 @@
    "xiaomi"
   ],
   "telegram_message_id": 85
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "22:00",
+  "kind": "offer",
+  "id": "0aac9a19-0438-4619-b9a0-11e2801ba80a",
+  "store": "mercadolivre",
+  "external_id": "MLB88305713",
+  "code": null,
+  "title": "Drone GT60 Com Lançador De Carga Profissional Desvio De Obstáculos GPS Retorno Automático Wi-fi Câmera Dupla Alta…",
+  "tokens": [
+   "alta",
+   "automatico",
+   "camera",
+   "carga",
+   "desvio",
+   "drone",
+   "dupla",
+   "fi",
+   "gps",
+   "gt60",
+   "lancador",
+   "obstaculos",
+   "profissional",
+   "retorno",
+   "wi"
+  ],
+  "telegram_message_id": 86
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "22:00",
+  "kind": "offer",
+  "id": "d97d1ee7-a9af-4e69-b893-23a127378df2",
+  "store": "amazon",
+  "external_id": "B0F4JZNGT8",
+  "code": null,
+  "title": "ROBÔ ASPIRADOR DE PÓ INTELIGENTE XIAOMI H40 COM BASE DE AUTOLIMPEZA 220V, BRANCO (XM879BRA)",
+  "tokens": [
+   "220v",
+   "aspirador",
+   "autolimpeza",
+   "base",
+   "branco",
+   "h40",
+   "inteligente",
+   "po",
+   "robo",
+   "xiaomi",
+   "xm879bra"
+  ],
+  "telegram_message_id": 87
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "22:00",
+  "kind": "offer",
+  "id": "256a380c-a299-4f41-8b23-a0dd1dcd7b3a",
+  "store": "mercadolivre",
+  "external_id": "MLB66912953",
+  "code": null,
+  "title": "Drone M3 Tela Mini Portátil Com Dupla Câmera Dupla Wifi Hd Preto",
+  "tokens": [
+   "camera",
+   "drone",
+   "dupla",
+   "hd",
+   "m3",
+   "mini",
+   "portatil",
+   "preto",
+   "tela",
+   "wifi"
+  ],
+  "telegram_message_id": 88
  }
 ]

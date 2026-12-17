@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-16",
+ "time": "22:00",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "0aac9a19-0438-4619-b9a0-11e2801ba80a",
+   "external_id": "MLB88305713",
+   "code": null,
+   "title": "Drone GT60 Com Lançador De Carga Profissional Desvio De Obstáculos GPS Retorno Automático Wi-fi Câmera Dupla Alta…",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Drone GT60 Com Lançador De Carga Profissional Desvio De Obstáculos!</b>\n\n💰 De <s>R$ 2.999,00</s> por <b>R$ 1.199,00</b>\n\n🔗 https://meli.la/2WhV3xZ\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 86
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "d97d1ee7-a9af-4e69-b893-23a127378df2",
+   "external_id": "B0F4JZNGT8",
+   "code": null,
+   "title": "ROBÔ ASPIRADOR DE PÓ INTELIGENTE XIAOMI H40 COM BASE DE AUTOLIMPEZA 220V, BRANCO (XM879BRA)",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>ROBÔ ASPIRADOR DE PÓ INTELIGENTE XIAOMI H40!</b>\n\n💰 De <s>R$ 3.799,99</s> por <b>R$ 1.994,05</b>\n\n🔗 https://cupomzo.com.br/r/A8gVX\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 87
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "256a380c-a299-4f41-8b23-a0dd1dcd7b3a",
+   "external_id": "MLB66912953",
+   "code": null,
+   "title": "Drone M3 Tela Mini Portátil Com Dupla Câmera Dupla Wifi Hd Preto",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Drone M3 Tela Mini Portátil Com Dupla Câmera Dupla Wifi Hd Preto!</b>\n\n💰 De <s>R$ 498,00</s> por <b>R$ 175,99</b>\n\n🔗 https://meli.la/1VDY1j5\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 88
+    }
+   }
+  }
+ ]
+}
