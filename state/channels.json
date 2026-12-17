@@ -2101,5 +2101,95 @@
    "ventilador"
   ],
   "telegram_message_id": 94
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "00:00",
+  "kind": "offer",
+  "id": "4451dfe8-e5d6-46bb-a756-a300cb4d564d",
+  "store": "mercadolivre",
+  "external_id": "MLB62802757",
+  "code": null,
+  "title": "Headset Gamer 2.4GHz 5.3GHz com Microfone Fone de Ouvido Bluetooth Sem Fio PS5 PC XBOX Adaptador Receptor 7.1 LED RGB…",
+  "tokens": [
+   "3ghz",
+   "4ghz",
+   "adaptador",
+   "bluetooth",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "led",
+   "microfone",
+   "ouvido",
+   "pc",
+   "ps5",
+   "receptor",
+   "rgb",
+   "sem",
+   "xbox"
+  ],
+  "telegram_message_id": 95
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "00:00",
+  "kind": "offer",
+  "id": "0af223e9-59f6-4818-935c-8c7363021204",
+  "store": "amazon",
+  "external_id": "B0GG4WYRNM",
+  "code": null,
+  "title": "Bicicleta Ergométrica Bike Spinning Bike Treino em Casa Academia Exercícios…",
+  "tokens": [
+   "academia",
+   "bicicleta",
+   "bike",
+   "casa",
+   "ergometrica",
+   "exercicios",
+   "spinning",
+   "treino"
+  ],
+  "telegram_message_id": 96
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "00:00",
+  "kind": "offer",
+  "id": "7d374133-da24-4ef8-b134-cde56a59d6f2",
+  "store": "mercadolivre",
+  "external_id": "MLB18371222",
+  "code": null,
+  "title": "Cooktop Mueller 5 Bocas com Queimador Ultra Chama Preto",
+  "tokens": [
+   "bocas",
+   "chama",
+   "cooktop",
+   "mueller",
+   "preto",
+   "queimador",
+   "ultra"
+  ],
+  "telegram_message_id": 97
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "00:00",
+  "kind": "offer",
+  "id": "67008c06-a163-4be5-90e7-edead6784db3",
+  "store": "amazon",
+  "external_id": "B0CH3WBKN6",
+  "code": null,
+  "title": "WAP Extratora Portátil Spot Cleaner W3",
+  "tokens": [
+   "cleaner",
+   "extratora",
+   "portatil",
+   "spot",
+   "w3",
+   "wap"
+  ],
+  "telegram_message_id": 98
  }
 ]
