@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-16",
+ "time": "23:40",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "2d2ebdb3-5a3d-4159-a69a-f297de42081b",
+   "external_id": "MLB41109706",
+   "code": null,
+   "title": "Fone de Ouvido Monster E29 Gamer Sem Fio Bluetooth 5.4",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone de Ouvido Monster E29 Gamer Sem Fio Bluetooth 5.4!</b>\n\n💰 De <s>R$ 350,00</s> por <b>R$ 94,99</b>\n\n🔗 https://meli.la/1jGQ42y\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 89
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "shopee",
+   "id": "65b8f8e5-344e-4cfe-92f5-5491df03f9a8",
+   "external_id": "1103946075.19899586753",
+   "code": null,
+   "title": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
+   "caption": "🏷️ <b>SHOPEE</b>\n\n⚡ <b>Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up!</b>\n\n💰 De <s>R$ 194,95</s> por <b>R$ 42,89</b>\n\n🔗 https://cupomzo.com.br/r/C9Uej\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 90
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73580",
+   "external_id": null,
+   "code": null,
+   "title": "Garanta 20% OFF em Brinquedos com cupom Amazon",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Brinquedos</b>\n\n🏷️ <b>20% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73580\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 91
+    }
+   }
+  }
+ ]
+}

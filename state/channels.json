@@ -1973,5 +1973,67 @@
    "wifi"
   ],
   "telegram_message_id": 88
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "23:40",
+  "kind": "offer",
+  "id": "2d2ebdb3-5a3d-4159-a69a-f297de42081b",
+  "store": "mercadolivre",
+  "external_id": "MLB41109706",
+  "code": null,
+  "title": "Fone de Ouvido Monster E29 Gamer Sem Fio Bluetooth 5.4",
+  "tokens": [
+   "bluetooth",
+   "e29",
+   "fio",
+   "fone",
+   "gamer",
+   "monster",
+   "ouvido",
+   "sem"
+  ],
+  "telegram_message_id": 89
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "23:40",
+  "kind": "offer",
+  "id": "65b8f8e5-344e-4cfe-92f5-5491df03f9a8",
+  "store": "shopee",
+  "external_id": "1103946075.19899586753",
+  "code": null,
+  "title": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
+  "tokens": [
+   "bluetooth",
+   "cancelamento",
+   "fio",
+   "fone",
+   "ouvido",
+   "pop",
+   "ruido",
+   "sem",
+   "up"
+  ],
+  "telegram_message_id": 90
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "23:40",
+  "kind": "coupon",
+  "id": "amazon-auto-73580",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Garanta 20% OFF em Brinquedos com cupom Amazon",
+  "tokens": [
+   "20",
+   "amazon",
+   "brinquedos",
+   "cupom",
+   "garanta",
+   "off"
+  ],
+  "telegram_message_id": 91
  }
 ]
