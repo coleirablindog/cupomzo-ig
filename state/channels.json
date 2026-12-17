@@ -3274,5 +3274,70 @@
   "tokens": [],
   "telegram_message_id": 146,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:00",
+  "kind": "offer",
+  "id": "110fcb18-e149-4cf7-bb33-7083fa05c680",
+  "store": "mercadolivre",
+  "external_id": "MLB62829561",
+  "code": null,
+  "title": "Soundcore V40i Fones de Ouvido Bluetooth 5.4 Ganchos Ajustáveis 4 Níveis",
+  "tokens": [
+   "ajustaveis",
+   "bluetooth",
+   "fones",
+   "ganchos",
+   "niveis",
+   "ouvido",
+   "soundcore",
+   "v40i"
+  ],
+  "telegram_message_id": 147
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:00",
+  "kind": "offer",
+  "id": "ff6e5e2f-f8aa-43e2-bfd3-84b5f0871c0c",
+  "store": "shopee",
+  "external_id": "1654822470.22799185652",
+  "code": null,
+  "title": "Smartwatch JIOYE Redondo com Chamada Bluetooth, à Prova d'Água, Fitness",
+  "tokens": [
+   "agua",
+   "bluetooth",
+   "chamada",
+   "fitness",
+   "jioye",
+   "prova",
+   "redondo",
+   "smartwatch"
+  ],
+  "telegram_message_id": 148
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:00",
+  "kind": "offer",
+  "id": "375582fc-6ba6-4a99-bd9f-0b2b516c1c6d",
+  "store": "mercadolivre",
+  "external_id": "MLB5395202325",
+  "code": null,
+  "title": "Drone Profissional Câmera 4k Tela No Controle Para Iniciante Drone S156 Original",
+  "tokens": [
+   "4k",
+   "camera",
+   "controle",
+   "drone",
+   "iniciante",
+   "no",
+   "original",
+   "profissional",
+   "s156",
+   "tela"
+  ],
+  "telegram_message_id": 149
  }
 ]
