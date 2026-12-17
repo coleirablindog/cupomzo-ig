@@ -3544,5 +3544,31 @@
    "ruido"
   ],
   "telegram_message_id": 158
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "15:00",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-bkmeli",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "BKMELI",
+  "title": "Cupom Mercado Livre: 25% OFF em Queima de Estoque acima de R$ 79",
+  "tokens": [],
+  "telegram_message_id": 159,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "15:00",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-gsbmeli",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "GSBMELI",
+  "title": "Cupom Mercado Livre: 10% OFF em Lojas Oficiais acima de R$ 89",
+  "tokens": [],
+  "telegram_message_id": 159,
+  "source": "juaocupons"
  }
 ]
