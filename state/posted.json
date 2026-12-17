@@ -1273,5 +1273,52 @@
    "watch8"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "09:30",
+  "type": "coupon",
+  "id": "mercadolivre-jc-jmlh18",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "JMLH18",
+  "title": "Cupom Mercado Livre: 15% OFF em Móveis acima de R$ 299",
+  "tokens": [
+   "15",
+   "299",
+   "acima",
+   "cupom",
+   "livre",
+   "mercado",
+   "moveis",
+   "off"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "09:30",
+  "type": "story",
+  "id": "cd745de7-7fb9-415c-9455-ff19a7f8b1ba",
+  "store": "shopee",
+  "external_id": "1579353989.58206209035",
+  "code": null,
+  "title": "Espelho Verona Oval Base Reta Corpo Inteiro Com Moldura em Couro Premium 120x50 Sala Quarto",
+  "tokens": [
+   "120x50",
+   "base",
+   "corpo",
+   "couro",
+   "espelho",
+   "inteiro",
+   "moldura",
+   "oval",
+   "premium",
+   "quarto",
+   "reta",
+   "sala",
+   "verona"
+  ],
+  "dry_run": false
  }
 ]

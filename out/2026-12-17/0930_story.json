@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "slot": "09:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-17/0930_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/0930_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "cd745de7-7fb9-415c-9455-ff19a7f8b1ba",
+  "store": "shopee",
+  "external_id": "1579353989.58206209035",
+  "title": "Espelho Verona Oval Base Reta Corpo Inteiro Com Moldura em Couro Premium 120x50 Sala Quarto",
+  "price": 79.9,
+  "old_price": 319.6,
+  "discount_pct": 75,
+  "savings": 239.7,
+  "trend": null,
+  "score": 419.9
+ },
+ "status": "pending_publish"
+}

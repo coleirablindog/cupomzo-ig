@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-17",
+ "slot": "09:30",
+ "type": "coupon",
+ "dry_run": false,
+ "image": "out/2026-12-17/0930_coupon.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/0930_coupon.jpg",
+ "caption": "15% OFF em móveis na Mercado Livre! 🛋️ Use o cupom JMLH18 em compras acima de R$ 299. Dá pra aproveitar naquele sofá, estante ou poltrona que tá na lista. Regras e validade podem mudar na loja. Link na bio ou cupomzo.com.br 💙\n\n#cupomzo #promocao #achadinhos #cupomdedesconto #ofertas #mercadolivre #moveis #decoracao #sofa #casaedecoracao #desconto #cupom #economiza",
+ "item": {
+  "id": "mercadolivre-jc-jmlh18",
+  "store": "mercadolivre",
+  "external_id": null,
+  "title": "Cupom Mercado Livre: 15% OFF em Móveis acima de R$ 299",
+  "price": null,
+  "old_price": null,
+  "discount_pct": null,
+  "savings": null,
+  "trend": null,
+  "score": 260.0,
+  "code": "JMLH18",
+  "discount_text": "15% OFF acima de R$ 299",
+  "expires_at": "2026-12-18T08:22:24.318454+00:00"
+ },
+ "claude_usage": {
+  "input_tokens": 2311,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 252,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-17 09:30 kind=coupon dry_run=False model=claude-haiku-4-5-20251001",
+  "ERR https://www.amazon.com.br/gp/bestsellers/ captcha page",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/",
+  "ERR https://www.amazon.com.br/gp/bestsellers/hi captcha page",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/hi",
+  "ERR https://www.amazon.com.br/gp/bestsellers/books captcha page",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/books captcha page",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 1030 products with photo, 101 active coupons; amazon trending asins: 0",
+  "claude usage claude-haiku-4-5-20251001 2311 in 252 out"
+ ],
+ "status": "pending_publish"
+}
