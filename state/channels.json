@@ -3641,5 +3641,87 @@
    "ventilador"
   ],
   "telegram_message_id": 162
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "17:06",
+  "kind": "offer",
+  "id": "99364709-5c80-4cf7-b54b-01cd7cb0560d",
+  "store": "mercadolivre",
+  "external_id": "MLB75498081",
+  "code": null,
+  "title": "Olafvi Fone De Ouvido Headset Gamer Sem Fio Bluetooth Over-ear Com Microfone E Cancelamento De Ruído Captain 700X Cor…",
+  "tokens": [
+   "700x",
+   "bluetooth",
+   "cancelamento",
+   "captain",
+   "cor",
+   "ear",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "microfone",
+   "olafvi",
+   "ouvido",
+   "over",
+   "ruido",
+   "sem"
+  ],
+  "telegram_message_id": 163
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "17:06",
+  "kind": "offer",
+  "id": "0eb0cc94-2d38-40f7-8e58-89b98fdb05b2",
+  "store": "amazon",
+  "external_id": "B0CP8G6T3H",
+  "code": null,
+  "title": "WAAW by ALOK Caixa de Som INFINITE 100 Bluetooth, Tipo Torre, Até 14h de Autonomia, 4 Alto-Falantes, TWS, 100W RMS",
+  "tokens": [
+   "100",
+   "100w",
+   "14h",
+   "alok",
+   "alto",
+   "ate",
+   "autonomia",
+   "bluetooth",
+   "by",
+   "caixa",
+   "falantes",
+   "infinite",
+   "rms",
+   "som",
+   "tipo",
+   "torre",
+   "tws",
+   "waaw"
+  ],
+  "telegram_message_id": 164
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "17:06",
+  "kind": "coupon",
+  "id": "amazon-auto-73428",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Cupom de desconto Amazon: 20% OFF em Colecionáveis só no app",
+  "tokens": [
+   "20",
+   "amazon",
+   "app",
+   "colecionaveis",
+   "cupom",
+   "desconto",
+   "no",
+   "off",
+   "so"
+  ],
+  "telegram_message_id": 165
  }
 ]

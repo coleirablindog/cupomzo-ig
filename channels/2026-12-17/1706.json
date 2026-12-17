@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-17",
+ "time": "17:06",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "99364709-5c80-4cf7-b54b-01cd7cb0560d",
+   "external_id": "MLB75498081",
+   "code": null,
+   "title": "Olafvi Fone De Ouvido Headset Gamer Sem Fio Bluetooth Over-ear Com Microfone E Cancelamento De Ruído Captain 700X Cor…",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Olafvi Fone De Ouvido Headset Gamer Sem Fio Bluetooth Over-ear!</b>\n\n💰 De <s>R$ 657,08</s> por <b>R$ 218,25</b>\n\n🔗 https://meli.la/1HdyQ16\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 163
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "0eb0cc94-2d38-40f7-8e58-89b98fdb05b2",
+   "external_id": "B0CP8G6T3H",
+   "code": null,
+   "title": "WAAW by ALOK Caixa de Som INFINITE 100 Bluetooth, Tipo Torre, Até 14h de Autonomia, 4 Alto-Falantes, TWS, 100W RMS",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>WAAW by ALOK Caixa de Som INFINITE 100 Bluetooth, Tipo Torre!</b>\n\n💰 De <s>R$ 1.399,90</s> por <b>R$ 702,05</b>\n\n🔗 https://cupomzo.com.br/r/mAAn3\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 164
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73428",
+   "external_id": null,
+   "code": null,
+   "title": "Cupom de desconto Amazon: 20% OFF em Colecionáveis só no app",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Colecionáveis</b>\n\n🏷️ <b>20% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73428\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 165
+    }
+   }
+  }
+ ]
+}
