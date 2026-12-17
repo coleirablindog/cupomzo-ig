@@ -4024,5 +4024,67 @@
    "secador"
   ],
   "telegram_message_id": 176
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "20:38",
+  "kind": "offer",
+  "id": "d6415f41-760a-4b8e-a399-2bfed8900162",
+  "store": "mercadolivre",
+  "external_id": "MLB81067646",
+  "code": null,
+  "title": "Fone de Ouvido oraimo Bluetooth Cancelamento de Ruído(ANC)",
+  "tokens": [
+   "anc",
+   "bluetooth",
+   "cancelamento",
+   "fone",
+   "oraimo",
+   "ouvido",
+   "ruido"
+  ],
+  "telegram_message_id": 177
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "20:38",
+  "kind": "offer",
+  "id": "27b4f7b9-c7a3-49ad-b35e-5a4a68e75298",
+  "store": "amazon",
+  "external_id": "B08JPLVFF7",
+  "code": null,
+  "title": "Cafeteira Expresso Nescafé Dolce Gusto, Arno, Genio S Basic DGS1, 220v",
+  "tokens": [
+   "220v",
+   "arno",
+   "basic",
+   "cafeteira",
+   "dgs1",
+   "dolce",
+   "expresso",
+   "genio",
+   "gusto",
+   "nescafe"
+  ],
+  "telegram_message_id": 178
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "20:38",
+  "kind": "coupon",
+  "id": "mercadolivre-auto-73682",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": null,
+  "title": "30% OFF em LIQUIDA com cupom Mercado Livre",
+  "tokens": [
+   "30",
+   "cupom",
+   "liquida",
+   "livre",
+   "mercado",
+   "off"
+  ],
+  "telegram_message_id": 179
  }
 ]

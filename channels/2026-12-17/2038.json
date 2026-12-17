@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-17",
+ "time": "20:38",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "d6415f41-760a-4b8e-a399-2bfed8900162",
+   "external_id": "MLB81067646",
+   "code": null,
+   "title": "Fone de Ouvido oraimo Bluetooth Cancelamento de Ruído(ANC)",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone de Ouvido oraimo Bluetooth Cancelamento de Ruído(ANC)!</b>\n\n💰 De <s>R$ 629,17</s> por <b>R$ 195,70</b>\n\n🔗 https://meli.la/1rrskvw\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 177
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "27b4f7b9-c7a3-49ad-b35e-5a4a68e75298",
+   "external_id": "B08JPLVFF7",
+   "code": null,
+   "title": "Cafeteira Expresso Nescafé Dolce Gusto, Arno, Genio S Basic DGS1, 220v",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Cafeteira Expresso Nescafé Dolce Gusto, Arno, Genio S Basic DGS1, 220v!</b>\n\n💰 De <s>R$ 799,99</s> por <b>R$ 399,00</b>\n\n🔗 https://cupomzo.com.br/r/9rDjR\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 178
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "mercadolivre",
+   "id": "mercadolivre-auto-73682",
+   "external_id": null,
+   "code": null,
+   "title": "30% OFF em LIQUIDA com cupom Mercado Livre",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n🔥 <b>Cupom Mercado Livre em LIQUIDA</b>\n\n🏷️ <b>30% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/mercadolivre-auto-73682\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 179
+    }
+   }
+  }
+ ]
+}
