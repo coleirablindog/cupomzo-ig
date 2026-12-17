@@ -15,7 +15,17 @@
    "trial": false,
    "product_ids": [],
    "products": [],
-   "status": "pending"
+   "status": "published",
+   "children_ids": [
+    "18038597459684172",
+    "18038597681684172",
+    "18038597933684172"
+   ],
+   "container_id": "18038598083684172",
+   "container_created_at": "2026-12-17T02:05:24-03:00",
+   "ig_media_id": "18095962283297910",
+   "published_at": "2026-12-17T02:05:33-03:00",
+   "permalink": "https://www.instagram.com/p/DhCYvRvG8TX/"
   },
   {
    "id": "2026-12-17-story_hoje",
