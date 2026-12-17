@@ -2877,5 +2877,83 @@
    "v3"
   ],
   "telegram_message_id": 129
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "09:40",
+  "kind": "offer",
+  "id": "fcdf2f7e-6089-4e49-95a9-22b50105768e",
+  "store": "mercadolivre",
+  "external_id": "MLB76397805",
+  "code": null,
+  "title": "Ventilador De Teto 6 Velocidades Nepul Led Bivolt Controle Remoto 5 Pás 71 Cm 60hz Branco Plástico",
+  "tokens": [
+   "60hz",
+   "71",
+   "bivolt",
+   "branco",
+   "controle",
+   "led",
+   "nepul",
+   "pas",
+   "plastico",
+   "remoto",
+   "teto",
+   "velocidades",
+   "ventilador"
+  ],
+  "telegram_message_id": 130
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "09:40",
+  "kind": "offer",
+  "id": "fd66d3f9-c095-40e9-9804-cd1008b33c42",
+  "store": "amazon",
+  "external_id": "B0GKQTCXL8",
+  "code": null,
+  "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Câmera Tripla de 50+12+10, Tela Grande de 6.3\" - Preto",
+  "tokens": [
+   "10",
+   "12",
+   "12gb",
+   "256gb",
+   "50",
+   "5g",
+   "camera",
+   "celular",
+   "galaxy",
+   "grande",
+   "preto",
+   "ram",
+   "s26",
+   "samsung",
+   "tela",
+   "tripla"
+  ],
+  "telegram_message_id": 131
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "09:40",
+  "kind": "offer",
+  "id": "59d560d6-64d3-4fc5-9c28-3f2d4c291e0c",
+  "store": "mercadolivre",
+  "external_id": "MLB78821077",
+  "code": null,
+  "title": "Headset Gamer corevo TT02 Lite Preto Drivers 50mm com Microfone Removível",
+  "tokens": [
+   "50mm",
+   "corevo",
+   "drivers",
+   "gamer",
+   "headset",
+   "lite",
+   "microfone",
+   "preto",
+   "removivel",
+   "tt02"
+  ],
+  "telegram_message_id": 132
  }
 ]
