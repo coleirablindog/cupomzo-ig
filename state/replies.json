@@ -20,9 +20,9 @@
   }
  },
  "last_stats": {
-  "new": 1,
+  "new": 0,
   "replied": 0,
-  "skipped_offtopic": 1,
+  "skipped_offtopic": 0,
   "skipped_ratelimit": 0
  }
 }
