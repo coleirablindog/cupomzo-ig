@@ -2767,5 +2767,44 @@
    "off"
   ],
   "telegram_message_id": 124
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "09:00",
+  "kind": "coupon",
+  "id": "amazon-jc-a2vwava96h75k3",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Cupom Amazon: 15% OFF em Casa e Cozinha",
+  "tokens": [],
+  "telegram_message_id": 125,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "09:00",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-mnifli",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "MNIFLI",
+  "title": "Cupom Mercado Livre: R$ 220 OFF em TVS e Celulares acima de R$ 1.599",
+  "tokens": [],
+  "telegram_message_id": 126,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "09:00",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-meli12",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "MELI12",
+  "title": "Cupom Mercado Livre: 10% OFF em Livros e Jogos acima de R$ 80",
+  "tokens": [],
+  "telegram_message_id": 126,
+  "source": "juaocupons"
  }
 ]
