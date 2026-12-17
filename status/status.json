@@ -9,14 +9,14 @@
   "last_outputs": [],
   "last_ok": "2026-12-17T03:15:28-03:00"
  },
- "updated": "2026-12-17T03:15:28-03:00",
+ "updated": "2026-12-17T05:33:11-03:00",
  "replies": {
   "consecutive_failures": 0,
-  "last_run": "2026-12-17T02:05:33-03:00",
+  "last_run": "2026-12-17T05:33:11-03:00",
   "last_result": "ok",
   "detail": "",
   "dry_run": "false",
-  "run_url": "https://github.com/coleirablindog/cupomzo-ig/actions/runs/49980719554",
-  "last_ok": "2026-12-17T02:05:33-03:00"
+  "run_url": "https://github.com/coleirablindog/cupomzo-ig/actions/runs/50011181089",
+  "last_ok": "2026-12-17T05:33:11-03:00"
  }
 }
