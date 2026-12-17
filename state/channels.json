@@ -3405,5 +3405,79 @@
    "use"
   ],
   "telegram_message_id": 152
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:40",
+  "kind": "offer",
+  "id": "2a2def0e-0753-4d60-909e-f6fa42336077",
+  "store": "mercadolivre",
+  "external_id": "MLB81498028",
+  "code": null,
+  "title": "Fone de Ouvido com Tradução Simultânea por IA MONOISE P-G2 Pro Sem Fio Open Ear para Corrida Bluetooth 6.0 4…",
+  "tokens": [
+   "bluetooth",
+   "corrida",
+   "ear",
+   "fio",
+   "fone",
+   "g2",
+   "ia",
+   "monoise",
+   "open",
+   "ouvido",
+   "pro",
+   "sem",
+   "simultanea",
+   "traducao"
+  ],
+  "telegram_message_id": 153
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:40",
+  "kind": "offer",
+  "id": "4efe5d89-3142-4c3a-8ed4-ddd9cdca48b3",
+  "store": "amazon",
+  "external_id": "B0FFV49J9T",
+  "code": null,
+  "title": "Tênis de Corrida Puma Scendo Pro 2 Unissex",
+  "tokens": [
+   "corrida",
+   "pro",
+   "puma",
+   "scendo",
+   "tenis",
+   "unissex"
+  ],
+  "telegram_message_id": 154
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:40",
+  "kind": "offer",
+  "id": "59112b2b-79ec-4743-9145-85803b8b8115",
+  "store": "mercadolivre",
+  "external_id": "MLB74279776",
+  "code": null,
+  "title": "Fone De Ouvido Headset Gamer Sem Fio Olafvi Captain 700 Pro Branco Bluetooth Microfone Pc Videogame",
+  "tokens": [
+   "700",
+   "bluetooth",
+   "branco",
+   "captain",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "microfone",
+   "olafvi",
+   "ouvido",
+   "pc",
+   "pro",
+   "sem",
+   "videogame"
+  ],
+  "telegram_message_id": 155
  }
 ]
