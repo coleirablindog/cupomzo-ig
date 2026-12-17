@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-17",
+ "slot": "12:30",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-17/1230_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/1230_offer.jpg",
+ "caption": "Mini Drone SJRC L600 Pro Max 8K com câmera e 2 baterias! Saiu por R$ 1.249 (era R$ 4.588). Economia de mais de R$ 3 mil! 🚁 Preços e disponibilidade podem mudar a qualquer momento. Link na bio ou cupomzo.com.br\n\n#drone #drone8k #droneprofissional #camera4k #dronecamera #ofertas #promocao #achadinhos #cupomdedesconto #mercadolivre #tecnologia #eletronicos #cupomzo",
+ "item": {
+  "id": "56aa324d-6e01-4e96-8ba1-71ece4b715f7",
+  "store": "mercadolivre",
+  "external_id": "MLB29349067",
+  "title": "Mini Drone SJRC L600 Pro Max 8K com Câmera e 2 Baterias",
+  "price": 1249.0,
+  "old_price": 4588.0,
+  "discount_pct": 73,
+  "savings": 3339.0,
+  "trend": null,
+  "score": 492.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 2757,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 274,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-17 12:30 kind=offer dry_run=False model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/",
+  "ERR https://www.amazon.com.br/gp/bestsellers/pet-products captcha page",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/pet-products captcha page",
+  "ERR https://www.amazon.com.br/gp/bestsellers/hi captcha page",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/hi",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 1170 products with photo, 103 active coupons; amazon trending asins: 36",
+  "claude usage claude-haiku-4-5-20251001 2757 in 274 out"
+ ],
+ "status": "pending_publish"
+}

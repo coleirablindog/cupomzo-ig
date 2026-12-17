@@ -1366,5 +1366,43 @@
    "vonder"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "12:30",
+  "type": "offer",
+  "id": "56aa324d-6e01-4e96-8ba1-71ece4b715f7",
+  "store": "mercadolivre",
+  "external_id": "MLB29349067",
+  "code": null,
+  "title": "Mini Drone SJRC L600 Pro Max 8K com Câmera e 2 Baterias",
+  "tokens": [
+   "8k",
+   "baterias",
+   "camera",
+   "drone",
+   "l600",
+   "max",
+   "mini",
+   "pro",
+   "sjrc"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "12:30",
+  "type": "story",
+  "id": "9e367a87-cc4b-4df0-8b84-5d40e627449e",
+  "store": "amazon",
+  "external_id": "B0FJT5N7WF",
+  "code": null,
+  "title": "NBA 2K26 - PlayStation 5",
+  "tokens": [
+   "2k26",
+   "nba",
+   "playstation"
+  ],
+  "dry_run": false
  }
 ]
