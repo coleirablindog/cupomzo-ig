@@ -3570,5 +3570,76 @@
   "tokens": [],
   "telegram_message_id": 159,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "15:20",
+  "kind": "offer",
+  "id": "34455e7a-ef3d-425a-9424-e9fb5d061fbb",
+  "store": "mercadolivre",
+  "external_id": "MLB41766018",
+  "code": null,
+  "title": "Ventilador de Teto FANSVENTO 28 Polegadas 71cm Preto Com Luz LED 3 Cores Controle Remoto 6 Velocidades Motor DC…",
+  "tokens": [
+   "28",
+   "71cm",
+   "controle",
+   "cores",
+   "dc",
+   "fansvento",
+   "led",
+   "luz",
+   "motor",
+   "polegadas",
+   "preto",
+   "remoto",
+   "teto",
+   "velocidades",
+   "ventilador"
+  ],
+  "telegram_message_id": 160
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "15:20",
+  "kind": "offer",
+  "id": "8c3c0190-f29c-4b4d-802f-fd4362bfbb30",
+  "store": "amazon",
+  "external_id": "B0DXR7GNWJ",
+  "code": null,
+  "title": "Apple iPhone 16e de 128 GB — Preto",
+  "tokens": [
+   "128",
+   "16e",
+   "apple",
+   "gb",
+   "iphone",
+   "preto"
+  ],
+  "telegram_message_id": 161
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "15:20",
+  "kind": "offer",
+  "id": "d38c69a6-7895-455f-a988-27f2418e82e6",
+  "store": "mercadolivre",
+  "external_id": "MLB7334797948",
+  "code": null,
+  "title": "Ventilador De Teto Led Cristal App Controle Remoto 40 Cm Preto 127v 220v 7",
+  "tokens": [
+   "127v",
+   "220v",
+   "40",
+   "app",
+   "controle",
+   "cristal",
+   "led",
+   "preto",
+   "remoto",
+   "teto",
+   "ventilador"
+  ],
+  "telegram_message_id": 162
  }
 ]

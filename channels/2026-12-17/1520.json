@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-17",
+ "time": "15:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "34455e7a-ef3d-425a-9424-e9fb5d061fbb",
+   "external_id": "MLB41766018",
+   "code": null,
+   "title": "Ventilador de Teto FANSVENTO 28 Polegadas 71cm Preto Com Luz LED 3 Cores Controle Remoto 6 Velocidades Motor DC…",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Ventilador de Teto FANSVENTO 28 Polegadas 71cm Preto!</b>\n\n💰 De <s>R$ 699,88</s> por <b>R$ 279,95</b>\n\n🔗 https://meli.la/2kgu775\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 160
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "8c3c0190-f29c-4b4d-802f-fd4362bfbb30",
+   "external_id": "B0DXR7GNWJ",
+   "code": null,
+   "title": "Apple iPhone 16e de 128 GB — Preto",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Apple iPhone 16e de 128 GB — Preto!</b>\n\n💰 De <s>R$ 5.799,00</s> por <b>R$ 3.299,00</b>\n\n🔗 https://cupomzo.com.br/r/3bAdT\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 161
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "d38c69a6-7895-455f-a988-27f2418e82e6",
+   "external_id": "MLB7334797948",
+   "code": null,
+   "title": "Ventilador De Teto Led Cristal App Controle Remoto 40 Cm Preto 127v 220v 7",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Ventilador De Teto Led Cristal App Controle Remoto 40 Cm Preto 127v!</b>\n\n💰 De <s>R$ 1.299,00</s> por <b>R$ 519,60</b>\n\n🔗 https://meli.la/1Q81YoB\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 162
+    }
+   }
+  }
+ ]
+}
