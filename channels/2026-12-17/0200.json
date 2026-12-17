@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-17",
+ "time": "02:00",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "d34ee3dd-d901-4aea-b8b9-5901c48f702a",
+   "external_id": "B0FDX5NC1G",
+   "code": null,
+   "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite!</b>\n\n💰 De <s>R$ 2.399,00</s> por <b>R$ 1.041,20</b>\n\n🔗 https://cupomzo.com.br/r/DEQQR\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 103
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "4cd9089c-d449-43d2-aa8d-94d8504a779d",
+   "external_id": "MLB51336642",
+   "code": null,
+   "title": "Ventilador de Teto FANSVENTO 42 Polegadas 5 Pás Dupla Face Preto e Amadeirado Luz LED 25W 3 Cores Controle Remoto 6…",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Ventilador de Teto FANSVENTO 42 Polegadas 5 Pás Dupla Face Preto!</b>\n\n💰 De <s>R$ 899,66</s> por <b>R$ 422,84</b>\n\n🔗 https://meli.la/1ULRqSi\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 104
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "da90742d-ffc2-4533-8bb3-346085696023",
+   "external_id": "B0GVSYZJ4W",
+   "code": null,
+   "title": "Celular Samsung Galaxy A37 5G, 256GB, 8GB, 50MP Tela 6.7\" - Lavanda",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Celular Samsung Galaxy A37 5G, 256GB, 8GB, 50MP Tela 6.7\" - Lavanda!</b>\n\n💰 De <s>R$ 3.599,00</s> por <b>R$ 1.989,00</b>\n\n🔗 https://cupomzo.com.br/r/JJ7AA\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 105
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "a9e9403d-8e56-485d-8fca-c463520d4511",
+   "external_id": "MLB66795687",
+   "code": null,
+   "title": "Fone de Ouvido Sem Fio Oraolo OE08 Bluetooth, com Microfone e IPX6 Para Esportes",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone de Ouvido Sem Fio Oraolo OE08 Bluetooth, com Microfone e IPX6!</b>\n\n💰 De <s>R$ 300,00</s> por <b>R$ 79,00</b>\n\n🔗 https://meli.la/1Ex94aN\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 106
+    }
+   }
+  }
+ ]
+}

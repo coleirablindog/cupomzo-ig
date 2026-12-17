@@ -2279,5 +2279,101 @@
    "ultra"
   ],
   "telegram_message_id": 102
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "02:00",
+  "kind": "offer",
+  "id": "d34ee3dd-d901-4aea-b8b9-5901c48f702a",
+  "store": "amazon",
+  "external_id": "B0FDX5NC1G",
+  "code": null,
+  "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+  "tokens": [
+   "40mm",
+   "ai",
+   "bt",
+   "galaxy",
+   "grafite",
+   "samsung",
+   "smartwatch",
+   "watch8"
+  ],
+  "telegram_message_id": 103
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "02:00",
+  "kind": "offer",
+  "id": "4cd9089c-d449-43d2-aa8d-94d8504a779d",
+  "store": "mercadolivre",
+  "external_id": "MLB51336642",
+  "code": null,
+  "title": "Ventilador de Teto FANSVENTO 42 Polegadas 5 Pás Dupla Face Preto e Amadeirado Luz LED 25W 3 Cores Controle Remoto 6…",
+  "tokens": [
+   "25w",
+   "42",
+   "amadeirado",
+   "controle",
+   "cores",
+   "dupla",
+   "face",
+   "fansvento",
+   "led",
+   "luz",
+   "pas",
+   "polegadas",
+   "preto",
+   "remoto",
+   "teto",
+   "ventilador"
+  ],
+  "telegram_message_id": 104
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "02:00",
+  "kind": "offer",
+  "id": "da90742d-ffc2-4533-8bb3-346085696023",
+  "store": "amazon",
+  "external_id": "B0GVSYZJ4W",
+  "code": null,
+  "title": "Celular Samsung Galaxy A37 5G, 256GB, 8GB, 50MP Tela 6.7\" - Lavanda",
+  "tokens": [
+   "256gb",
+   "50mp",
+   "5g",
+   "8gb",
+   "a37",
+   "celular",
+   "galaxy",
+   "lavanda",
+   "samsung",
+   "tela"
+  ],
+  "telegram_message_id": 105
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "02:00",
+  "kind": "offer",
+  "id": "a9e9403d-8e56-485d-8fca-c463520d4511",
+  "store": "mercadolivre",
+  "external_id": "MLB66795687",
+  "code": null,
+  "title": "Fone de Ouvido Sem Fio Oraolo OE08 Bluetooth, com Microfone e IPX6 Para Esportes",
+  "tokens": [
+   "bluetooth",
+   "esportes",
+   "fio",
+   "fone",
+   "ipx6",
+   "microfone",
+   "oe08",
+   "oraolo",
+   "ouvido",
+   "sem"
+  ],
+  "telegram_message_id": 106
  }
 ]
