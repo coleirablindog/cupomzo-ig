@@ -3095,5 +3095,72 @@
    "off"
   ],
   "telegram_message_id": 138
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "11:40",
+  "kind": "offer",
+  "id": "afa972da-d116-4260-aa75-c22fb26ef86b",
+  "store": "mercadolivre",
+  "external_id": "MLB77964712",
+  "code": null,
+  "title": "Ventilador de Teto Nepul Preto 71cm LED 6 Velocidades Controle Remoto",
+  "tokens": [
+   "71cm",
+   "controle",
+   "led",
+   "nepul",
+   "preto",
+   "remoto",
+   "teto",
+   "velocidades",
+   "ventilador"
+  ],
+  "telegram_message_id": 139
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "11:40",
+  "kind": "offer",
+  "id": "d319b368-0d39-4930-bee8-fcd5a89ec295",
+  "store": "amazon",
+  "external_id": "B0FT4NW811",
+  "code": null,
+  "title": "Cadeira Gamer Fox Racer Luna com Apoio de Pés UT-B200 Azul",
+  "tokens": [
+   "apoio",
+   "azul",
+   "b200",
+   "cadeira",
+   "fox",
+   "gamer",
+   "luna",
+   "pes",
+   "racer",
+   "ut"
+  ],
+  "telegram_message_id": 140
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "11:40",
+  "kind": "offer",
+  "id": "d678b914-7852-423c-8be9-a733aebe7af3",
+  "store": "mercadolivre",
+  "external_id": "MLB7402484530",
+  "code": null,
+  "title": "Robô Aspirador E Passa Pano 8000pa 3 Em 1 Bivolt Preto Preto 127/220v",
+  "tokens": [
+   "127",
+   "220v",
+   "8000pa",
+   "aspirador",
+   "bivolt",
+   "pano",
+   "passa",
+   "preto",
+   "robo"
+  ],
+  "telegram_message_id": 141
  }
 ]
