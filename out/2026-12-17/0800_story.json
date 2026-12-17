@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "slot": "08:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-17/0800_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/0800_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "0ae8d959-32a3-45b7-b42d-ed3da6dd311c",
+  "store": "amazon",
+  "external_id": "B0CVCLGV1W",
+  "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+  "price": 191.9,
+  "old_price": 549.0,
+  "discount_pct": 65,
+  "savings": 357.1,
+  "trend": null,
+  "score": 438.6
+ },
+ "status": "pending_publish"
+}

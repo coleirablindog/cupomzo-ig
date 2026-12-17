@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-17",
+ "note": "link = cupomzo.com.br/ir/<id> (redirects to the store)",
+ "stories": [
+  {
+   "image": "1_1100.jpg",
+   "link": "https://cupomzo.com.br/ir/34ab8dc9-7803-4a25-b74d-ac4a64f2d5ae",
+   "suggested_time": "2026-12-17T11:00:00-03:00",
+   "store": "amazon",
+   "title": "WAP Parafusadeira e Furadeira de Impacto WF 12K4.2 3/8\" 12V",
+   "price": 134.65,
+   "old_price": 449.9,
+   "discount_pct": 70,
+   "link_sticker_text": "Ver oferta"
+  },
+  {
+   "image": "2_1600.jpg",
+   "link": "https://cupomzo.com.br/ir/7511cd82-2c84-4dea-9b6b-360a3a7d101b",
+   "suggested_time": "2026-12-17T16:00:00-03:00",
+   "store": "mercadolivre",
+   "title": "Drone GT8 Pro 4K Full HD Profissional Com Câmera FPV Controle Remoto Com Tela 2 Baterias Motor Brushless Longo Alcance…",
+   "price": 599.9,
+   "old_price": 2499.0,
+   "discount_pct": 76,
+   "link_sticker_text": "Ver oferta"
+  },
+  {
+   "image": "3_2030.jpg",
+   "link": "https://cupomzo.com.br/ir/d34ee3dd-d901-4aea-b8b9-5901c48f702a",
+   "suggested_time": "2026-12-17T20:30:00-03:00",
+   "store": "amazon",
+   "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+   "price": 1041.2,
+   "old_price": 2399.0,
+   "discount_pct": 57,
+   "link_sticker_text": "Ver oferta"
+  }
+ ]
+}
