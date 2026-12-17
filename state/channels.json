@@ -1815,5 +1815,88 @@
    "tt01"
   ],
   "telegram_message_id": 82
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "21:40",
+  "kind": "offer",
+  "id": "1ac858e9-f3c3-41ef-ae8c-992931faa6a3",
+  "store": "mercadolivre",
+  "external_id": "MLB42316962",
+  "code": null,
+  "title": "Fone De Ouvido Bluetooth Monster Mission 100 Headphone Bluetooth Tempo De Reprodução De 40H,Fone Ouvido Com Graves…",
+  "tokens": [
+   "100",
+   "40h",
+   "bluetooth",
+   "fone",
+   "graves",
+   "headphone",
+   "mission",
+   "monster",
+   "ouvido",
+   "reproducao",
+   "tempo"
+  ],
+  "telegram_message_id": 83
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "21:40",
+  "kind": "offer",
+  "id": "a0aebe4e-c7d2-4964-a6df-075273334016",
+  "store": "amazon",
+  "external_id": "B0F6NSM3CW",
+  "code": null,
+  "title": "Samsung Tablet Galaxy Tab S10 FE+ WiFi 128GB, 8GB, Tela 13.1\" 90Hz, S Pen e Capa Inclusas (Cinza, 128 GB)",
+  "tokens": [
+   "128",
+   "128gb",
+   "13",
+   "8gb",
+   "90hz",
+   "capa",
+   "cinza",
+   "fe",
+   "galaxy",
+   "gb",
+   "inclusas",
+   "pen",
+   "s10",
+   "samsung",
+   "tab",
+   "tablet",
+   "tela",
+   "wifi"
+  ],
+  "telegram_message_id": 84
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "21:40",
+  "kind": "offer",
+  "id": "1ad57522-8b9e-44af-aeab-6df505ec3581",
+  "store": "mercadolivre",
+  "external_id": "MLB80678474",
+  "code": null,
+  "title": "Robô Aspirador De Inteligente E Passa Pano Lydsto G1 Limpeza 3 Em 1 Compativel Xiaomi Home App Bivolt 127v/220v",
+  "tokens": [
+   "127v",
+   "220v",
+   "app",
+   "aspirador",
+   "bivolt",
+   "compativel",
+   "g1",
+   "home",
+   "inteligente",
+   "limpeza",
+   "lydsto",
+   "pano",
+   "passa",
+   "robo",
+   "xiaomi"
+  ],
+  "telegram_message_id": 85
  }
 ]
