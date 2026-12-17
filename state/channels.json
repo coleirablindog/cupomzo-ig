@@ -1661,5 +1661,78 @@
    "velds"
   ],
   "telegram_message_id": 76
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "21:00",
+  "kind": "offer",
+  "id": "386855af-124e-450c-869c-8319dee294a2",
+  "store": "mercadolivre",
+  "external_id": "MLB67993151",
+  "code": null,
+  "title": "Robô Aspirador Pó S10 Wifi Aplicativo Tuya 10.000Pa Laser Lds Robot Vacuum Cor Branco Bivolt",
+  "tokens": [
+   "000pa",
+   "10",
+   "aplicativo",
+   "aspirador",
+   "bivolt",
+   "branco",
+   "cor",
+   "laser",
+   "lds",
+   "po",
+   "robo",
+   "robot",
+   "s10",
+   "tuya",
+   "vacuum",
+   "wifi"
+  ],
+  "telegram_message_id": 77
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "21:00",
+  "kind": "offer",
+  "id": "36b285ef-404f-4a90-b92d-6f3aa6da5586",
+  "store": "amazon",
+  "external_id": "B0DLXVM1SZ",
+  "code": null,
+  "title": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e…",
+  "tokens": [
+   "20v",
+   "238i",
+   "42",
+   "bateria",
+   "bivolt",
+   "furadeira",
+   "impacto",
+   "maleta",
+   "parafusadeira",
+   "pfv",
+   "velocidades",
+   "vonder"
+  ],
+  "telegram_message_id": 78
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "21:00",
+  "kind": "coupon",
+  "id": "mercadolivre-20avene",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "20AVENE",
+  "title": "Cupom Mercado Livre: 20% OFF em Beleza",
+  "tokens": [
+   "20",
+   "beleza",
+   "cupom",
+   "livre",
+   "mercado",
+   "off"
+  ],
+  "telegram_message_id": 79
  }
 ]

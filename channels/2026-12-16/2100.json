@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-16",
+ "time": "21:00",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "386855af-124e-450c-869c-8319dee294a2",
+   "external_id": "MLB67993151",
+   "code": null,
+   "title": "Robô Aspirador Pó S10 Wifi Aplicativo Tuya 10.000Pa Laser Lds Robot Vacuum Cor Branco Bivolt",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Robô Aspirador Pó S10 Wifi Aplicativo Tuya 10.000Pa Laser Lds Robot!</b>\n\n💰 De <s>R$ 1.999,00</s> por <b>R$ 899,10</b>\n\n🔗 https://meli.la/1y1GG5A\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 77
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "36b285ef-404f-4a90-b92d-6f3aa6da5586",
+   "external_id": "B0DLXVM1SZ",
+   "code": null,
+   "title": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e…",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V!</b>\n\n💰 De <s>R$ 543,78</s> por <b>R$ 222,30</b>\n\n🔗 https://cupomzo.com.br/r/wAbFA\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 78
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "mercadolivre",
+   "id": "mercadolivre-20avene",
+   "external_id": null,
+   "code": "20AVENE",
+   "title": "Cupom Mercado Livre: 20% OFF em Beleza",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n🔥 <b>Cupom Mercado Livre em Beleza</b>\n\n🏷️ <b>20% OFF</b>\n\nCupom: <code>20AVENE</code>\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/mercadolivre-20avene\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 79
+    }
+   }
+  }
+ ]
+}
