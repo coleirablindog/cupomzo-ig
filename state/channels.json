@@ -3188,5 +3188,78 @@
   "tokens": [],
   "telegram_message_id": 142,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "12:49",
+  "kind": "offer",
+  "id": "cd36e5ff-a44a-4bba-9660-97a3a9436c12",
+  "store": "mercadolivre",
+  "external_id": "MLB7505325802",
+  "code": null,
+  "title": "Fone De Ouvido Monster Ac530 Bluetooth Sem Fio 6.0 Esportes Preto",
+  "tokens": [
+   "ac530",
+   "bluetooth",
+   "esportes",
+   "fio",
+   "fone",
+   "monster",
+   "ouvido",
+   "preto",
+   "sem"
+  ],
+  "telegram_message_id": 143
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "12:49",
+  "kind": "offer",
+  "id": "f4d5b82e-548b-45a2-97d9-23ddc18ebca5",
+  "store": "amazon",
+  "external_id": "B0C51C4ZTZ",
+  "code": null,
+  "title": "Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch",
+  "tokens": [
+   "127v",
+   "13",
+   "750w",
+   "bosch",
+   "furadeira",
+   "gsb",
+   "impacto",
+   "maleta",
+   "re"
+  ],
+  "telegram_message_id": 144
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "12:49",
+  "kind": "offer",
+  "id": "18deb3df-8ba9-436b-84db-1a26facabc79",
+  "store": "mercadolivre",
+  "external_id": "MLB64888914",
+  "code": null,
+  "title": "Headset Fone Gamer Bogast Cm7009 Microfone Removível Surround 40mm P3 Ps4 Ps5 Xbox Pc Celular Fone Com Fio P3",
+  "tokens": [
+   "40mm",
+   "bogast",
+   "celular",
+   "cm7009",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "microfone",
+   "p3",
+   "pc",
+   "ps4",
+   "ps5",
+   "removivel",
+   "surround",
+   "xbox"
+  ],
+  "telegram_message_id": 145
  }
 ]
