@@ -1441,5 +1441,47 @@
    "ventilador"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "15:30",
+  "type": "coupon",
+  "id": "mercadolivre-jc-meliby",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "MELIBY",
+  "title": "Cupom Mercado Livre: 20% OFF em Itens Bebês e Pets acima de R$ 200",
+  "tokens": [
+   "20",
+   "200",
+   "acima",
+   "bebes",
+   "cupom",
+   "itens",
+   "livre",
+   "mercado",
+   "off",
+   "pets"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "15:30",
+  "type": "story",
+  "id": "4efe5d89-3142-4c3a-8ed4-ddd9cdca48b3",
+  "store": "amazon",
+  "external_id": "B0FFV49J9T",
+  "code": null,
+  "title": "Tênis de Corrida Puma Scendo Pro 2 Unissex",
+  "tokens": [
+   "corrida",
+   "pro",
+   "puma",
+   "scendo",
+   "tenis",
+   "unissex"
+  ],
+  "dry_run": false
  }
 ]

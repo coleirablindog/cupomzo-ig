@@ -1058,5 +1058,45 @@
   "kind": "mais_vendidos",
   "category": "hi",
   "url": "https://www.amazon.com.br/dp/B076BBQRRQ"
+ },
+ "B0GKW5SW3C": {
+  "store": "amazon",
+  "external_id": "B0GKW5SW3C",
+  "rank": 4,
+  "title": "Kit Lavagem Automotiva Completa Vonixx Cera Automotiva Carnauba Tok Final V-Floc Revitalizador de Plasticos intense Sintra fast Pinceis Espuma Yamase",
+  "live_price": 113.92,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B0GKW5SW3C"
+ },
+ "B0C9RNNGD7": {
+  "store": "amazon",
+  "external_id": "B0C9RNNGD7",
+  "rank": 5,
+  "title": "Sandália Havaianas Chinelo de dedo masculino",
+  "live_price": 42.63,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B0C9RNNGD7"
+ },
+ "B09B8W3KQP": {
+  "store": "amazon",
+  "external_id": "B09B8W3KQP",
+  "rank": 5,
+  "title": "Máquina de Lavar Electrolux 15kg Branca Essential Care com Cesto Inox e Jet&Clean (LED15) - 127V",
+  "live_price": 1899.0,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B09B8W3KQP"
+ },
+ "B081FKSGPP": {
+  "store": "amazon",
+  "external_id": "B081FKSGPP",
+  "rank": 6,
+  "title": "Suggar Depurador de Ar Slim de Embutir 60Cm Frontal Inox 110V DE61IX",
+  "live_price": 570.08,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B081FKSGPP"
  }
 }

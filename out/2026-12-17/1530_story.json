@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "slot": "15:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-17/1530_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/1530_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "4efe5d89-3142-4c3a-8ed4-ddd9cdca48b3",
+  "store": "amazon",
+  "external_id": "B0FFV49J9T",
+  "title": "Tênis de Corrida Puma Scendo Pro 2 Unissex",
+  "price": 313.49,
+  "old_price": 699.99,
+  "discount_pct": 55,
+  "savings": 386.5,
+  "trend": null,
+  "score": 413.2
+ },
+ "status": "pending_publish"
+}
