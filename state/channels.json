@@ -2549,5 +2549,75 @@
    "vonder"
   ],
   "telegram_message_id": 114
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "08:20",
+  "kind": "offer",
+  "id": "9c440a16-aafe-4723-ac2d-87f3c01e8652",
+  "store": "mercadolivre",
+  "external_id": "MLB74454084",
+  "code": null,
+  "title": "Drone Aéreo GT8 Max 4K Ultra HD com Câmera FPV, GPS e 2 Baterias",
+  "tokens": [
+   "4k",
+   "aereo",
+   "baterias",
+   "camera",
+   "drone",
+   "fpv",
+   "gps",
+   "gt8",
+   "hd",
+   "max",
+   "ultra"
+  ],
+  "telegram_message_id": 115
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "08:20",
+  "kind": "offer",
+  "id": "7091ecb2-6273-4515-94c1-62757ab6dfe0",
+  "store": "amazon",
+  "external_id": "B0G4SQNDHB",
+  "code": null,
+  "title": "Caixa de Som JBL PartyBox Club 120, Bluetooth, 160W RMS, Preto",
+  "tokens": [
+   "120",
+   "160w",
+   "bluetooth",
+   "caixa",
+   "club",
+   "jbl",
+   "partybox",
+   "preto",
+   "rms",
+   "som"
+  ],
+  "telegram_message_id": 116
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "08:20",
+  "kind": "offer",
+  "id": "b34a0ab7-6d90-4f1f-9e74-a44d98347d9f",
+  "store": "mercadolivre",
+  "external_id": "MLB75880596",
+  "code": null,
+  "title": "Drone Dli Air One Com Gps E Câmera 4k Para Voo 2 Baterias Prateado",
+  "tokens": [
+   "4k",
+   "air",
+   "baterias",
+   "camera",
+   "dli",
+   "drone",
+   "gps",
+   "one",
+   "prateado",
+   "voo"
+  ],
+  "telegram_message_id": 117
  }
 ]
