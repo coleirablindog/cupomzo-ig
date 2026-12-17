@@ -3762,5 +3762,81 @@
   "tokens": [],
   "telegram_message_id": 166,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "18:00",
+  "kind": "offer",
+  "id": "d035ddc9-df24-4063-afb9-9f329845b6c5",
+  "store": "mercadolivre",
+  "external_id": "MLB72668460",
+  "code": null,
+  "title": "Robô Aspirador Kuanttum S10 Passa Pano 10000Pa Mapeamento Laser LDS Mapa Interativo Wi-Fi App Tuya Alexa Google Filtro…",
+  "tokens": [
+   "10000pa",
+   "alexa",
+   "app",
+   "aspirador",
+   "fi",
+   "filtro",
+   "google",
+   "interativo",
+   "kuanttum",
+   "laser",
+   "lds",
+   "mapa",
+   "mapeamento",
+   "pano",
+   "passa",
+   "robo",
+   "s10",
+   "tuya",
+   "wi"
+  ],
+  "telegram_message_id": 167
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "18:00",
+  "kind": "offer",
+  "id": "eefdca41-2d5d-4f94-b344-b1a109b7e953",
+  "store": "amazon",
+  "external_id": "B0D8DPT7ZY",
+  "code": null,
+  "title": "Monitor Gamer LG UltraGear 24” IPS",
+  "tokens": [
+   "24",
+   "gamer",
+   "ips",
+   "lg",
+   "monitor",
+   "ultragear"
+  ],
+  "telegram_message_id": 168
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "18:00",
+  "kind": "offer",
+  "id": "18e2f27b-09da-4c25-94d4-6783f4156572",
+  "store": "mercadolivre",
+  "external_id": "MLB73395543",
+  "code": null,
+  "title": "Fones de ouvido para jogos sem fio Bogast PS5/PS4/PC com microfone com cancelamento de ruído",
+  "tokens": [
+   "bogast",
+   "cancelamento",
+   "fio",
+   "fones",
+   "jogos",
+   "microfone",
+   "ouvido",
+   "pc",
+   "ps4",
+   "ps5",
+   "ruido",
+   "sem"
+  ],
+  "telegram_message_id": 169
  }
 ]

@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-17",
+ "time": "18:00",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "d035ddc9-df24-4063-afb9-9f329845b6c5",
+   "external_id": "MLB72668460",
+   "code": null,
+   "title": "Robô Aspirador Kuanttum S10 Passa Pano 10000Pa Mapeamento Laser LDS Mapa Interativo Wi-Fi App Tuya Alexa Google Filtro…",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Robô Aspirador Kuanttum S10 Passa Pano 10000Pa Mapeamento Laser LDS!</b>\n\n💰 De <s>R$ 2.999,00</s> por <b>R$ 989,00</b>\n\n🔗 https://meli.la/2vWjN8r\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 167
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "eefdca41-2d5d-4f94-b344-b1a109b7e953",
+   "external_id": "B0D8DPT7ZY",
+   "code": null,
+   "title": "Monitor Gamer LG UltraGear 24” IPS",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Monitor Gamer LG UltraGear 24” IPS!</b>\n\n💰 De <s>R$ 1.199,00</s> por <b>R$ 664,05</b>\n\n🔗 https://cupomzo.com.br/r/PsqtG\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 168
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "18e2f27b-09da-4c25-94d4-6783f4156572",
+   "external_id": "MLB73395543",
+   "code": null,
+   "title": "Fones de ouvido para jogos sem fio Bogast PS5/PS4/PC com microfone com cancelamento de ruído",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fones de ouvido para jogos sem fio Bogast PS5/PS4/PC com microfone!</b>\n\n💰 De <s>R$ 637,17</s> por <b>R$ 218,26</b>\n\n🔗 https://meli.la/2GAocUK\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 169
+    }
+   }
+  }
+ ]
+}
