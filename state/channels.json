@@ -3838,5 +3838,83 @@
    "sem"
   ],
   "telegram_message_id": 169
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "18:20",
+  "kind": "offer",
+  "id": "4419cb73-7328-4e92-87a8-1e4bb942c454",
+  "store": "mercadolivre",
+  "external_id": "MLB63821700",
+  "code": null,
+  "title": "Fone de Ouvido Para Dormir AnkerSoundcore Sleep A30 Special Bluetooth In Ear com ANC Inteligente Bloqueia Ronco Ultra…",
+  "tokens": [
+   "a30",
+   "anc",
+   "ankersoundcore",
+   "bloqueia",
+   "bluetooth",
+   "dormir",
+   "ear",
+   "fone",
+   "in",
+   "inteligente",
+   "ouvido",
+   "ronco",
+   "sleep",
+   "special",
+   "ultra"
+  ],
+  "telegram_message_id": 170
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "18:20",
+  "kind": "offer",
+  "id": "fceb51b0-c972-4882-8779-ed51d8b5f7f4",
+  "store": "shopee",
+  "external_id": "728389176.58217601055",
+  "code": null,
+  "title": "Parafusadeira Furadeira 25V Nakasaki Sem Fio com Bateria, Kit Completo com Maleta",
+  "tokens": [
+   "25v",
+   "bateria",
+   "completo",
+   "fio",
+   "furadeira",
+   "maleta",
+   "nakasaki",
+   "parafusadeira",
+   "sem"
+  ],
+  "telegram_message_id": 171
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "18:20",
+  "kind": "offer",
+  "id": "02716fc2-1910-45d5-b5f6-c95d81ba54c0",
+  "store": "mercadolivre",
+  "external_id": "MLB66472846",
+  "code": null,
+  "title": "Drone Profissional Gt8 Max Popsy Com Visor No Controle Transmissão Em Tempo Real 2 Baterias Maleta Dobrável Captação…",
+  "tokens": [
+   "baterias",
+   "captacao",
+   "controle",
+   "dobravel",
+   "drone",
+   "gt8",
+   "maleta",
+   "max",
+   "no",
+   "popsy",
+   "profissional",
+   "real",
+   "tempo",
+   "transmissao",
+   "visor"
+  ],
+  "telegram_message_id": 172
  }
 ]
