@@ -3955,5 +3955,74 @@
   "tokens": [],
   "telegram_message_id": 173,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "19:20",
+  "kind": "offer",
+  "id": "4880ba41-7bba-4827-8585-2bfa31dfd304",
+  "store": "mercadolivre",
+  "external_id": "MLB63544483",
+  "code": null,
+  "title": "Fone Headset Bluetooth OLAFVI Sem Fio Call Center Telemarketing Flexível Home Office Com Microfone Spark 07",
+  "tokens": [
+   "07",
+   "bluetooth",
+   "call",
+   "center",
+   "fio",
+   "flexivel",
+   "fone",
+   "headset",
+   "home",
+   "microfone",
+   "office",
+   "olafvi",
+   "sem",
+   "spark",
+   "telemarketing"
+  ],
+  "telegram_message_id": 174
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "19:20",
+  "kind": "offer",
+  "id": "e1c65a13-ead5-4107-a80c-f9e7d5c6607c",
+  "store": "amazon",
+  "external_id": "B09ZHD2YXP",
+  "code": null,
+  "title": "Philips Walita Cafeteira Espresso Superautomática Série 1200, 15 Bar, 110V",
+  "tokens": [
+   "110v",
+   "1200",
+   "15",
+   "bar",
+   "cafeteira",
+   "espresso",
+   "philips",
+   "serie",
+   "superautomatica",
+   "walita"
+  ],
+  "telegram_message_id": 175
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "19:20",
+  "kind": "offer",
+  "id": "8a2db170-84c2-4136-94f0-eb7130249e76",
+  "store": "mercadolivre",
+  "external_id": "MLB51802245",
+  "code": null,
+  "title": "Secador Mq Ionize 2200w Preto",
+  "tokens": [
+   "2200w",
+   "ionize",
+   "mq",
+   "preto",
+   "secador"
+  ],
+  "telegram_message_id": 176
  }
 ]
