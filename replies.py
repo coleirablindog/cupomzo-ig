@@ -152,4 +152,10 @@ if __name__ == "__main__":
             g = prefilter(t, "Fone de ouvido por R$ 120")
             c = classify(t, "Fone de ouvido por R$ 120") if g == "unsure" else None
             print(repr(t[:50]), "->", g, "" if c is None else f"classifier={c}")
-    else: main()
+    else:
+        try: main()
+        finally:  # scheduled Reels/carousels/Stories queue (state/ig_queue.json); a queue failure never breaks replies
+            try:
+                import queue_publish; queue_publish.run()
+            except Exception as e:
+                print("queue_publish failed:", str(e)[:300].replace(os.environ.get("IG_ACCESS_TOKEN") or "\0", "***"))

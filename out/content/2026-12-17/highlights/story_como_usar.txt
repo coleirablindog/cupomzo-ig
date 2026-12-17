@@ -1,0 +1,2 @@
+(Story sem legenda: a API não aceita legenda em Stories)
+Depois de publicado, adicionar ao destaque "Como usar" com a capa highlights/cover_como_usar.jpg

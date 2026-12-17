@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-17",
+ "raw_base": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17",
+ "items": [
+  {
+   "id": "pinned_intro",
+   "kind": "carousel",
+   "files": [
+    "pinned/pinned_1.jpg",
+    "pinned/pinned_2.jpg",
+    "pinned/pinned_3.jpg"
+   ],
+   "caption_file": "pinned/caption.txt",
+   "note": "fixar no perfil depois de publicado",
+   "product_ids": []
+  },
+  {
+   "id": "story_hoje",
+   "kind": "story",
+   "files": [
+    "highlights/story_hoje.jpg"
+   ],
+   "highlight": "Hoje",
+   "highlight_cover": "highlights/cover_hoje.jpg",
+   "caption_file": "highlights/story_hoje.txt",
+   "product_ids": []
+  },
+  {
+   "id": "story_amazon",
+   "kind": "story",
+   "files": [
+    "highlights/story_amazon.jpg"
+   ],
+   "highlight": "Amazon",
+   "highlight_cover": "highlights/cover_amazon.jpg",
+   "caption_file": "highlights/story_amazon.txt",
+   "product_ids": []
+  },
+  {
+   "id": "story_shopee",
+   "kind": "story",
+   "files": [
+    "highlights/story_shopee.jpg"
+   ],
+   "highlight": "Shopee",
+   "highlight_cover": "highlights/cover_shopee.jpg",
+   "caption_file": "highlights/story_shopee.txt",
+   "product_ids": []
+  },
+  {
+   "id": "story_mercadolivre",
+   "kind": "story",
+   "files": [
+    "highlights/story_mercadolivre.jpg"
+   ],
+   "highlight": "Mercado Livre",
+   "highlight_cover": "highlights/cover_mercadolivre.jpg",
+   "caption_file": "highlights/story_mercadolivre.txt",
+   "product_ids": []
+  },
+  {
+   "id": "story_como_usar",
+   "kind": "story",
+   "files": [
+    "highlights/story_como_usar.jpg"
+   ],
+   "highlight": "Como usar",
+   "highlight_cover": "highlights/cover_como_usar.jpg",
+   "caption_file": "highlights/story_como_usar.txt",
+   "product_ids": []
+  },
+  {
+   "id": "reel1",
+   "kind": "reel",
+   "files": [
+    "reels/reel1/reel1.mp4"
+   ],
+   "cover": "reels/reel1/reel1_capa.jpg",
+   "caption_file": "reels/reel1/reel1.txt",
+   "duration_s": 11.0,
+   "size_bytes": 1577191,
+   "product_ids": [
+    "f71e4645-e103-4067-8d6f-7623f70546f7"
+   ],
+   "products": [
+    {
+     "id": "f71e4645-e103-4067-8d6f-7623f70546f7",
+     "store": "shopee",
+     "external_id": "1063352009.20299494383",
+     "title": "Esfregador Giratório Elétrico Escova Limpeza Elétrica 360 Graus 25W",
+     "price": 78.99,
+     "old_price": 303.81,
+     "discount_pct": 74,
+     "image_url": "https://down-tx-br.img.susercontent.com/sg-11134201-7rdwa-m14m4ugrkxjib4.webp",
+     "affiliate_url": "https://shopee.com.br/product/1063352009/20299494383?utm_source=an_18346430963&utm_medium=affiliates",
+     "site_link": "https://cupomzo.com.br/ir/f71e4645-e103-4067-8d6f-7623f70546f7",
+     "display": "Esfregador Elétrico Giratório 360°"
+    }
+   ]
+  },
+  {
+   "id": "reel2",
+   "kind": "reel",
+   "files": [
+    "reels/reel2/reel2.mp4"
+   ],
+   "cover": "reels/reel2/reel2_capa.jpg",
+   "caption_file": "reels/reel2/reel2.txt",
+   "duration_s": 11.0,
+   "size_bytes": 1052557,
+   "product_ids": [
+    "b624189e-5d7d-4b66-8abe-002657c9bee4"
+   ],
+   "products": [
+    {
+     "id": "b624189e-5d7d-4b66-8abe-002657c9bee4",
+     "store": "amazon",
+     "external_id": "B0BTHPZ9J4",
+     "title": "Stanley Copo Quencher Rose Quartz 1.18L",
+     "price": 169.0,
+     "old_price": 359.0,
+     "discount_pct": 53,
+     "image_url": "https://images-na.ssl-images-amazon.com/images/I/41k7x2tHC2L._AC_UL600_SR600,400_.jpg",
+     "affiliate_url": "https://www.amazon.com.br/dp/B0BTHPZ9J4?tag=luanawandecyp-20",
+     "site_link": "https://cupomzo.com.br/ir/b624189e-5d7d-4b66-8abe-002657c9bee4",
+     "display": "Copo Stanley Quencher 1,18 L"
+    }
+   ]
+  },
+  {
+   "id": "reel3",
+   "kind": "reel",
+   "files": [
+    "reels/reel3/reel3.mp4"
+   ],
+   "cover": "reels/reel3/reel3_capa.jpg",
+   "caption_file": "reels/reel3/reel3.txt",
+   "duration_s": 11.0,
+   "size_bytes": 1202206,
+   "product_ids": [
+    "b6315539-7173-4092-ada0-34a9b7fe7abb"
+   ],
+   "products": [
+    {
+     "id": "b6315539-7173-4092-ada0-34a9b7fe7abb",
+     "store": "mercadolivre",
+     "external_id": "MLB69929817",
+     "title": "Fone de Ouvido Bluetooth Sem Fio Wave 300 TWS JBL",
+     "price": 98.9,
+     "old_price": 310.0,
+     "discount_pct": 68,
+     "image_url": "https://http2.mlstatic.com/D_NQ_NP_920422-MLA99450343498_112025-O.webp",
+     "affiliate_url": "https://meli.la/2q7txzU",
+     "site_link": "https://cupomzo.com.br/ir/b6315539-7173-4092-ada0-34a9b7fe7abb",
+     "display": "Fone JBL Wave 300 TWS sem fio"
+    }
+   ]
+  },
+  {
+   "id": "reel4",
+   "kind": "reel",
+   "files": [
+    "reels/reel4/reel4.mp4"
+   ],
+   "cover": "reels/reel4/reel4_capa.jpg",
+   "caption_file": "reels/reel4/reel4.txt",
+   "duration_s": 11.0,
+   "size_bytes": 1453214,
+   "product_ids": [
+    "1ed10f66-8e46-4543-ac97-2c08ef7176bd"
+   ],
+   "products": [
+    {
+     "id": "1ed10f66-8e46-4543-ac97-2c08ef7176bd",
+     "store": "amazon",
+     "external_id": "B09DCZWN1K",
+     "title": "Philips Colgate SonicPro 10 Escova de Dente Elétrica, Recarregável, Bivolt",
+     "price": 126.0,
+     "old_price": 266.56,
+     "discount_pct": 53,
+     "image_url": "https://m.media-amazon.com/images/I/71NQD3boU4L._AC_UL320_.jpg",
+     "affiliate_url": "https://www.amazon.com.br/dp/B09DCZWN1K?tag=luanawandecyp-20",
+     "site_link": "https://cupomzo.com.br/ir/1ed10f66-8e46-4543-ac97-2c08ef7176bd",
+     "display": "Escova Elétrica Philips Colgate SonicPro 10"
+    }
+   ]
+  },
+  {
+   "id": "carousel_1",
+   "kind": "carousel",
+   "files": [
+    "carousels/carousel_1/c1_0_capa.jpg",
+    "carousels/carousel_1/c1_1.jpg",
+    "carousels/carousel_1/c1_2.jpg",
+    "carousels/carousel_1/c1_3.jpg",
+    "carousels/carousel_1/c1_4.jpg"
+   ],
+   "caption_file": "carousels/carousel_1/caption.txt",
+   "product_ids": [
+    "3ba5b881-8181-4f7c-af3e-280f7692d681",
+    "ca093cd7-47f8-4280-a25e-a1edaf85eaab",
+    "175807e8-2a57-4e40-9af4-325788c1d316",
+    "6108a981-c4dd-4c20-8782-9cb7a381b737"
+   ],
+   "products": [
+    {
+     "id": "3ba5b881-8181-4f7c-af3e-280f7692d681",
+     "store": "shopee",
+     "external_id": "1531826276.23199020709",
+     "title": "Cozedor de Ovos Elétrico Portátil a Vapor 110V/220V, Cores Branco, Azul, Rosa e Amarelo",
+     "price": 30.98,
+     "old_price": 99.94,
+     "discount_pct": 69,
+     "image_url": "https://down-tx-br.img.susercontent.com/br-11134207-81z1k-mfytb2po8gzk07.webp",
+     "affiliate_url": "https://shopee.com.br/product/1531826276/23199020709?utm_source=an_18346430963&utm_medium=affiliates",
+     "site_link": "https://cupomzo.com.br/ir/3ba5b881-8181-4f7c-af3e-280f7692d681",
+     "display": "Cozedor de Ovos Elétrico a Vapor"
+    },
+    {
+     "id": "ca093cd7-47f8-4280-a25e-a1edaf85eaab",
+     "store": "mercadolivre",
+     "external_id": "MLB78229842",
+     "title": "Balança Digital Precisão 10kg Cozinha Fitness Dieta Confeitaria Profissional Branca Pacotinho Decor",
+     "price": 16.99,
+     "old_price": 49.9,
+     "discount_pct": 66,
+     "image_url": "https://http2.mlstatic.com/D_NQ_NP_949889-MLA119416792848_112026-O.webp",
+     "affiliate_url": "https://meli.la/2PRMjRU",
+     "site_link": "https://cupomzo.com.br/ir/ca093cd7-47f8-4280-a25e-a1edaf85eaab",
+     "display": "Balança Digital de Cozinha 10 kg"
+    },
+    {
+     "id": "175807e8-2a57-4e40-9af4-325788c1d316",
+     "store": "amazon",
+     "external_id": "B0DCLKNY2Q",
+     "title": "Fogão Elétrico Portátil Cooktop Elgin Single Cook 1 Boca - 110V",
+     "price": 44.0,
+     "old_price": 99.9,
+     "discount_pct": 56,
+     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51w83ZtbHZL._AC_UL600_SR600,400_.jpg",
+     "affiliate_url": "https://www.amazon.com.br/dp/B0DCLKNY2Q?tag=luanawandecyp-20",
+     "site_link": "https://cupomzo.com.br/ir/175807e8-2a57-4e40-9af4-325788c1d316",
+     "display": "Fogão Elétrico Portátil Elgin 110V"
+    },
+    {
+     "id": "6108a981-c4dd-4c20-8782-9cb7a381b737",
+     "store": "shopee",
+     "external_id": "1593878986.23198865297",
+     "title": "Fatiador de Cozinha Multifuncional em Aço Inox 16 em 1 / 3 em 1 para Vegetais, Frutas e Legumes",
+     "price": 36.99,
+     "old_price": 99.97,
+     "discount_pct": 63,
+     "image_url": "https://down-tx-br.img.susercontent.com/br-11134207-81z1k-mei0j64uiwoy0c.webp",
+     "affiliate_url": "https://shopee.com.br/product/1593878986/23198865297?utm_source=an_18346430963&utm_medium=affiliates",
+     "site_link": "https://cupomzo.com.br/ir/6108a981-c4dd-4c20-8782-9cb7a381b737",
+     "display": "Fatiador de Legumes 16 em 1 Inox"
+    }
+   ]
+  },
+  {
+   "id": "carousel_2",
+   "kind": "carousel",
+   "files": [
+    "carousels/carousel_2/c2_0_capa.jpg",
+    "carousels/carousel_2/c2_1.jpg",
+    "carousels/carousel_2/c2_2.jpg",
+    "carousels/carousel_2/c2_3.jpg",
+    "carousels/carousel_2/c2_4.jpg"
+   ],
+   "caption_file": "carousels/carousel_2/caption.txt",
+   "product_ids": [
+    "0ae8d959-32a3-45b7-b42d-ed3da6dd311c",
+    "1ac858e9-f3c3-41ef-ae8c-992931faa6a3",
+    "54e4d00d-c6a6-41ab-a16c-6ebcd69578d3",
+    "269de6b7-698a-4990-8e22-800ea7e3d788"
+   ],
+   "products": [
+    {
+     "id": "0ae8d959-32a3-45b7-b42d-ed3da6dd311c",
+     "store": "amazon",
+     "external_id": "B0CVCLGV1W",
+     "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+     "price": 192.85,
+     "old_price": 549.0,
+     "discount_pct": 65,
+     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61o3-pf41tL._AC_UL600_SR600,400_.jpg",
+     "affiliate_url": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=luanawandecyp-20",
+     "site_link": "https://cupomzo.com.br/ir/0ae8d959-32a3-45b7-b42d-ed3da6dd311c",
+     "display": "Smartwatch Samsung Galaxy Fit3"
+    },
+    {
+     "id": "1ac858e9-f3c3-41ef-ae8c-992931faa6a3",
+     "store": "mercadolivre",
+     "external_id": "MLB42316962",
+     "title": "Fone De Ouvido Bluetooth Monster Mission 100 Headphone Bluetooth Tempo De Reprodução De 40H,Fone Ouvido Com Graves…",
+     "price": 119.0,
+     "old_price": 450.0,
+     "discount_pct": 74,
+     "image_url": "https://http2.mlstatic.com/D_NQ_NP_902497-MLA82483262179_022025-O.webp",
+     "affiliate_url": "https://meli.la/1nAGwHT",
+     "site_link": "https://cupomzo.com.br/ir/1ac858e9-f3c3-41ef-ae8c-992931faa6a3",
+     "display": "Headphone Bluetooth Monster Mission 100"
+    },
+    {
+     "id": "54e4d00d-c6a6-41ab-a16c-6ebcd69578d3",
+     "store": "amazon",
+     "external_id": "B088C4QZV2",
+     "title": "Lâmpada Inteligente Smart Color 10W Elgin RGB Wifi Compatível com Alexa e Google Home",
+     "price": 37.9,
+     "old_price": 99.0,
+     "discount_pct": 62,
+     "image_url": "https://m.media-amazon.com/images/I/61i1yPAlVLL._AC_UL320_.jpg",
+     "affiliate_url": "https://www.amazon.com.br/dp/B088C4QZV2?tag=luanawandecyp-20",
+     "site_link": "https://cupomzo.com.br/ir/54e4d00d-c6a6-41ab-a16c-6ebcd69578d3",
+     "display": "Lâmpada Inteligente Elgin RGB Wi-Fi"
+    },
+    {
+     "id": "269de6b7-698a-4990-8e22-800ea7e3d788",
+     "store": "shopee",
+     "external_id": "1167886513.21898268298",
+     "title": "Organizador Multifuncional de Maquiagem Giratório 3 Andares para Pincéis e Joias",
+     "price": 19.99,
+     "old_price": 54.03,
+     "discount_pct": 63,
+     "image_url": "https://down-tx-br.img.susercontent.com/sg-11134201-7rdws-mc2quo3b09ta82.webp",
+     "affiliate_url": "https://shopee.com.br/product/1167886513/21898268298?utm_source=an_18346430963&utm_medium=affiliates",
+     "site_link": "https://cupomzo.com.br/ir/269de6b7-698a-4990-8e22-800ea7e3d788",
+     "display": "Organizador de Maquiagem Giratório"
+    }
+   ]
+  }
+ ],
+ "highlight_covers": [
+  "highlights/cover_amazon.jpg",
+  "highlights/cover_como_usar.jpg",
+  "highlights/cover_hoje.jpg",
+  "highlights/cover_mercadolivre.jpg",
+  "highlights/cover_shopee.jpg"
+ ]
+}

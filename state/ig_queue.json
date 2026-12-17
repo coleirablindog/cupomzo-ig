@@ -1,0 +1,315 @@
+{
+ "note": "scheduled by queue_publish.py (runs at the end of replies.py); times America/Fortaleza",
+ "items": [
+  {
+   "id": "2026-12-17-pinned_intro",
+   "kind": "carousel",
+   "publish_at": "2026-12-17T02:02:15-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/pinned/pinned_1.jpg",
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/pinned/pinned_2.jpg",
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/pinned/pinned_3.jpg"
+   ],
+   "cover_url": null,
+   "caption": "Nunca mais pague preço cheio 🧡\n\nAqui no @cupomzo a gente garimpa todo dia os maiores descontos da Amazon, Shopee e Mercado Livre.\n\n1️⃣ A gente garimpa os maiores descontos do dia\n\n2️⃣ Você clica no link da bio\n\n3️⃣ Aproveita o preço baixo direto na loja\n\n🔗 Link na bio: cupomzo.com.br\n\n🔔 Segue @cupomzo e ativa as notificações pra não perder nenhum achado\n\n💾 Salva esse post e 📤 compartilha com quem ama economizar\n\n#cupomzo #achadinhos #promocao #cupomdedesconto #ofertas",
+   "trial": false,
+   "product_ids": [],
+   "products": [],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-story_hoje",
+   "kind": "story",
+   "publish_at": "2026-12-17T09:00:00-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/highlights/story_hoje.jpg"
+   ],
+   "cover_url": null,
+   "caption": "",
+   "trial": false,
+   "product_ids": [],
+   "products": [],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-story_amazon",
+   "kind": "story",
+   "publish_at": "2026-12-17T09:15:00-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/highlights/story_amazon.jpg"
+   ],
+   "cover_url": null,
+   "caption": "",
+   "trial": false,
+   "product_ids": [],
+   "products": [],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-story_shopee",
+   "kind": "story",
+   "publish_at": "2026-12-17T09:30:00-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/highlights/story_shopee.jpg"
+   ],
+   "cover_url": null,
+   "caption": "",
+   "trial": false,
+   "product_ids": [],
+   "products": [],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-story_mercadolivre",
+   "kind": "story",
+   "publish_at": "2026-12-17T09:45:00-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/highlights/story_mercadolivre.jpg"
+   ],
+   "cover_url": null,
+   "caption": "",
+   "trial": false,
+   "product_ids": [],
+   "products": [],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-story_como_usar",
+   "kind": "story",
+   "publish_at": "2026-12-17T10:00:00-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/highlights/story_como_usar.jpg"
+   ],
+   "cover_url": null,
+   "caption": "",
+   "trial": false,
+   "product_ids": [],
+   "products": [],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-reel1",
+   "kind": "reel",
+   "publish_at": "2026-12-17T12:20:00-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/reels/reel1/reel1.mp4"
+   ],
+   "cover_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/reels/reel1/reel1_capa.jpg",
+   "caption": "Criei esse perfil pra você nunca mais pagar preço cheio 🧡\n\n🛒 SHOPEE\n\nEsfregador Elétrico Giratório 360°\n\nDe R$ 303,81 por R$ 78,99 (-74%)\n\n🔗 Link na bio: cupomzo.com.br\n\n🔗 cupomzo.com.br/p/f71e4645-e103-4067-8d6f-7623f70546f7\n\nComenta EU QUERO que eu te mando o link 💬\n\nSegue @cupomzo pra não perder os próximos\n\n#achadinhosshopee #dicasdelimpeza #limpezadecasa #casaorganizada #shopeebrasil\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "trial": false,
+   "product_ids": [
+    "f71e4645-e103-4067-8d6f-7623f70546f7"
+   ],
+   "products": [
+    {
+     "id": "f71e4645-e103-4067-8d6f-7623f70546f7",
+     "store": "shopee",
+     "external_id": "1063352009.20299494383",
+     "title": "Esfregador Giratório Elétrico Escova Limpeza Elétrica 360 Graus 25W",
+     "price": 78.99,
+     "old_price": 303.81,
+     "discount_pct": 74
+    }
+   ],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-carousel_1",
+   "kind": "carousel",
+   "publish_at": "2026-12-17T16:10:00-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/carousels/carousel_1/c1_0_capa.jpg",
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/carousels/carousel_1/c1_1.jpg",
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/carousels/carousel_1/c1_2.jpg",
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/carousels/carousel_1/c1_3.jpg",
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/carousels/carousel_1/c1_4.jpg"
+   ],
+   "cover_url": null,
+   "caption": "🔥 Achados do dia: arrasta pro lado e escolhe o seu 👉\n\n1. 🛒 SHOPEE\nCozedor de Ovos Elétrico a Vapor\nDe R$ 99,94 por R$ 30,98 (-69%)\n🔗 cupomzo.com.br/p/3ba5b881-8181-4f7c-af3e-280f7692d681\n\n2. 🛒 MERCADO LIVRE\nBalança Digital de Cozinha 10 kg\nDe R$ 49,90 por R$ 16,99 (-66%)\n🔗 meli.la/2PRMjRU\n\n3. 🛒 AMAZON\nFogão Elétrico Portátil Elgin 110V\nDe R$ 99,90 por R$ 44,00 (-56%)\n🔗 cupomzo.com.br/p/175807e8-2a57-4e40-9af4-325788c1d316\n\n4. 🛒 SHOPEE\nFatiador de Legumes 16 em 1 Inox\nDe R$ 99,97 por R$ 36,99 (-63%)\n🔗 cupomzo.com.br/p/6108a981-c4dd-4c20-8782-9cb7a381b737\n\n🔗 Link na bio: cupomzo.com.br\n\nComenta EU QUERO que eu te mando o link 💬\n\nSegue @cupomzo pra não perder os próximos\n\n💾 Salva pra não perder e manda pra quem tá precisando\n\n#achadinhos #cozinha #utilidadesdomesticas #promocao #ofertasdodia\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "trial": false,
+   "product_ids": [
+    "3ba5b881-8181-4f7c-af3e-280f7692d681",
+    "ca093cd7-47f8-4280-a25e-a1edaf85eaab",
+    "175807e8-2a57-4e40-9af4-325788c1d316",
+    "6108a981-c4dd-4c20-8782-9cb7a381b737"
+   ],
+   "products": [
+    {
+     "id": "3ba5b881-8181-4f7c-af3e-280f7692d681",
+     "store": "shopee",
+     "external_id": "1531826276.23199020709",
+     "title": "Cozedor de Ovos Elétrico Portátil a Vapor 110V/220V, Cores Branco, Azul, Rosa e Amarelo",
+     "price": 30.98,
+     "old_price": 99.94,
+     "discount_pct": 69
+    },
+    {
+     "id": "ca093cd7-47f8-4280-a25e-a1edaf85eaab",
+     "store": "mercadolivre",
+     "external_id": "MLB78229842",
+     "title": "Balança Digital Precisão 10kg Cozinha Fitness Dieta Confeitaria Profissional Branca Pacotinho Decor",
+     "price": 16.99,
+     "old_price": 49.9,
+     "discount_pct": 66
+    },
+    {
+     "id": "175807e8-2a57-4e40-9af4-325788c1d316",
+     "store": "amazon",
+     "external_id": "B0DCLKNY2Q",
+     "title": "Fogão Elétrico Portátil Cooktop Elgin Single Cook 1 Boca - 110V",
+     "price": 44.0,
+     "old_price": 99.9,
+     "discount_pct": 56
+    },
+    {
+     "id": "6108a981-c4dd-4c20-8782-9cb7a381b737",
+     "store": "shopee",
+     "external_id": "1593878986.23198865297",
+     "title": "Fatiador de Cozinha Multifuncional em Aço Inox 16 em 1 / 3 em 1 para Vegetais, Frutas e Legumes",
+     "price": 36.99,
+     "old_price": 99.97,
+     "discount_pct": 63
+    }
+   ],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-reel2",
+   "kind": "reel",
+   "publish_at": "2026-12-17T19:20:00-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/reels/reel2/reel2.mp4"
+   ],
+   "cover_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/reels/reel2/reel2_capa.jpg",
+   "caption": "🛒 AMAZON\n\nCopo Stanley Quencher 1,18 L\n\nDe R$ 359,00 por R$ 169,00 (-53%)\n\n🔗 Link na bio: cupomzo.com.br\n\n🔗 cupomzo.com.br/p/b624189e-5d7d-4b66-8abe-002657c9bee4\n\nComenta EU QUERO que eu te mando o link 💬\n\nSegue @cupomzo pra não perder os próximos\n\n#stanley #copostanley #stanleyquencher #achadinhosamazon #amazonbrasil\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "trial": true,
+   "product_ids": [
+    "b624189e-5d7d-4b66-8abe-002657c9bee4"
+   ],
+   "products": [
+    {
+     "id": "b624189e-5d7d-4b66-8abe-002657c9bee4",
+     "store": "amazon",
+     "external_id": "B0BTHPZ9J4",
+     "title": "Stanley Copo Quencher Rose Quartz 1.18L",
+     "price": 169.0,
+     "old_price": 359.0,
+     "discount_pct": 53
+    }
+   ],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-reel3",
+   "kind": "reel",
+   "publish_at": "2026-12-18T12:20:00-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/reels/reel3/reel3.mp4"
+   ],
+   "cover_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/reels/reel3/reel3_capa.jpg",
+   "caption": "🛒 MERCADO LIVRE\n\nFone JBL Wave 300 TWS sem fio\n\nDe R$ 310,00 por R$ 98,90 (-68%)\n\n🔗 Link na bio: cupomzo.com.br\n\n🔗 meli.la/2q7txzU\n\nComenta EU QUERO que eu te mando o link 💬\n\nSegue @cupomzo pra não perder os próximos\n\n#jbl #fonebluetooth #fonedeouvido #achadinhosmercadolivre #mercadolivre\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "trial": false,
+   "product_ids": [
+    "b6315539-7173-4092-ada0-34a9b7fe7abb"
+   ],
+   "products": [
+    {
+     "id": "b6315539-7173-4092-ada0-34a9b7fe7abb",
+     "store": "mercadolivre",
+     "external_id": "MLB69929817",
+     "title": "Fone de Ouvido Bluetooth Sem Fio Wave 300 TWS JBL",
+     "price": 98.9,
+     "old_price": 310.0,
+     "discount_pct": 68
+    }
+   ],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-carousel_2",
+   "kind": "carousel",
+   "publish_at": "2026-12-18T16:10:00-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/carousels/carousel_2/c2_0_capa.jpg",
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/carousels/carousel_2/c2_1.jpg",
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/carousels/carousel_2/c2_2.jpg",
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/carousels/carousel_2/c2_3.jpg",
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/carousels/carousel_2/c2_4.jpg"
+   ],
+   "cover_url": null,
+   "caption": "🔥 Achados do dia: arrasta pro lado e escolhe o seu 👉\n\n1. 🛒 AMAZON\nSmartwatch Samsung Galaxy Fit3\nDe R$ 549,00 por R$ 192,85 (-65%)\n🔗 cupomzo.com.br/p/0ae8d959-32a3-45b7-b42d-ed3da6dd311c\n\n2. 🛒 MERCADO LIVRE\nHeadphone Bluetooth Monster Mission 100\nDe R$ 450,00 por R$ 119,00 (-74%)\n🔗 meli.la/1nAGwHT\n\n3. 🛒 AMAZON\nLâmpada Inteligente Elgin RGB Wi-Fi\nDe R$ 99,00 por R$ 37,90 (-62%)\n🔗 cupomzo.com.br/p/54e4d00d-c6a6-41ab-a16c-6ebcd69578d3\n\n4. 🛒 SHOPEE\nOrganizador de Maquiagem Giratório\nDe R$ 54,03 por R$ 19,99 (-63%)\n🔗 cupomzo.com.br/p/269de6b7-698a-4990-8e22-800ea7e3d788\n\n🔗 Link na bio: cupomzo.com.br\n\nComenta EU QUERO que eu te mando o link 💬\n\nSegue @cupomzo pra não perder os próximos\n\n💾 Salva pra não perder e manda pra quem tá precisando\n\n#achadinhos #tecnologia #smartwatch #promocao #ofertasdodia\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "trial": false,
+   "product_ids": [
+    "0ae8d959-32a3-45b7-b42d-ed3da6dd311c",
+    "1ac858e9-f3c3-41ef-ae8c-992931faa6a3",
+    "54e4d00d-c6a6-41ab-a16c-6ebcd69578d3",
+    "269de6b7-698a-4990-8e22-800ea7e3d788"
+   ],
+   "products": [
+    {
+     "id": "0ae8d959-32a3-45b7-b42d-ed3da6dd311c",
+     "store": "amazon",
+     "external_id": "B0CVCLGV1W",
+     "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+     "price": 192.85,
+     "old_price": 549.0,
+     "discount_pct": 65
+    },
+    {
+     "id": "1ac858e9-f3c3-41ef-ae8c-992931faa6a3",
+     "store": "mercadolivre",
+     "external_id": "MLB42316962",
+     "title": "Fone De Ouvido Bluetooth Monster Mission 100 Headphone Bluetooth Tempo De Reprodução De 40H,Fone Ouvido Com Graves…",
+     "price": 119.0,
+     "old_price": 450.0,
+     "discount_pct": 74
+    },
+    {
+     "id": "54e4d00d-c6a6-41ab-a16c-6ebcd69578d3",
+     "store": "amazon",
+     "external_id": "B088C4QZV2",
+     "title": "Lâmpada Inteligente Smart Color 10W Elgin RGB Wifi Compatível com Alexa e Google Home",
+     "price": 37.9,
+     "old_price": 99.0,
+     "discount_pct": 62
+    },
+    {
+     "id": "269de6b7-698a-4990-8e22-800ea7e3d788",
+     "store": "shopee",
+     "external_id": "1167886513.21898268298",
+     "title": "Organizador Multifuncional de Maquiagem Giratório 3 Andares para Pincéis e Joias",
+     "price": 19.99,
+     "old_price": 54.03,
+     "discount_pct": 63
+    }
+   ],
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-reel4",
+   "kind": "reel",
+   "publish_at": "2026-12-18T19:20:00-03:00",
+   "media": [
+    "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/reels/reel4/reel4.mp4"
+   ],
+   "cover_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/content/2026-12-17/reels/reel4/reel4_capa.jpg",
+   "caption": "🛒 AMAZON\n\nEscova Elétrica Philips Colgate SonicPro 10\n\nDe R$ 266,56 por R$ 126,00 (-53%)\n\n🔗 Link na bio: cupomzo.com.br\n\n🔗 cupomzo.com.br/p/1ed10f66-8e46-4543-ac97-2c08ef7176bd\n\nComenta EU QUERO que eu te mando o link 💬\n\nSegue @cupomzo pra não perder os próximos\n\n#escovaeletrica #philips #saudebucal #achadinhosamazon #amazonbrasil\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "trial": true,
+   "product_ids": [
+    "1ed10f66-8e46-4543-ac97-2c08ef7176bd"
+   ],
+   "products": [
+    {
+     "id": "1ed10f66-8e46-4543-ac97-2c08ef7176bd",
+     "store": "amazon",
+     "external_id": "B09DCZWN1K",
+     "title": "Philips Colgate SonicPro 10 Escova de Dente Elétrica, Recarregável, Bivolt",
+     "price": 126.0,
+     "old_price": 266.56,
+     "discount_pct": 53
+    }
+   ],
+   "status": "pending"
+  }
+ ]
+}

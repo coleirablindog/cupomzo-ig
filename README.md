@@ -34,3 +34,6 @@ status/status.json (public, no secrets): last run per job (post, replies, refres
 
 ## Install workflows
 The box's GitHub token has no "workflow" scope, so the files are in ci-workflows/. Move them to .github/workflows/ (web UI or a token with workflow scope).
+
+## Scheduled queue (Reels, carousels, Stories)
+queue_publish.py runs at the end of replies.py (every 20 min, inside try/except so it never breaks replies) and publishes the due items of state/ig_queue.json: Reels (media_type=REELS, share_to_feed, cover_url, optional trial_params SS_PERFORMANCE with automatic retry without it), carousels (child containers + CAROUSEL), Stories and single images. Video processing is polled up to ~4 min; unfinished containers are resumed on the next run. Product items are re-checked in the site DB right before publishing: inactive or price changed -> skipped_price_changed (the art can't be re-rendered in CI). Published product ids go to state/posted.json (items reserve their products for the publish day, so pipeline.py won't post them first). Media lives in out/content/<date>/. Respects DRY_RUN. Local check: DRY_RUN=true python3 queue_publish.py [--now ISO].
