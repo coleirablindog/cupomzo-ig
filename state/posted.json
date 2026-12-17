@@ -1404,5 +1404,42 @@
    "playstation"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:00",
+  "type": "promo",
+  "id": "promo-2026-12-17",
+  "store": null,
+  "external_id": null,
+  "code": null,
+  "title": "promo site",
+  "tokens": [
+   "promo",
+   "site"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:00",
+  "type": "story",
+  "id": "afa972da-d116-4260-aa75-c22fb26ef86b",
+  "store": "mercadolivre",
+  "external_id": "MLB77964712",
+  "code": null,
+  "title": "Ventilador de Teto Nepul Preto 71cm LED 6 Velocidades Controle Remoto",
+  "tokens": [
+   "71cm",
+   "controle",
+   "led",
+   "nepul",
+   "preto",
+   "remoto",
+   "teto",
+   "velocidades",
+   "ventilador"
+  ],
+  "dry_run": false
  }
 ]

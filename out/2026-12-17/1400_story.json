@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "slot": "14:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-17/1400_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/1400_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "afa972da-d116-4260-aa75-c22fb26ef86b",
+  "store": "mercadolivre",
+  "external_id": "MLB77964712",
+  "title": "Ventilador de Teto Nepul Preto 71cm LED 6 Velocidades Controle Remoto",
+  "price": 258.21,
+  "old_price": 899.0,
+  "discount_pct": 71,
+  "savings": 640.79,
+  "trend": null,
+  "score": 484.0
+ },
+ "status": "pending_publish"
+}
