@@ -2375,5 +2375,88 @@
    "sem"
   ],
   "telegram_message_id": 106
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "04:00",
+  "kind": "offer",
+  "id": "321860be-5254-43e1-b387-3c0273d74520",
+  "store": "mercadolivre",
+  "external_id": "MLB31401587",
+  "code": null,
+  "title": "Impressora 3d Creality Ender-3 V3 SE cor Preto",
+  "tokens": [
+   "3d",
+   "cor",
+   "creality",
+   "ender",
+   "impressora",
+   "preto",
+   "se",
+   "v3"
+  ],
+  "telegram_message_id": 107
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "04:00",
+  "kind": "offer",
+  "id": "71883a05-4a47-4aa4-bd0b-70191e4e8291",
+  "store": "amazon",
+  "external_id": "B08R91NTHY",
+  "code": null,
+  "title": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
+  "tokens": [
+   "12l",
+   "220v",
+   "air",
+   "fritadeira",
+   "fryer",
+   "pfr2200p",
+   "philco",
+   "pt"
+  ],
+  "telegram_message_id": 108
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "04:00",
+  "kind": "offer",
+  "id": "58280973-81f9-4b54-9ea0-ce2b1ab14a04",
+  "store": "mercadolivre",
+  "external_id": "MLB34239135",
+  "code": null,
+  "title": "Creality K1C Impressora 3D preto 220*220*250 mm, Compatível Com CFS",
+  "tokens": [
+   "220",
+   "250",
+   "3d",
+   "cfs",
+   "compativel",
+   "creality",
+   "impressora",
+   "k1c",
+   "preto"
+  ],
+  "telegram_message_id": 109
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "04:00",
+  "kind": "offer",
+  "id": "0ae8d959-32a3-45b7-b42d-ed3da6dd311c",
+  "store": "amazon",
+  "external_id": "B0CVCLGV1W",
+  "code": null,
+  "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+  "tokens": [
+   "display",
+   "fit3",
+   "galaxy",
+   "grafite",
+   "samsung",
+   "smartwatch"
+  ],
+  "telegram_message_id": 110
  }
 ]
