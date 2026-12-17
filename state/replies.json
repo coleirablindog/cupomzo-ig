@@ -1,11 +1,28 @@
 {
- "done": [],
- "log": [],
- "per_user": {},
+ "done": [
+  "18131063905927263"
+ ],
+ "log": [
+  {
+   "at": "2026-12-17T02:01:53+00:00",
+   "type": "comment",
+   "id": "18131063905927263",
+   "in": "😮😮😮",
+   "out": null,
+   "why": "offtopic_prefilter",
+   "sent": false
+  }
+ ],
+ "per_user": {
+  "18131063905927263": {
+   "date": "2026-12-16",
+   "n": 0
+  }
+ },
  "last_stats": {
-  "new": 0,
+  "new": 1,
   "replied": 0,
-  "skipped_offtopic": 0,
+  "skipped_offtopic": 1,
   "skipped_ratelimit": 0
  }
 }
