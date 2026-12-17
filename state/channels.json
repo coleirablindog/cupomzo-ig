@@ -3162,5 +3162,31 @@
    "robo"
   ],
   "telegram_message_id": 141
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "12:46",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-meliby",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "MELIBY",
+  "title": "Cupom Mercado Livre: 20% OFF em Itens Bebês e Pets acima de R$ 200",
+  "tokens": [],
+  "telegram_message_id": 142,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "12:46",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-meliaf",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "MELIAF",
+  "title": "Cupom Mercado Livre: 10% OFF em Esportes acima de R$ 999",
+  "tokens": [],
+  "telegram_message_id": 142,
+  "source": "juaocupons"
  }
 ]
