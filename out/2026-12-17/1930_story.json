@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "slot": "19:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-17/1930_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/1930_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "05f3cd27-c23f-44a5-b5d6-8bfc21563a4e",
+  "store": "amazon",
+  "external_id": "B0H1T7241Z",
+  "title": "Barbie Casa dos Sonhos, Casa de Bonecas, 3+ Anos",
+  "price": 819.99,
+  "old_price": 1699.99,
+  "discount_pct": 52,
+  "savings": 880.0,
+  "trend": null,
+  "score": 408.0
+ },
+ "status": "pending_publish"
+}

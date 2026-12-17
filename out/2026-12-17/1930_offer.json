@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-17",
+ "slot": "19:30",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-17/1930_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/1930_offer.jpg",
+ "caption": "Fone Headset Bluetooth OLAFVI sem fio pra home office e call center saiu por R$ 188,56! Era R$ 868,29, economia de R$ 679,73 🎧 Com microfone e flexível. Preços e disponibilidade podem mudar a qualquer momento. Link na bio ou cupomzo.com.br\n\n#fonedeouvido #headset #bluetoothfone #homeoffice #callcenter #promocao #achadinhos #cupomdedesconto #ofertas #mercadolivre #cupomzo #desconto #economizar",
+ "item": {
+  "id": "4880ba41-7bba-4827-8585-2bfa31dfd304",
+  "store": "mercadolivre",
+  "external_id": "MLB63544483",
+  "title": "Fone Headset Bluetooth OLAFVI Sem Fio Call Center Telemarketing Flexível Home Office Com Microfone Spark 07",
+  "price": 188.56,
+  "old_price": 868.29,
+  "discount_pct": 78,
+  "savings": 679.73,
+  "trend": null,
+  "score": 512.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 3090,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 297,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-17 19:30 kind=offer dry_run=False model=claude-haiku-4-5-20251001",
+  "ERR https://www.amazon.com.br/gp/bestsellers/ captcha page",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/",
+  "OK   0 https://www.amazon.com.br/gp/bestsellers/electronics",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/electronics",
+  "OK   0 https://www.amazon.com.br/gp/bestsellers/hi",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/hi",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 1198 products with photo, 117 active coupons; amazon trending asins: 0",
+  "claude usage claude-haiku-4-5-20251001 3090 in 297 out"
+ ],
+ "status": "pending_publish"
+}

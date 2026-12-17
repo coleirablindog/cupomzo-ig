@@ -1528,5 +1528,51 @@
    "virtue"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "19:30",
+  "type": "offer",
+  "id": "4880ba41-7bba-4827-8585-2bfa31dfd304",
+  "store": "mercadolivre",
+  "external_id": "MLB63544483",
+  "code": null,
+  "title": "Fone Headset Bluetooth OLAFVI Sem Fio Call Center Telemarketing Flexível Home Office Com Microfone Spark 07",
+  "tokens": [
+   "07",
+   "bluetooth",
+   "call",
+   "center",
+   "fio",
+   "flexivel",
+   "fone",
+   "headset",
+   "home",
+   "microfone",
+   "office",
+   "olafvi",
+   "sem",
+   "spark",
+   "telemarketing"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "19:30",
+  "type": "story",
+  "id": "05f3cd27-c23f-44a5-b5d6-8bfc21563a4e",
+  "store": "amazon",
+  "external_id": "B0H1T7241Z",
+  "code": null,
+  "title": "Barbie Casa dos Sonhos, Casa de Bonecas, 3+ Anos",
+  "tokens": [
+   "anos",
+   "barbie",
+   "bonecas",
+   "casa",
+   "sonhos"
+  ],
+  "dry_run": false
  }
 ]
