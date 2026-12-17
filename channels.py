@@ -6,7 +6,9 @@ Links: link curto de afiliado (amzn.to / link.amazon / meli.la / s.shopee.com.br
 redirect curto do site cupomzo.com.br/r/<short_code> (codigo criado no banco so para produtos postados); se falhar, /ir/<id>. Nunca a URL longa da loja.
 Dedup: nunca repetir um produto postado no canal nas ultimas 24 h (nem o mesmo produto na mesma execucao);
 historico em state/channels.json + channels/<data>/*.json (commitados pelo workflow).
-Janela: 08:00-23:59 America/Fortaleza. Fora dela sai sem enviar (exceto --force, so para teste manual).
+Janela: 24 h (Lu 2026-12-16). 08:00-23:59 America/Fortaleza: 3 mensagens a cada 20 min (como antes).
+00:00-06:59: 1 lote por hora (00h..06h) com 4 ofertas, sem cupom. 07:00-07:59: nada enviado.
+Fora da janela sai sem enviar (exceto --force, so para teste manual).
 Uso: python channels.py [--dry-run] [--force] [--repost ID,ID,ID] [--coupon]
 Env: SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL_ID
      CHANNEL_DRY_RUN=true tambem ativa o dry-run (monta e mostra, nao envia, nao grava estado)."""
@@ -16,6 +18,9 @@ import offers, trends, pipeline as pl
 
 TZ = pl.TZ
 N_POSTS = 3
+N_OFFERS_NIGHT = 4        # Lu 2026-12-16: madrugada (00:00-06:59) = 1 lote por hora com 4 ofertas
+NIGHT_LAST_HOUR = 6       # horas 00..06 sao madrugada
+DAY_START_HOUR = 8        # 07h fica sem envio (cadastro diurno comeca as 08:00)
 MAX_TRIES = 120
 PAUSE_S = 4
 DEDUP_HOURS = 24
@@ -27,6 +32,14 @@ FORBIDDEN = ["luanawandecy", "afiliad", "comiss", "ganhamos", "recebemos"]
 ASSIGN_SHORT_CODES = True    # False in dry-run: never writes short codes to the DB
 STATE_P = os.path.join(HERE, "state", "channels.json")
 META_P = os.path.join(HERE, "state", "channels_meta.json")
+
+def night_batch_done(hist, now):
+    """True se ja houve um lote da madrugada nesta mesma hora (evita lote duplo na mesma hora)."""
+    for h in hist:
+        t = when(h)
+        if t and t.date() == now.date() and t.hour == now.hour:
+            return True
+    return False
 
 def brl(v):
     return f"R$ {v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
@@ -312,10 +325,13 @@ def main():
     global ASSIGN_SHORT_CODES
     ASSIGN_SHORT_CODES = not dry
     now = datetime.datetime.now(TZ); today = now.date().isoformat(); hm = now.strftime("%H:%M")
-    in_window = "08:00" <= hm <= "23:59"
+    night = now.hour <= NIGHT_LAST_HOUR
+    in_window = night or now.hour >= DAY_START_HOUR
     if not in_window and not (a.force or dry):
-        print("fora da janela 08:00-00:00; nada enviado", hm); return 0
+        print("fora da janela (07:00-07:59 sem envio); nada enviado", hm); return 0
     chist = load_channel_history()
+    if night and not a.repost and night_batch_done(chist, now):
+        print(f"madrugada: lote das {now.hour:02d}h ja enviado; nada enviado", hm); return 0
     igp = os.path.join(HERE, "state", "posted.json")
     ig = json.load(open(igp)) if os.path.exists(igp) else []
     meta = json.load(open(META_P)) if os.path.exists(META_P) else {"runs_since_coupon": 0}
@@ -353,8 +369,9 @@ def main():
             deliver("offer", p, photo, caption(p))
         target = len(ids)
     else:
-        want_coupon = a.coupon or meta.get("runs_since_coupon", 0) >= COUPON_EVERY
-        n_offers = N_POSTS
+        batch = N_OFFERS_NIGHT if night else N_POSTS
+        want_coupon = (not night) and (a.coupon or meta.get("runs_since_coupon", 0) >= COUPON_EVERY)
+        n_offers = batch
         coupon = pick_coupon(chist, now, today) if want_coupon else None
         if coupon: n_offers -= 1
         sig, _ = trends.collect(seed=today + hm)
@@ -380,7 +397,8 @@ def main():
         if coupon:
             try: deliver("coupon", coupon, coupon_banner(coupon), coupon_caption(coupon))
             except ValueError as e: print("cupom pulado", e)
-        target = N_POSTS
+        target = batch
+        if night: print(f"madrugada: lote de ate {batch} ofertas")
 
     coupon_sent = any(x["kind"] == "coupon" for x in sent)
     if not dry and sent:
@@ -399,11 +417,14 @@ def main():
         base = json.load(open(STATE_P)) if os.path.exists(STATE_P) else []
         base = [h for h in base + new if (now.date() - datetime.date.fromisoformat(h["date"])).days < 30]
         json.dump(base, open(STATE_P, "w"), ensure_ascii=False, indent=1)
-        if not a.repost:
+        if not a.repost and not night:
             meta["runs_since_coupon"] = 0 if coupon_sent else meta.get("runs_since_coupon", 0) + 1
             json.dump(meta, open(META_P, "w"), ensure_ascii=False, indent=1)
     print(f"channels {today} {hm}: {len(sent)} mensagens {'montadas (dry-run, nada enviado)' if dry else 'enviadas'}")
-    return 0 if (dry or len(sent) >= target) else 1
+    if not dry and len(sent) < target:
+        # pool de ofertas novas acabou (ou algum envio falhou): envia menos, nunca repete; sai sem erro.
+        print(f"aviso: {len(sent)} de {target} mensagens enviadas (sem ofertas novas suficientes ou falha de envio); nada repetido")
+    return 0
 
 if __name__ == "__main__":
     sys.exit(main())
