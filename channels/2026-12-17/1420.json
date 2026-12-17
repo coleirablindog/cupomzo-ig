@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-17",
+ "time": "14:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "bb46e293-ad3c-4629-837b-4ca7e781de54",
+   "external_id": "MLB75611474",
+   "code": null,
+   "title": "Mini Drone de Combate BevaCat com Giro de 360° e 2 Baterias",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Mini Drone de Combate BevaCat com Giro de 360° e 2 Baterias!</b>\n\n💰 De <s>R$ 480,00</s> por <b>R$ 124,45</b>\n\n🔗 https://meli.la/2Bbrqgo\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 150
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "shopee",
+   "id": "f1c0dea7-97a2-4fc9-943a-b3529a5d1488",
+   "external_id": "1624177702.50467882199",
+   "code": null,
+   "title": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m 2,7m e 3m 2.500 galhos Premium e Tradicional",
+   "caption": "🏷️ <b>SHOPEE</b>\n\n⚡ <b>Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m 2!</b>\n\n💰 De <s>R$ 399,60</s> por <b>R$ 99,90</b>\n\n🔗 https://cupomzo.com.br/r/Ee9Wz\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 151
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73491",
+   "external_id": null,
+   "code": null,
+   "title": "Use o cupom Amazon e ganhe 20% OFF em Brinquedos",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Brinquedos</b>\n\n🏷️ <b>20% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73491\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 152
+    }
+   }
+  }
+ ]
+}

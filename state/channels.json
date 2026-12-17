@@ -3339,5 +3339,71 @@
    "tela"
   ],
   "telegram_message_id": 149
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:20",
+  "kind": "offer",
+  "id": "bb46e293-ad3c-4629-837b-4ca7e781de54",
+  "store": "mercadolivre",
+  "external_id": "MLB75611474",
+  "code": null,
+  "title": "Mini Drone de Combate BevaCat com Giro de 360° e 2 Baterias",
+  "tokens": [
+   "360",
+   "baterias",
+   "bevacat",
+   "combate",
+   "drone",
+   "giro",
+   "mini"
+  ],
+  "telegram_message_id": 150
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:20",
+  "kind": "offer",
+  "id": "f1c0dea7-97a2-4fc9-943a-b3529a5d1488",
+  "store": "shopee",
+  "external_id": "1624177702.50467882199",
+  "code": null,
+  "title": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m 2,7m e 3m 2.500 galhos Premium e Tradicional",
+  "tokens": [
+   "1m",
+   "3m",
+   "4m",
+   "500",
+   "5m",
+   "7m",
+   "8m",
+   "arvore",
+   "galhos",
+   "natal",
+   "pinheiro",
+   "premium",
+   "tradicional"
+  ],
+  "telegram_message_id": 151
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:20",
+  "kind": "coupon",
+  "id": "amazon-auto-73491",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Use o cupom Amazon e ganhe 20% OFF em Brinquedos",
+  "tokens": [
+   "20",
+   "amazon",
+   "brinquedos",
+   "cupom",
+   "ganhe",
+   "off",
+   "use"
+  ],
+  "telegram_message_id": 152
  }
 ]
