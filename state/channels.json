@@ -2632,5 +2632,74 @@
   "tokens": [],
   "telegram_message_id": 118,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "08:40",
+  "kind": "offer",
+  "id": "8a699e03-c360-46df-a521-6ac18bf6d0c8",
+  "store": "mercadolivre",
+  "external_id": "MLB44591093",
+  "code": null,
+  "title": "Cooktop De Indução 5 Bocas Eos 90cm 9500w Preto Eci05epf",
+  "tokens": [
+   "90cm",
+   "9500w",
+   "bocas",
+   "cooktop",
+   "eci05epf",
+   "eos",
+   "inducao",
+   "preto"
+  ],
+  "telegram_message_id": 119
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "08:40",
+  "kind": "offer",
+  "id": "9021a50d-541f-4bdd-8265-102631b80305",
+  "store": "amazon",
+  "external_id": "B0G4SN4QF7",
+  "code": null,
+  "title": "JBL, Caixa de Som, PartyBox Stage 320, Bluetooth, Portátil, Show de Luzes, À Prova de Respingos - 240W RMS - Preta",
+  "tokens": [
+   "240w",
+   "320",
+   "bluetooth",
+   "caixa",
+   "jbl",
+   "luzes",
+   "partybox",
+   "portatil",
+   "preta",
+   "prova",
+   "respingos",
+   "rms",
+   "show",
+   "som",
+   "stage"
+  ],
+  "telegram_message_id": 120
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "08:40",
+  "kind": "offer",
+  "id": "26ecf2f6-2977-4214-bb09-7d05ff809144",
+  "store": "mercadolivre",
+  "external_id": "MLB37835866",
+  "code": null,
+  "title": "Secador MQ Professional Turbo Black Ion 2400W",
+  "tokens": [
+   "2400w",
+   "black",
+   "ion",
+   "mq",
+   "professional",
+   "secador",
+   "turbo"
+  ],
+  "telegram_message_id": 121
  }
 ]
