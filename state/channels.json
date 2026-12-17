@@ -3029,5 +3029,71 @@
    "switch"
   ],
   "telegram_message_id": 135
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "10:20",
+  "kind": "offer",
+  "id": "8fe06046-df8d-4380-94d1-17985046261f",
+  "store": "mercadolivre",
+  "external_id": "MLB44787399",
+  "code": null,
+  "title": "Soundcore V20i da Anker, Fone de Ouvido Bluetooth 5.4 Aberto Esportivo, LED Sincroniza Música, Graves Potentes 4…",
+  "tokens": [
+   "aberto",
+   "anker",
+   "bluetooth",
+   "esportivo",
+   "fone",
+   "graves",
+   "led",
+   "musica",
+   "ouvido",
+   "potentes",
+   "sincroniza",
+   "soundcore",
+   "v20i"
+  ],
+  "telegram_message_id": 136
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "10:20",
+  "kind": "offer",
+  "id": "33103177-c606-4b7c-93f1-927658ac26fa",
+  "store": "amazon",
+  "external_id": "B0CH5KMZPJ",
+  "code": null,
+  "title": "WAP Air Fryer Barbecue Digital 12 em 1 10L 1800W 127V",
+  "tokens": [
+   "10l",
+   "12",
+   "127v",
+   "1800w",
+   "air",
+   "barbecue",
+   "digital",
+   "fryer",
+   "wap"
+  ],
+  "telegram_message_id": 137
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "10:20",
+  "kind": "coupon",
+  "id": "amazon-auto-73400",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "40% OFF em Brinquedos com cupom Amazon",
+  "tokens": [
+   "40",
+   "amazon",
+   "brinquedos",
+   "cupom",
+   "off"
+  ],
+  "telegram_message_id": 138
  }
 ]

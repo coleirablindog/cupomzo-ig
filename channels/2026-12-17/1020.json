@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-17",
+ "time": "10:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "8fe06046-df8d-4380-94d1-17985046261f",
+   "external_id": "MLB44787399",
+   "code": null,
+   "title": "Soundcore V20i da Anker, Fone de Ouvido Bluetooth 5.4 Aberto Esportivo, LED Sincroniza Música, Graves Potentes 4…",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Soundcore V20i da Anker, Fone de Ouvido Bluetooth 5.4 Aberto Esportivo!</b>\n\n💰 De <s>R$ 899,00</s> por <b>R$ 319,00</b>\n\n🔗 https://meli.la/22x2aFA\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 136
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "33103177-c606-4b7c-93f1-927658ac26fa",
+   "external_id": "B0CH5KMZPJ",
+   "code": null,
+   "title": "WAP Air Fryer Barbecue Digital 12 em 1 10L 1800W 127V",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>WAP Air Fryer Barbecue Digital 12 em 1 10L 1800W 127V!</b>\n\n💰 De <s>R$ 1.909,90</s> por <b>R$ 944,91</b>\n\n🔗 https://cupomzo.com.br/r/nAupK\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 137
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73400",
+   "external_id": null,
+   "code": null,
+   "title": "40% OFF em Brinquedos com cupom Amazon",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Brinquedos</b>\n\n🏷️ <b>40% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73400\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 138
+    }
+   }
+  }
+ ]
+}
