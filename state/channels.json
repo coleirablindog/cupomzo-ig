@@ -2619,5 +2619,18 @@
    "voo"
   ],
   "telegram_message_id": 117
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "08:30",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-sjlume",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "SJLUME",
+  "title": "Cupom Mercado Livre: 20% OFF em Entregas Full acima de R$ 119",
+  "tokens": [],
+  "telegram_message_id": 118,
+  "source": "juaocupons"
  }
 ]
