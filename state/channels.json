@@ -3723,5 +3723,44 @@
    "so"
   ],
   "telegram_message_id": 165
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "17:49",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-vichy15off",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "VICHY15OFF",
+  "title": "Cupom Mercado Livre: 15% OFF em produtos selecionados acima de R$ 199",
+  "tokens": [],
+  "telegram_message_id": 166,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "17:49",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-laroche15off",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "LAROCHE15OFF",
+  "title": "Cupom Mercado Livre: 15% OFF em produtos selecionados acima de R$ 199",
+  "tokens": [],
+  "telegram_message_id": 166,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "17:49",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-cerave15off",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "CERAVE15OFF",
+  "title": "Cupom Mercado Livre: 15% OFF em produtos selecionados acima de R$ 199",
+  "tokens": [],
+  "telegram_message_id": 166,
+  "source": "juaocupons"
  }
 ]
