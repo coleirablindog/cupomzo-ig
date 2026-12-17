@@ -211,7 +211,19 @@
      "discount_pct": 63
     }
    ],
-   "status": "pending"
+   "status": "published",
+   "children_ids": [
+    "18038763035684172",
+    "18038763056684172",
+    "18038763128684172",
+    "18038763158684172",
+    "18038763200684172"
+   ],
+   "container_id": "18038763239684172",
+   "container_created_at": "2026-12-17T16:57:26-03:00",
+   "ig_media_id": "17923086237508989",
+   "published_at": "2026-12-17T16:57:36-03:00",
+   "permalink": "https://www.instagram.com/p/DhD-0lBowll/"
   },
   {
    "id": "2026-12-17-reel2",

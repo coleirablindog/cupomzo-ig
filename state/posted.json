@@ -889,7 +889,7 @@
  },
  {
   "date": "2026-12-17",
-  "slot": "queue-carousel-16:10",
+  "slot": "queue-carousel-16:57",
   "type": "offer",
   "id": "3ba5b881-8181-4f7c-af3e-280f7692d681",
   "store": "shopee",
@@ -911,12 +911,12 @@
    "vapor"
   ],
   "dry_run": false,
-  "reserved": true,
+  "reserved": false,
   "queue_id": "2026-12-17-carousel_1"
  },
  {
   "date": "2026-12-17",
-  "slot": "queue-carousel-16:10",
+  "slot": "queue-carousel-16:57",
   "type": "offer",
   "id": "ca093cd7-47f8-4280-a25e-a1edaf85eaab",
   "store": "mercadolivre",
@@ -938,12 +938,12 @@
    "profissional"
   ],
   "dry_run": false,
-  "reserved": true,
+  "reserved": false,
   "queue_id": "2026-12-17-carousel_1"
  },
  {
   "date": "2026-12-17",
-  "slot": "queue-carousel-16:10",
+  "slot": "queue-carousel-16:57",
   "type": "offer",
   "id": "175807e8-2a57-4e40-9af4-325788c1d316",
   "store": "amazon",
@@ -962,12 +962,12 @@
    "single"
   ],
   "dry_run": false,
-  "reserved": true,
+  "reserved": false,
   "queue_id": "2026-12-17-carousel_1"
  },
  {
   "date": "2026-12-17",
-  "slot": "queue-carousel-16:10",
+  "slot": "queue-carousel-16:57",
   "type": "offer",
   "id": "6108a981-c4dd-4c20-8782-9cb7a381b737",
   "store": "shopee",
@@ -986,7 +986,7 @@
    "vegetais"
   ],
   "dry_run": false,
-  "reserved": true,
+  "reserved": false,
   "queue_id": "2026-12-17-carousel_1"
  },
  {
