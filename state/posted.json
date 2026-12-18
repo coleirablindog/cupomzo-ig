@@ -1574,5 +1574,46 @@
    "sonhos"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "21:30",
+  "type": "offer",
+  "id": "8a2db170-84c2-4136-94f0-eb7130249e76",
+  "store": "mercadolivre",
+  "external_id": "MLB51802245",
+  "code": null,
+  "title": "Secador Mq Ionize 2200w Preto",
+  "tokens": [
+   "2200w",
+   "ionize",
+   "mq",
+   "preto",
+   "secador"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "21:30",
+  "type": "story",
+  "id": "e1c65a13-ead5-4107-a80c-f9e7d5c6607c",
+  "store": "amazon",
+  "external_id": "B09ZHD2YXP",
+  "code": null,
+  "title": "Philips Walita Cafeteira Espresso Superautomática Série 1200, 15 Bar, 110V",
+  "tokens": [
+   "110v",
+   "1200",
+   "15",
+   "bar",
+   "cafeteira",
+   "espresso",
+   "philips",
+   "serie",
+   "superautomatica",
+   "walita"
+  ],
+  "dry_run": false
  }
 ]

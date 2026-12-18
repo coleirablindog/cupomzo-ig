@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-17",
+ "slot": "21:30",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-17/2130_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/2130_offer.jpg",
+ "caption": "Secador Mq Ionize 2200w saiu de R$ 886,77 e agora tá R$ 221,03! 💨 Desconto de até 75% pra você economizar essa grana. Preços e disponibilidade podem mudar a qualquer momento. Link na bio ou cupomzo.com.br 🛍️\n\n#promocao #achadinhos #cupomdedesconto #ofertas #secador #beleza #eletronico #mercadolivre #desconto #economizar #cupomzo #bemaventura #cuidados",
+ "item": {
+  "id": "8a2db170-84c2-4136-94f0-eb7130249e76",
+  "store": "mercadolivre",
+  "external_id": "MLB51802245",
+  "title": "Secador Mq Ionize 2200w Preto",
+  "price": 221.03,
+  "old_price": 886.77,
+  "discount_pct": 75,
+  "savings": 665.74,
+  "trend": null,
+  "score": 500.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 3201,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 253,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-17 21:30 kind=offer dry_run=False model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/toys",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/toys captcha page",
+  "ERR https://www.amazon.com.br/gp/bestsellers/electronics captcha page",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/electronics captcha page",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 1198 products with photo, 117 active coupons; amazon trending asins: 66",
+  "claude usage claude-haiku-4-5-20251001 3201 in 253 out"
+ ],
+ "status": "pending_publish"
+}

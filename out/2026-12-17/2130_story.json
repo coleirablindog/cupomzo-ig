@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "slot": "21:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-17/2130_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-17/2130_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "e1c65a13-ead5-4107-a80c-f9e7d5c6607c",
+  "store": "amazon",
+  "external_id": "B09ZHD2YXP",
+  "title": "Philips Walita Cafeteira Espresso Superautomática Série 1200, 15 Bar, 110V",
+  "price": 1937.03,
+  "old_price": 3999.0,
+  "discount_pct": 52,
+  "savings": 2061.97,
+  "trend": null,
+  "score": 408.0
+ },
+ "status": "pending_publish"
+}
