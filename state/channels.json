@@ -5155,5 +5155,66 @@
   "tokens": [],
   "telegram_message_id": 224,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "10:20",
+  "kind": "offer",
+  "id": "8fe06046-df8d-4380-94d1-17985046261f",
+  "store": "mercadolivre",
+  "external_id": "MLB44787399",
+  "code": null,
+  "title": "Soundcore V20i da Anker, Fone de Ouvido Bluetooth 5.4 Aberto Esportivo, LED Sincroniza Música, Graves Potentes 4…",
+  "tokens": [
+   "aberto",
+   "anker",
+   "bluetooth",
+   "esportivo",
+   "fone",
+   "graves",
+   "led",
+   "musica",
+   "ouvido",
+   "potentes",
+   "sincroniza",
+   "soundcore",
+   "v20i"
+  ],
+  "telegram_message_id": 225
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "10:20",
+  "kind": "offer",
+  "id": "ef97412b-43b5-4797-9fc1-45c7c4bb3918",
+  "store": "amazon",
+  "external_id": "B0GV216S7D",
+  "code": null,
+  "title": "Tênis Mizuno Virtue 2",
+  "tokens": [
+   "mizuno",
+   "tenis",
+   "virtue"
+  ],
+  "telegram_message_id": 226
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "10:20",
+  "kind": "offer",
+  "id": "c62ee475-b5e9-4727-95c3-189bf6d95797",
+  "store": "mercadolivre",
+  "external_id": "MLB68574984",
+  "code": null,
+  "title": "Fone De Ouvido Bluetooth 6.1 soundcore Space 2 da Anker",
+  "tokens": [
+   "anker",
+   "bluetooth",
+   "fone",
+   "ouvido",
+   "soundcore",
+   "space"
+  ],
+  "telegram_message_id": 227
  }
 ]

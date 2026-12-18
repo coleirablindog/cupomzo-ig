@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "10:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "8fe06046-df8d-4380-94d1-17985046261f",
+   "external_id": "MLB44787399",
+   "code": null,
+   "title": "Soundcore V20i da Anker, Fone de Ouvido Bluetooth 5.4 Aberto Esportivo, LED Sincroniza Música, Graves Potentes 4…",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Soundcore V20i da Anker, Fone de Ouvido Bluetooth 5.4 Aberto Esportivo!</b>\n\n💰 De <s>R$ 899,00</s> por <b>R$ 319,00</b>\n\n🔗 https://meli.la/22x2aFA\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 225
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "ef97412b-43b5-4797-9fc1-45c7c4bb3918",
+   "external_id": "B0GV216S7D",
+   "code": null,
+   "title": "Tênis Mizuno Virtue 2",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Tênis Mizuno Virtue 2!</b>\n\n💰 De <s>R$ 499,99</s> por <b>R$ 184,35</b>\n\n🔗 https://cupomzo.com.br/r/2q8Pf\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 226
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "c62ee475-b5e9-4727-95c3-189bf6d95797",
+   "external_id": "MLB68574984",
+   "code": null,
+   "title": "Fone De Ouvido Bluetooth 6.1 soundcore Space 2 da Anker",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone De Ouvido Bluetooth 6.1 soundcore Space 2 da Anker!</b>\n\n💰 De <s>R$ 2.099,00</s> por <b>R$ 799,00</b>\n\n🔗 https://meli.la/236fAtz\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 227
+    }
+   }
+  }
+ ]
+}
