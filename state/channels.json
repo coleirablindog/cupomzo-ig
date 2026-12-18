@@ -5453,5 +5453,44 @@
    "tt02"
   ],
   "telegram_message_id": 238
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "12:11",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-tghmeli",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "TGHMELI",
+  "title": "Cupom Mercado Livre: 20% OFF em Supermercado acima de R$ 149",
+  "tokens": [],
+  "telegram_message_id": 239,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "12:11",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-gvmel1",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "GVMEL1",
+  "title": "Cupom Mercado Livre: 15% OFF em Livros e Jogos acima de R$ 80",
+  "tokens": [],
+  "telegram_message_id": 239,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "12:11",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-b8meli",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "B8MELI",
+  "title": "Cupom Mercado Livre: 10% OFF em Projeto Verão acima de R$ 89",
+  "tokens": [],
+  "telegram_message_id": 240,
+  "source": "juaocupons"
  }
 ]
