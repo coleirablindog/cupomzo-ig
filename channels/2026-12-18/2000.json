@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "20:00",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "495a5239-f238-4c24-bdc0-17dbd1be73a7",
+   "external_id": "MLB5279745803",
+   "code": null,
+   "title": "Ventilador De Teto 132cm Antuvi C/luz Silencioso,fácil 1.321 M Branco 127/220v 3",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Ventilador De Teto 132cm Antuvi C/luz Silencioso!</b>\n\n💰 De <s>R$ 599,00</s> por <b>R$ 227,62</b>\n\n🔗 https://meli.la/28bJhs6\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 285
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "fa54499f-6d76-4b94-acdc-e9b61e20627c",
+   "external_id": "B0G4R4QZM5",
+   "code": null,
+   "title": "Hisense Ar Condicionado Split Inverter 12000 BTUs, Frio, R32, Wi-Fi, Branco, 220V",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Hisense Ar Condicionado Split Inverter 12000 BTUs, Frio, R32, Wi-Fi!</b>\n\n💰 De <s>R$ 2.938,95</s> por <b>R$ 1.687,56</b>\n\n🔗 https://cupomzo.com.br/r/QF9Rk\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 286
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "0d336c57-9b7c-40b2-bd12-9120f7ccbfa2",
+   "external_id": "MLB87677294",
+   "code": null,
+   "title": "Fone de Ouvido Bluetooth 5.4 Sem Fio Condução Óssea Esportivo Open Ear IPX7 à Prova d’Água",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone de Ouvido Bluetooth 5.4 Sem Fio Condução Óssea Esportivo Open!</b>\n\n💰 De <s>R$ 499,00</s> por <b>R$ 168,00</b>\n\n🔗 https://meli.la/2u5ke9p\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 287
+    }
+   }
+  }
+ ]
+}

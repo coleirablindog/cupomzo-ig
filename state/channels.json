@@ -6539,5 +6539,81 @@
    "off"
   ],
   "telegram_message_id": 284
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "20:00",
+  "kind": "offer",
+  "id": "495a5239-f238-4c24-bdc0-17dbd1be73a7",
+  "store": "mercadolivre",
+  "external_id": "MLB5279745803",
+  "code": null,
+  "title": "Ventilador De Teto 132cm Antuvi C/luz Silencioso,fácil 1.321 M Branco 127/220v 3",
+  "tokens": [
+   "127",
+   "132cm",
+   "220v",
+   "321",
+   "antuvi",
+   "branco",
+   "facil",
+   "luz",
+   "silencioso",
+   "teto",
+   "ventilador"
+  ],
+  "telegram_message_id": 285
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "20:00",
+  "kind": "offer",
+  "id": "fa54499f-6d76-4b94-acdc-e9b61e20627c",
+  "store": "amazon",
+  "external_id": "B0G4R4QZM5",
+  "code": null,
+  "title": "Hisense Ar Condicionado Split Inverter 12000 BTUs, Frio, R32, Wi-Fi, Branco, 220V",
+  "tokens": [
+   "12000",
+   "220v",
+   "ar",
+   "branco",
+   "btus",
+   "condicionado",
+   "fi",
+   "frio",
+   "hisense",
+   "inverter",
+   "r32",
+   "split",
+   "wi"
+  ],
+  "telegram_message_id": 286
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "20:00",
+  "kind": "offer",
+  "id": "0d336c57-9b7c-40b2-bd12-9120f7ccbfa2",
+  "store": "mercadolivre",
+  "external_id": "MLB87677294",
+  "code": null,
+  "title": "Fone de Ouvido Bluetooth 5.4 Sem Fio Condução Óssea Esportivo Open Ear IPX7 à Prova d’Água",
+  "tokens": [
+   "bluetooth",
+   "conducao",
+   "dagua",
+   "ear",
+   "esportivo",
+   "fio",
+   "fone",
+   "ipx7",
+   "open",
+   "ossea",
+   "ouvido",
+   "prova",
+   "sem"
+  ],
+  "telegram_message_id": 287
  }
 ]
