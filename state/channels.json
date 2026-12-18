@@ -4586,5 +4586,64 @@
    "xiaomi"
   ],
   "telegram_message_id": 200
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "07:40",
+  "kind": "offer",
+  "id": "f4d19645-c74d-46c2-b601-ce6c2dd4d352",
+  "store": "mercadolivre",
+  "external_id": "MLB47591686",
+  "code": null,
+  "title": "Impressora 3d Creality Hi Combo - 1201010192",
+  "tokens": [
+   "1201010192",
+   "3d",
+   "combo",
+   "creality",
+   "hi",
+   "impressora"
+  ],
+  "telegram_message_id": 201
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "07:40",
+  "kind": "offer",
+  "id": "65bd6df8-b9b1-46da-8c19-2ab1b11e0e50",
+  "store": "amazon",
+  "external_id": "B07Q58T4F2",
+  "code": null,
+  "title": "Massageador Elétrico Profissional Sem Fio - Relaxmedic",
+  "tokens": [
+   "eletrico",
+   "fio",
+   "massageador",
+   "profissional",
+   "relaxmedic",
+   "sem"
+  ],
+  "telegram_message_id": 202
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "07:40",
+  "kind": "coupon",
+  "id": "amazon-auto-73401",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Use o cupom Amazon e ganhe 40% OFF em Itens Selecionados",
+  "tokens": [
+   "40",
+   "amazon",
+   "cupom",
+   "ganhe",
+   "itens",
+   "off",
+   "selecionados",
+   "use"
+  ],
+  "telegram_message_id": 203
  }
 ]

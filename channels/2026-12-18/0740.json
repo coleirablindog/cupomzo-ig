@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "07:40",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "f4d19645-c74d-46c2-b601-ce6c2dd4d352",
+   "external_id": "MLB47591686",
+   "code": null,
+   "title": "Impressora 3d Creality Hi Combo - 1201010192",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Impressora 3d Creality Hi Combo - 1201010192!</b>\n\n💰 De <s>R$ 9.310,00</s> por <b>R$ 3.299,00</b>\n\n🔗 https://meli.la/1B2HqbV\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 201
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "65bd6df8-b9b1-46da-8c19-2ab1b11e0e50",
+   "external_id": "B07Q58T4F2",
+   "code": null,
+   "title": "Massageador Elétrico Profissional Sem Fio - Relaxmedic",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Massageador Elétrico Profissional Sem Fio - Relaxmedic!</b>\n\n💰 De <s>R$ 499,90</s> por <b>R$ 189,46</b>\n\n🔗 https://cupomzo.com.br/r/EkYtc\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 202
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73401",
+   "external_id": null,
+   "code": null,
+   "title": "Use o cupom Amazon e ganhe 40% OFF em Itens Selecionados",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Itens Selecionados</b>\n\n🏷️ <b>40% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73401\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 203
+    }
+   }
+  }
+ ]
+}
