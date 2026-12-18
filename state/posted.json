@@ -1730,5 +1730,50 @@
    "waaw"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:30",
+  "type": "coupon",
+  "id": "shopee-auto-73714",
+  "store": "shopee",
+  "external_id": null,
+  "code": null,
+  "title": "Use cupom Shopee e tenha desconto de 20% OFF",
+  "tokens": [
+   "20",
+   "cupom",
+   "desconto",
+   "off",
+   "shopee",
+   "tenha",
+   "use"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:30",
+  "type": "story",
+  "id": "84af82a9-b6ec-42d6-b879-2fdec16fc18d",
+  "store": "mercadolivre",
+  "external_id": "MLB54067306",
+  "code": null,
+  "title": "Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi-Fi Alexa Google",
+  "tokens": [
+   "alexa",
+   "aspira",
+   "aspirador",
+   "fi",
+   "google",
+   "pano",
+   "passa",
+   "positivo",
+   "pra90",
+   "robo",
+   "varre",
+   "wi"
+  ],
+  "dry_run": false
  }
 ]

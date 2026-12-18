@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "slot": "09:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-18/0930_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/0930_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "84af82a9-b6ec-42d6-b879-2fdec16fc18d",
+  "store": "mercadolivre",
+  "external_id": "MLB54067306",
+  "title": "Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi-Fi Alexa Google",
+  "price": 290.0,
+  "old_price": 934.29,
+  "discount_pct": 69,
+  "savings": 644.29,
+  "trend": null,
+  "score": 476.0
+ },
+ "status": "pending_publish"
+}
