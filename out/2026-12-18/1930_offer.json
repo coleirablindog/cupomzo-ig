@@ -47,5 +47,7 @@
   "site: 1202 products with photo, 133 active coupons; amazon trending asins: 30",
   "claude usage claude-haiku-4-5-20251001 2957 in 264 out"
  ],
- "status": "pending_publish"
+ "status": "published",
+ "ig_media_id": "18662774833048557",
+ "published_at": "2026-12-18T22:31:10+0000"
 }
