@@ -6776,5 +6776,26 @@
   "tokens": [],
   "telegram_message_id": 294,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "20:58",
+  "kind": "offer",
+  "id": "ac4a98b9-5c53-4ca2-9e1d-7b44db59c8b7",
+  "store": "amazon",
+  "external_id": "B0H4T7T268",
+  "code": null,
+  "title": "Bundle Nintendo Switch 2 + Nintendo Switch Sports Resort + 3 Meses de Assinatura Nintendo Switch Online",
+  "tokens": [
+   "assinatura",
+   "bundle",
+   "meses",
+   "nintendo",
+   "online",
+   "resort",
+   "sports",
+   "switch"
+  ],
+  "telegram_message_id": 295
  }
 ]
