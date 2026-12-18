@@ -5638,5 +5638,74 @@
    "so"
   ],
   "telegram_message_id": 246
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "13:40",
+  "kind": "offer",
+  "id": "cd36e5ff-a44a-4bba-9660-97a3a9436c12",
+  "store": "mercadolivre",
+  "external_id": "MLB7505325802",
+  "code": null,
+  "title": "Fone De Ouvido Monster Ac530 Bluetooth Sem Fio 6.0 Esportes Preto",
+  "tokens": [
+   "ac530",
+   "bluetooth",
+   "esportes",
+   "fio",
+   "fone",
+   "monster",
+   "ouvido",
+   "preto",
+   "sem"
+  ],
+  "telegram_message_id": 247
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "13:40",
+  "kind": "offer",
+  "id": "8f1dc044-ea14-4361-9348-ef7531703cfe",
+  "store": "amazon",
+  "external_id": "B0DBR1N89F",
+  "code": null,
+  "title": "Caixa de Som PartyBox AIWA PB-07 Bluetooth 8H RGB USB TWS Preto",
+  "tokens": [
+   "07",
+   "8h",
+   "aiwa",
+   "bluetooth",
+   "caixa",
+   "partybox",
+   "pb",
+   "preto",
+   "rgb",
+   "som",
+   "tws",
+   "usb"
+  ],
+  "telegram_message_id": 248
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "13:40",
+  "kind": "offer",
+  "id": "58280973-81f9-4b54-9ea0-ce2b1ab14a04",
+  "store": "mercadolivre",
+  "external_id": "MLB34239135",
+  "code": null,
+  "title": "Creality K1C Impressora 3D preto 220*220*250 mm, Compatível Com CFS",
+  "tokens": [
+   "220",
+   "250",
+   "3d",
+   "cfs",
+   "compativel",
+   "creality",
+   "impressora",
+   "k1c",
+   "preto"
+  ],
+  "telegram_message_id": 249
  }
 ]
