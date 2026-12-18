@@ -5707,5 +5707,69 @@
    "preto"
   ],
   "telegram_message_id": 249
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "14:20",
+  "kind": "offer",
+  "id": "bb46e293-ad3c-4629-837b-4ca7e781de54",
+  "store": "mercadolivre",
+  "external_id": "MLB75611474",
+  "code": null,
+  "title": "Mini Drone de Combate BevaCat com Giro de 360° e 2 Baterias",
+  "tokens": [
+   "360",
+   "baterias",
+   "bevacat",
+   "combate",
+   "drone",
+   "giro",
+   "mini"
+  ],
+  "telegram_message_id": 250
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "14:20",
+  "kind": "offer",
+  "id": "ff6e5e2f-f8aa-43e2-bfd3-84b5f0871c0c",
+  "store": "shopee",
+  "external_id": "1654822470.22799185652",
+  "code": null,
+  "title": "Smartwatch JIOYE Redondo com Chamada Bluetooth, à Prova d'Água, Fitness",
+  "tokens": [
+   "agua",
+   "bluetooth",
+   "chamada",
+   "fitness",
+   "jioye",
+   "prova",
+   "redondo",
+   "smartwatch"
+  ],
+  "telegram_message_id": 251
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "14:20",
+  "kind": "offer",
+  "id": "375582fc-6ba6-4a99-bd9f-0b2b516c1c6d",
+  "store": "mercadolivre",
+  "external_id": "MLB5395202325",
+  "code": null,
+  "title": "Drone Profissional Câmera 4k Tela No Controle Para Iniciante Drone S156 Original",
+  "tokens": [
+   "4k",
+   "camera",
+   "controle",
+   "drone",
+   "iniciante",
+   "no",
+   "original",
+   "profissional",
+   "s156",
+   "tela"
+  ],
+  "telegram_message_id": 252
  }
 ]
