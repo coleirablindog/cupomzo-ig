@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "18:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "99364709-5c80-4cf7-b54b-01cd7cb0560d",
+   "external_id": "MLB75498081",
+   "code": null,
+   "title": "Olafvi Fone De Ouvido Headset Gamer Sem Fio Bluetooth Over-ear Com Microfone E Cancelamento De Ruído Captain 700X Cor…",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Olafvi Fone De Ouvido Headset Gamer Sem Fio Bluetooth Over-ear!</b>\n\n💰 De <s>R$ 657,08</s> por <b>R$ 218,25</b>\n\n🔗 https://meli.la/1HdyQ16\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 270
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "eefdca41-2d5d-4f94-b344-b1a109b7e953",
+   "external_id": "B0D8DPT7ZY",
+   "code": null,
+   "title": "Monitor Gamer LG UltraGear 24” IPS",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Monitor Gamer LG UltraGear 24” IPS!</b>\n\n💰 De <s>R$ 1.199,00</s> por <b>R$ 664,05</b>\n\n🔗 https://cupomzo.com.br/r/PsqtG\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 271
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "mercadolivre",
+   "id": "mercadolivre-auto-73682",
+   "external_id": null,
+   "code": null,
+   "title": "30% OFF em LIQUIDA com cupom Mercado Livre",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n🔥 <b>Cupom Mercado Livre em LIQUIDA</b>\n\n🏷️ <b>30% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/mercadolivre-auto-73682\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 272
+    }
+   }
+  }
+ ]
+}

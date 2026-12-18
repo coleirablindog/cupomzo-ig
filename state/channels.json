@@ -6178,5 +6178,72 @@
    "voador"
   ],
   "telegram_message_id": 269
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "18:20",
+  "kind": "offer",
+  "id": "99364709-5c80-4cf7-b54b-01cd7cb0560d",
+  "store": "mercadolivre",
+  "external_id": "MLB75498081",
+  "code": null,
+  "title": "Olafvi Fone De Ouvido Headset Gamer Sem Fio Bluetooth Over-ear Com Microfone E Cancelamento De Ruído Captain 700X Cor…",
+  "tokens": [
+   "700x",
+   "bluetooth",
+   "cancelamento",
+   "captain",
+   "cor",
+   "ear",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "microfone",
+   "olafvi",
+   "ouvido",
+   "over",
+   "ruido",
+   "sem"
+  ],
+  "telegram_message_id": 270
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "18:20",
+  "kind": "offer",
+  "id": "eefdca41-2d5d-4f94-b344-b1a109b7e953",
+  "store": "amazon",
+  "external_id": "B0D8DPT7ZY",
+  "code": null,
+  "title": "Monitor Gamer LG UltraGear 24” IPS",
+  "tokens": [
+   "24",
+   "gamer",
+   "ips",
+   "lg",
+   "monitor",
+   "ultragear"
+  ],
+  "telegram_message_id": 271
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "18:20",
+  "kind": "coupon",
+  "id": "mercadolivre-auto-73682",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": null,
+  "title": "30% OFF em LIQUIDA com cupom Mercado Livre",
+  "tokens": [
+   "30",
+   "cupom",
+   "liquida",
+   "livre",
+   "mercado",
+   "off"
+  ],
+  "telegram_message_id": 272
  }
 ]
