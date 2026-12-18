@@ -5492,5 +5492,78 @@
   "tokens": [],
   "telegram_message_id": 240,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "12:35",
+  "kind": "offer",
+  "id": "0aac9a19-0438-4619-b9a0-11e2801ba80a",
+  "store": "mercadolivre",
+  "external_id": "MLB88305713",
+  "code": null,
+  "title": "Drone GT60 Com Lançador De Carga Profissional Desvio De Obstáculos GPS Retorno Automático Wi-fi Câmera Dupla Alta…",
+  "tokens": [
+   "alta",
+   "automatico",
+   "camera",
+   "carga",
+   "desvio",
+   "drone",
+   "dupla",
+   "fi",
+   "gps",
+   "gt60",
+   "lancador",
+   "obstaculos",
+   "profissional",
+   "retorno",
+   "wi"
+  ],
+  "telegram_message_id": 241
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "12:35",
+  "kind": "offer",
+  "id": "743f24d2-4fbc-4ff2-9da2-cd9a071b30eb",
+  "store": "amazon",
+  "external_id": "B0BQ7KJ9NV",
+  "code": null,
+  "title": "Monitor UHD Samsung 32\", 4K, HDMI, Display Port, Freesync, Preto, Série UJ59",
+  "tokens": [
+   "32",
+   "4k",
+   "display",
+   "freesync",
+   "hdmi",
+   "monitor",
+   "port",
+   "preto",
+   "samsung",
+   "serie",
+   "uhd",
+   "uj59"
+  ],
+  "telegram_message_id": 242
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "12:35",
+  "kind": "offer",
+  "id": "8e567695-2820-46e5-9c20-16f51092bab5",
+  "store": "mercadolivre",
+  "external_id": "MLB74671636",
+  "code": null,
+  "title": "Ventilador Aliseu Smart Branco Controle Remoto Silencioso",
+  "tokens": [
+   "aliseu",
+   "branco",
+   "controle",
+   "remoto",
+   "silencioso",
+   "smart",
+   "ventilador"
+  ],
+  "telegram_message_id": 243
  }
 ]
