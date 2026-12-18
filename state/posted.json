@@ -1871,5 +1871,42 @@
    "ruido"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "14:00",
+  "type": "promo",
+  "id": "promo-2026-12-18",
+  "store": null,
+  "external_id": null,
+  "code": null,
+  "title": "promo site",
+  "tokens": [
+   "promo",
+   "site"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "14:00",
+  "type": "story",
+  "id": "70cac506-6139-4cee-812d-a3d4c6dba6b1",
+  "store": "mercadolivre",
+  "external_id": "MLB65848475",
+  "code": null,
+  "title": "Fones de ouvido sem fio supra-aurais Tribit Quietplus 18.6",
+  "tokens": [
+   "18",
+   "aurais",
+   "fio",
+   "fones",
+   "ouvido",
+   "quietplus",
+   "sem",
+   "supra",
+   "tribit"
+  ],
+  "dry_run": false
  }
 ]

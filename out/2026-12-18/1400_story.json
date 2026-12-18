@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "slot": "14:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-18/1400_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/1400_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "70cac506-6139-4cee-812d-a3d4c6dba6b1",
+  "store": "mercadolivre",
+  "external_id": "MLB65848475",
+  "title": "Fones de ouvido sem fio supra-aurais Tribit Quietplus 18.6",
+  "price": 188.0,
+  "old_price": 600.0,
+  "discount_pct": 69,
+  "savings": 412.0,
+  "trend": null,
+  "score": 476.0
+ },
+ "status": "pending_publish"
+}
