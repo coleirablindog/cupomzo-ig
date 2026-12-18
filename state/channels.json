@@ -5116,5 +5116,44 @@
    "switch"
   ],
   "telegram_message_id": 223
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "10:00",
+  "kind": "coupon",
+  "id": "amazon-jc-asn3yya5d3im7",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Cupom Amazon: 25% OFF em produtos selecionados",
+  "tokens": [],
+  "telegram_message_id": 224,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "10:00",
+  "kind": "coupon",
+  "id": "amazon-jc-a1dpuu1cyqptog",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Cupom Amazon: 20% OFF em produtos selecionados",
+  "tokens": [],
+  "telegram_message_id": 224,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "10:00",
+  "kind": "coupon",
+  "id": "amazon-jc-adihzsj9cv16x",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Cupom Amazon: 15% OFF em Nestlé",
+  "tokens": [],
+  "telegram_message_id": 224,
+  "source": "juaocupons"
  }
 ]
