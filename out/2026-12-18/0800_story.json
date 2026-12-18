@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "slot": "08:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-18/0800_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/0800_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "33103177-c606-4b7c-93f1-927658ac26fa",
+  "store": "amazon",
+  "external_id": "B0CH5KMZPJ",
+  "title": "WAP Air Fryer Barbecue Digital 12 em 1 10L 1800W 127V",
+  "price": 944.91,
+  "old_price": 1909.9,
+  "discount_pct": 51,
+  "savings": 964.99,
+  "trend": null,
+  "score": 404.0
+ },
+ "status": "pending_publish"
+}

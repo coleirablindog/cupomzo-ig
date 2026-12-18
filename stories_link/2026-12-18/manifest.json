@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-18",
+ "note": "link = cupomzo.com.br/ir/<id> (redirects to the store)",
+ "stories": [
+  {
+   "image": "1_1100.jpg",
+   "link": "https://cupomzo.com.br/ir/65bd6df8-b9b1-46da-8c19-2ab1b11e0e50",
+   "suggested_time": "2026-12-18T11:00:00-03:00",
+   "store": "amazon",
+   "title": "Massageador Elétrico Profissional Sem Fio - Relaxmedic",
+   "price": 189.46,
+   "old_price": 499.9,
+   "discount_pct": 62,
+   "link_sticker_text": "Ver oferta"
+  },
+  {
+   "image": "2_1600.jpg",
+   "link": "https://cupomzo.com.br/ir/110fcb18-e149-4cf7-bb33-7083fa05c680",
+   "suggested_time": "2026-12-18T16:00:00-03:00",
+   "store": "mercadolivre",
+   "title": "Soundcore V40i Fones de Ouvido Bluetooth 5.4 Ganchos Ajustáveis 4 Níveis",
+   "price": 305.0,
+   "old_price": 999.0,
+   "discount_pct": 69,
+   "link_sticker_text": "Ver oferta"
+  },
+  {
+   "image": "3_2030.jpg",
+   "link": "https://cupomzo.com.br/ir/0eb0cc94-2d38-40f7-8e58-89b98fdb05b2",
+   "suggested_time": "2026-12-18T20:30:00-03:00",
+   "store": "amazon",
+   "title": "WAAW by ALOK Caixa de Som INFINITE 100 Bluetooth, Tipo Torre, Até 14h de Autonomia, 4 Alto-Falantes, TWS, 100W RMS",
+   "price": 702.05,
+   "old_price": 1399.9,
+   "discount_pct": 50,
+   "link_sticker_text": "Ver oferta"
+  }
+ ]
+}

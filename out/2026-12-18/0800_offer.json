@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-18",
+ "slot": "08:00",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-18/0800_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/0800_offer.jpg",
+ "caption": "Robô aspirador 3 em 1 com 70% OFF! Varre, aspira e passa pano, 8000pa de potência, bivolt. Saiu de R$ 1.999 pra R$ 607,88. Economia de R$ 1.391! 🤖✨\n\nPreços e disponibilidade podem mudar a qualquer momento.\n\nLink na bio ou cupomzo.com.br\n\n#robotaspirador #roboapassa #eletrodomesticos #limpezacasa #promocao #achadinhos #cupomdedesconto #oferta #mercadolivre #cupomzo #desconto70porcento #economize #eletronico #assistenteinteligente",
+ "item": {
+  "id": "d678b914-7852-423c-8be9-a733aebe7af3",
+  "store": "mercadolivre",
+  "external_id": "MLB7402484530",
+  "title": "Robô Aspirador E Passa Pano 8000pa 3 Em 1 Bivolt Preto Preto 127/220v",
+  "price": 607.88,
+  "old_price": 1999.0,
+  "discount_pct": 70,
+  "savings": 1391.12,
+  "trend": null,
+  "score": 480.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 2257,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 331,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-18 08:00 kind=offer dry_run=False model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/ captcha page",
+  "ERR https://www.amazon.com.br/gp/bestsellers/computers captcha page",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/computers captcha page",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/fashion",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/fashion captcha page",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 1198 products with photo, 111 active coupons; amazon trending asins: 60",
+  "claude usage claude-haiku-4-5-20251001 2257 in 331 out"
+ ],
+ "status": "pending_publish"
+}

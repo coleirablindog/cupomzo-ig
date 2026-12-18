@@ -1615,5 +1615,120 @@
    "walita"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:00",
+  "type": "offer",
+  "id": "d678b914-7852-423c-8be9-a733aebe7af3",
+  "store": "mercadolivre",
+  "external_id": "MLB7402484530",
+  "code": null,
+  "title": "Robô Aspirador E Passa Pano 8000pa 3 Em 1 Bivolt Preto Preto 127/220v",
+  "tokens": [
+   "127",
+   "220v",
+   "8000pa",
+   "aspirador",
+   "bivolt",
+   "pano",
+   "passa",
+   "preto",
+   "robo"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:00",
+  "type": "story",
+  "id": "33103177-c606-4b7c-93f1-927658ac26fa",
+  "store": "amazon",
+  "external_id": "B0CH5KMZPJ",
+  "code": null,
+  "title": "WAP Air Fryer Barbecue Digital 12 em 1 10L 1800W 127V",
+  "tokens": [
+   "10l",
+   "12",
+   "127v",
+   "1800w",
+   "air",
+   "barbecue",
+   "digital",
+   "fryer",
+   "wap"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:00",
+  "type": "story_link",
+  "id": "65bd6df8-b9b1-46da-8c19-2ab1b11e0e50",
+  "store": "amazon",
+  "external_id": "B07Q58T4F2",
+  "code": null,
+  "title": "Massageador Elétrico Profissional Sem Fio - Relaxmedic",
+  "tokens": [
+   "eletrico",
+   "fio",
+   "massageador",
+   "profissional",
+   "relaxmedic",
+   "sem"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:00",
+  "type": "story_link",
+  "id": "110fcb18-e149-4cf7-bb33-7083fa05c680",
+  "store": "mercadolivre",
+  "external_id": "MLB62829561",
+  "code": null,
+  "title": "Soundcore V40i Fones de Ouvido Bluetooth 5.4 Ganchos Ajustáveis 4 Níveis",
+  "tokens": [
+   "ajustaveis",
+   "bluetooth",
+   "fones",
+   "ganchos",
+   "niveis",
+   "ouvido",
+   "soundcore",
+   "v40i"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:00",
+  "type": "story_link",
+  "id": "0eb0cc94-2d38-40f7-8e58-89b98fdb05b2",
+  "store": "amazon",
+  "external_id": "B0CP8G6T3H",
+  "code": null,
+  "title": "WAAW by ALOK Caixa de Som INFINITE 100 Bluetooth, Tipo Torre, Até 14h de Autonomia, 4 Alto-Falantes, TWS, 100W RMS",
+  "tokens": [
+   "100",
+   "100w",
+   "14h",
+   "alok",
+   "alto",
+   "ate",
+   "autonomia",
+   "bluetooth",
+   "by",
+   "caixa",
+   "falantes",
+   "infinite",
+   "rms",
+   "som",
+   "tipo",
+   "torre",
+   "tws",
+   "waaw"
+  ],
+  "dry_run": false
  }
 ]
