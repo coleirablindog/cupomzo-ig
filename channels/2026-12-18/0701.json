@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "07:01",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "ce91cd55-c346-4958-8edc-9d471e552e1c",
+   "external_id": "MLB67748548",
+   "code": null,
+   "title": "Soundcore Liberty Buds da Anker",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Soundcore Liberty Buds da Anker!</b>\n\n💰 De <s>R$ 1.299,00</s> por <b>R$ 459,00</b>\n\n🔗 https://meli.la/2PjY33M\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 198
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "shopee",
+   "id": "f71e4645-e103-4067-8d6f-7623f70546f7",
+   "external_id": "1063352009.20299494383",
+   "code": null,
+   "title": "Esfregador Giratório Elétrico Escova Limpeza Elétrica 360 Graus 25W",
+   "caption": "🏷️ <b>SHOPEE</b>\n\n⚡ <b>Esfregador Giratório Elétrico Escova Limpeza Elétrica 360 Graus 25W!</b>\n\n💰 De <s>R$ 303,81</s> por <b>R$ 78,99</b>\n\n🔗 https://cupomzo.com.br/r/K5r67\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 199
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "1ad57522-8b9e-44af-aeab-6df505ec3581",
+   "external_id": "MLB80678474",
+   "code": null,
+   "title": "Robô Aspirador De Inteligente E Passa Pano Lydsto G1 Limpeza 3 Em 1 Compativel Xiaomi Home App Bivolt 127v/220v",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Robô Aspirador De Inteligente E Passa Pano Lydsto G1 Limpeza 3 Em 1!</b>\n\n💰 De <s>R$ 1.999,00</s> por <b>R$ 699,00</b>\n\n🔗 https://meli.la/1zb1rZ9\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 200
+    }
+   }
+  }
+ ]
+}
