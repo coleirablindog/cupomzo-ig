@@ -5287,5 +5287,18 @@
    "selecionados"
   ],
   "telegram_message_id": 230
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:00",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-samsung10off",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "SAMSUNG10OFF",
+  "title": "Cupom Mercado Livre: 10% OFF em produtos selecionados acima de R$ 900",
+  "tokens": [],
+  "telegram_message_id": 231,
+  "source": "juaocupons"
  }
 ]
