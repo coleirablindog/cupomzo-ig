@@ -5953,5 +5953,18 @@
    "verduras"
   ],
   "telegram_message_id": 259
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "15:32",
+  "kind": "coupon",
+  "id": "amazon-jc-a2fni3bpxnbcom",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Cupom Amazon: 25% OFF em Method",
+  "tokens": [],
+  "telegram_message_id": 260,
+  "source": "juaocupons"
  }
 ]
