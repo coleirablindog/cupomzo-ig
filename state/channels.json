@@ -6615,5 +6615,84 @@
    "sem"
   ],
   "telegram_message_id": 287
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "20:20",
+  "kind": "offer",
+  "id": "e21ef439-3b17-4f9f-8c80-a9c77fb1c71a",
+  "store": "mercadolivre",
+  "external_id": "MLB5106720562",
+  "code": null,
+  "title": "Ventilador De Teto Pá Retrátil Com Controle E Som 48 Cm Dourado 127/220v 4",
+  "tokens": [
+   "127",
+   "220v",
+   "48",
+   "controle",
+   "dourado",
+   "pa",
+   "retratil",
+   "som",
+   "teto",
+   "ventilador"
+  ],
+  "telegram_message_id": 288
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "20:20",
+  "kind": "offer",
+  "id": "fb5a84bc-17bd-4d8d-89c1-3fe598ba399f",
+  "store": "amazon",
+  "external_id": "B0FPDW9PLB",
+  "code": null,
+  "title": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms (GtG) Freesync HDR 600 nits 25G64",
+  "tokens": [
+   "1ms",
+   "25",
+   "25g64",
+   "300hz",
+   "600",
+   "freesync",
+   "full",
+   "g64",
+   "gamer",
+   "gtg",
+   "hd",
+   "hdr",
+   "led",
+   "mini",
+   "monitor",
+   "nits",
+   "polegadas",
+   "qd",
+   "tcl"
+  ],
+  "telegram_message_id": 289
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "20:20",
+  "kind": "offer",
+  "id": "891a986e-f2a8-46ad-9e63-7540ab82f243",
+  "store": "mercadolivre",
+  "external_id": "MLB56152237",
+  "code": null,
+  "title": "Ventilador De Teto Coibeu Wkfs-008 Com Controle Remoto 48 Cm Branco Bivolt Plástico 4",
+  "tokens": [
+   "008",
+   "48",
+   "bivolt",
+   "branco",
+   "coibeu",
+   "controle",
+   "plastico",
+   "remoto",
+   "teto",
+   "ventilador",
+   "wkfs"
+  ],
+  "telegram_message_id": 290
  }
 ]

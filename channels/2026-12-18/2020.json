@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "20:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "e21ef439-3b17-4f9f-8c80-a9c77fb1c71a",
+   "external_id": "MLB5106720562",
+   "code": null,
+   "title": "Ventilador De Teto Pá Retrátil Com Controle E Som 48 Cm Dourado 127/220v 4",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Ventilador De Teto Pá Retrátil Com Controle E Som 48 Cm Dourado 127!</b>\n\n💰 De <s>R$ 1.108,00</s> por <b>R$ 483,64</b>\n\n🔗 https://meli.la/155fpKN\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 288
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "fb5a84bc-17bd-4d8d-89c1-3fe598ba399f",
+   "external_id": "B0FPDW9PLB",
+   "code": null,
+   "title": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms (GtG) Freesync HDR 600 nits 25G64",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Monitor Gamer TCL 25 Polegadas QD!</b>\n\n💰 De <s>R$ 1.799,00</s> por <b>R$ 1.025,15</b>\n\n🔗 https://cupomzo.com.br/r/ztrt6\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 289
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "891a986e-f2a8-46ad-9e63-7540ab82f243",
+   "external_id": "MLB56152237",
+   "code": null,
+   "title": "Ventilador De Teto Coibeu Wkfs-008 Com Controle Remoto 48 Cm Branco Bivolt Plástico 4",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Ventilador De Teto Coibeu Wkfs-008!</b>\n\n💰 De <s>R$ 999,99</s> por <b>R$ 438,99</b>\n\n🔗 https://meli.la/2pNDJhu\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 290
+    }
+   }
+  }
+ ]
+}
