@@ -5891,5 +5891,67 @@
   "tokens": [],
   "telegram_message_id": 256,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "15:20",
+  "kind": "offer",
+  "id": "51aae903-568a-43d5-b11a-06c080a26a04",
+  "store": "mercadolivre",
+  "external_id": "MLB40168015",
+  "code": null,
+  "title": "Fone de Ouvido Filwans HZero Over-ear Bluetooth com Cancelamento de Ruído e Bateria de 80h",
+  "tokens": [
+   "80h",
+   "bateria",
+   "bluetooth",
+   "cancelamento",
+   "ear",
+   "filwans",
+   "fone",
+   "hzero",
+   "ouvido",
+   "over",
+   "ruido"
+  ],
+  "telegram_message_id": 257
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "15:20",
+  "kind": "offer",
+  "id": "4efe5d89-3142-4c3a-8ed4-ddd9cdca48b3",
+  "store": "amazon",
+  "external_id": "B0FFV49J9T",
+  "code": null,
+  "title": "Tênis de Corrida Puma Scendo Pro 2 Unissex",
+  "tokens": [
+   "corrida",
+   "pro",
+   "puma",
+   "scendo",
+   "tenis",
+   "unissex"
+  ],
+  "telegram_message_id": 258
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "15:20",
+  "kind": "coupon",
+  "id": "amazon-auto-73406",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Cupom Amazon: 15% OFF em Frutas e Verduras",
+  "tokens": [
+   "15",
+   "amazon",
+   "cupom",
+   "frutas",
+   "off",
+   "verduras"
+  ],
+  "telegram_message_id": 259
  }
 ]

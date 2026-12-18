@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "15:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "51aae903-568a-43d5-b11a-06c080a26a04",
+   "external_id": "MLB40168015",
+   "code": null,
+   "title": "Fone de Ouvido Filwans HZero Over-ear Bluetooth com Cancelamento de Ruído e Bateria de 80h",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone de Ouvido Filwans HZero Over-ear Bluetooth!</b>\n\n💰 De <s>R$ 645,00</s> por <b>R$ 222,99</b>\n\n🔗 https://meli.la/23eDjD6\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 257
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "4efe5d89-3142-4c3a-8ed4-ddd9cdca48b3",
+   "external_id": "B0FFV49J9T",
+   "code": null,
+   "title": "Tênis de Corrida Puma Scendo Pro 2 Unissex",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Tênis de Corrida Puma Scendo Pro 2 Unissex!</b>\n\n💰 De <s>R$ 699,99</s> por <b>R$ 313,49</b>\n\n🔗 https://cupomzo.com.br/r/MCKRU\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 258
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73406",
+   "external_id": null,
+   "code": null,
+   "title": "Cupom Amazon: 15% OFF em Frutas e Verduras",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Frutas e Verduras</b>\n\n🏷️ <b>15% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73406\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 259
+    }
+   }
+  }
+ ]
+}
