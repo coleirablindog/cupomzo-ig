@@ -6112,5 +6112,71 @@
    "ventilador"
   ],
   "telegram_message_id": 266
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "16:59",
+  "kind": "offer",
+  "id": "aee86c16-ad61-4726-b959-0c1d41fcdcb0",
+  "store": "mercadolivre",
+  "external_id": "MLB44656031",
+  "code": null,
+  "title": "Cooktop 5 Bocas Mueller Mcg5bc Mesa De Vidro Tripla Chama Super Automático Preto",
+  "tokens": [
+   "automatico",
+   "bocas",
+   "chama",
+   "cooktop",
+   "mcg5bc",
+   "mesa",
+   "mueller",
+   "preto",
+   "super",
+   "tripla",
+   "vidro"
+  ],
+  "telegram_message_id": 267
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "16:59",
+  "kind": "offer",
+  "id": "2f9bf2c1-a762-42d2-ba0b-ad2b9f80c4b0",
+  "store": "amazon",
+  "external_id": "B0B8F19ZRM",
+  "code": null,
+  "title": "Ventilador de Teto Ventisol Vortice, LED, Branco, 3 Pás, Bivolt",
+  "tokens": [
+   "bivolt",
+   "branco",
+   "led",
+   "pas",
+   "teto",
+   "ventilador",
+   "ventisol",
+   "vortice"
+  ],
+  "telegram_message_id": 268
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "16:59",
+  "kind": "offer",
+  "id": "6060ad3a-2c1f-4d55-9743-dd93438eb9f9",
+  "store": "mercadolivre",
+  "external_id": "MLB77374525",
+  "code": null,
+  "title": "Mini Drone Voador BevaCat K26 Max Vermelho com 2 Baterias",
+  "tokens": [
+   "baterias",
+   "bevacat",
+   "drone",
+   "k26",
+   "max",
+   "mini",
+   "vermelho",
+   "voador"
+  ],
+  "telegram_message_id": 269
  }
 ]
