@@ -5300,5 +5300,77 @@
   "tokens": [],
   "telegram_message_id": 231,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:20",
+  "kind": "offer",
+  "id": "71636088-ce8e-4f71-bcb2-0a82ff18114d",
+  "store": "mercadolivre",
+  "external_id": "MLB43514330",
+  "code": null,
+  "title": "Cooktop itamaxi Itatiaia 5 Bocas Preto",
+  "tokens": [
+   "bocas",
+   "cooktop",
+   "itamaxi",
+   "itatiaia",
+   "preto"
+  ],
+  "telegram_message_id": 232
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:20",
+  "kind": "offer",
+  "id": "9021a50d-541f-4bdd-8265-102631b80305",
+  "store": "amazon",
+  "external_id": "B0G4SN4QF7",
+  "code": null,
+  "title": "JBL, Caixa de Som, PartyBox Stage 320, Bluetooth, Portátil, Show de Luzes, À Prova de Respingos - 240W RMS - Preta",
+  "tokens": [
+   "240w",
+   "320",
+   "bluetooth",
+   "caixa",
+   "jbl",
+   "luzes",
+   "partybox",
+   "portatil",
+   "preta",
+   "prova",
+   "respingos",
+   "rms",
+   "show",
+   "som",
+   "stage"
+  ],
+  "telegram_message_id": 233
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:20",
+  "kind": "offer",
+  "id": "fcdf2f7e-6089-4e49-95a9-22b50105768e",
+  "store": "mercadolivre",
+  "external_id": "MLB76397805",
+  "code": null,
+  "title": "Ventilador De Teto 6 Velocidades Nepul Led Bivolt Controle Remoto 5 Pás 71 Cm 60hz Branco Plástico",
+  "tokens": [
+   "60hz",
+   "71",
+   "bivolt",
+   "branco",
+   "controle",
+   "led",
+   "nepul",
+   "pas",
+   "plastico",
+   "remoto",
+   "teto",
+   "velocidades",
+   "ventilador"
+  ],
+  "telegram_message_id": 234
  }
 ]
