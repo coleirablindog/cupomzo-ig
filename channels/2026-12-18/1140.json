@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "11:40",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "afa972da-d116-4260-aa75-c22fb26ef86b",
+   "external_id": "MLB77964712",
+   "code": null,
+   "title": "Ventilador de Teto Nepul Preto 71cm LED 6 Velocidades Controle Remoto",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Ventilador de Teto Nepul Preto 71cm LED 6 Velocidades Controle Remoto!</b>\n\n💰 De <s>R$ 899,00</s> por <b>R$ 290,03</b>\n\n🔗 https://meli.la/2U3HTao\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 236
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "d319b368-0d39-4930-bee8-fcd5a89ec295",
+   "external_id": "B0FT4NW811",
+   "code": null,
+   "title": "Cadeira Gamer Fox Racer Luna com Apoio de Pés UT-B200 Azul",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Cadeira Gamer Fox Racer Luna com Apoio de Pés UT-B200 Azul!</b>\n\n💰 De <s>R$ 1.099,00</s> por <b>R$ 439,00</b>\n\n🔗 https://cupomzo.com.br/r/k4ZNR\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 237
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "59d560d6-64d3-4fc5-9c28-3f2d4c291e0c",
+   "external_id": "MLB78821077",
+   "code": null,
+   "title": "Headset Gamer corevo TT02 Lite Preto Drivers 50mm com Microfone Removível",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Headset Gamer corevo TT02 Lite Preto Drivers 50mm!</b>\n\n💰 De <s>R$ 388,00</s> por <b>R$ 99,00</b>\n\n🔗 https://meli.la/2PFSNuj\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 238
+    }
+   }
+  }
+ ]
+}

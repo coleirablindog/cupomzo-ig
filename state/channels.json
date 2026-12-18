@@ -5385,5 +5385,73 @@
   "tokens": [],
   "telegram_message_id": 235,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:40",
+  "kind": "offer",
+  "id": "afa972da-d116-4260-aa75-c22fb26ef86b",
+  "store": "mercadolivre",
+  "external_id": "MLB77964712",
+  "code": null,
+  "title": "Ventilador de Teto Nepul Preto 71cm LED 6 Velocidades Controle Remoto",
+  "tokens": [
+   "71cm",
+   "controle",
+   "led",
+   "nepul",
+   "preto",
+   "remoto",
+   "teto",
+   "velocidades",
+   "ventilador"
+  ],
+  "telegram_message_id": 236
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:40",
+  "kind": "offer",
+  "id": "d319b368-0d39-4930-bee8-fcd5a89ec295",
+  "store": "amazon",
+  "external_id": "B0FT4NW811",
+  "code": null,
+  "title": "Cadeira Gamer Fox Racer Luna com Apoio de Pés UT-B200 Azul",
+  "tokens": [
+   "apoio",
+   "azul",
+   "b200",
+   "cadeira",
+   "fox",
+   "gamer",
+   "luna",
+   "pes",
+   "racer",
+   "ut"
+  ],
+  "telegram_message_id": 237
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:40",
+  "kind": "offer",
+  "id": "59d560d6-64d3-4fc5-9c28-3f2d4c291e0c",
+  "store": "mercadolivre",
+  "external_id": "MLB78821077",
+  "code": null,
+  "title": "Headset Gamer corevo TT02 Lite Preto Drivers 50mm com Microfone Removível",
+  "tokens": [
+   "50mm",
+   "corevo",
+   "drivers",
+   "gamer",
+   "headset",
+   "lite",
+   "microfone",
+   "preto",
+   "removivel",
+   "tt02"
+  ],
+  "telegram_message_id": 238
  }
 ]
