@@ -5216,5 +5216,76 @@
    "space"
   ],
   "telegram_message_id": 227
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:00",
+  "kind": "offer",
+  "id": "8f9c8566-4f2c-4a87-b1b0-cd35427c4207",
+  "store": "mercadolivre",
+  "external_id": "MLB62701541",
+  "code": null,
+  "title": "Soundcore C50i da Anker Fone de Ouvido Bluetooth 6.0 Open Ear FlexiClip Titânio Ultraconforto Anti-queda Drivers 12mm…",
+  "tokens": [
+   "12mm",
+   "anker",
+   "anti",
+   "bluetooth",
+   "c50i",
+   "drivers",
+   "ear",
+   "flexiclip",
+   "fone",
+   "open",
+   "ouvido",
+   "queda",
+   "soundcore",
+   "titanio",
+   "ultraconforto"
+  ],
+  "telegram_message_id": 228
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:00",
+  "kind": "offer",
+  "id": "7091ecb2-6273-4515-94c1-62757ab6dfe0",
+  "store": "amazon",
+  "external_id": "B0G4SQNDHB",
+  "code": null,
+  "title": "Caixa de Som JBL PartyBox Club 120, Bluetooth, 160W RMS, Preto",
+  "tokens": [
+   "120",
+   "160w",
+   "bluetooth",
+   "caixa",
+   "club",
+   "jbl",
+   "partybox",
+   "preto",
+   "rms",
+   "som"
+  ],
+  "telegram_message_id": 229
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:00",
+  "kind": "coupon",
+  "id": "mercadolivre-maisofertas35",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "MAISOFERTAS35",
+  "title": "35% OFF em produtos selecionados com cupom Mercado Livre",
+  "tokens": [
+   "35",
+   "cupom",
+   "livre",
+   "mercado",
+   "off",
+   "produtos",
+   "selecionados"
+  ],
+  "telegram_message_id": 230
  }
 ]
