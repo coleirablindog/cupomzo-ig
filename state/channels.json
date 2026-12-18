@@ -6472,5 +6472,72 @@
    "secador"
   ],
   "telegram_message_id": 281
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "19:40",
+  "kind": "offer",
+  "id": "4caba42a-4b09-43b1-9dbd-9fb0d31b3a96",
+  "store": "mercadolivre",
+  "external_id": "MLB79784522",
+  "code": null,
+  "title": "Drone Controle Remoto Futebol Voador Ze-k26max Um Presente Preto",
+  "tokens": [
+   "controle",
+   "drone",
+   "futebol",
+   "k26max",
+   "presente",
+   "preto",
+   "remoto",
+   "voador",
+   "ze"
+  ],
+  "telegram_message_id": 282
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "19:40",
+  "kind": "offer",
+  "id": "f6c72b5c-4679-4601-b4b8-e50b3bf42fab",
+  "store": "amazon",
+  "external_id": "B0DGJ8P2MG",
+  "code": null,
+  "title": "Galaxy Tab S10+, 256 GB, Tela 12.4\", Wifi, Cinza, Câmera Frontal 12 MP",
+  "tokens": [
+   "12",
+   "256",
+   "camera",
+   "cinza",
+   "frontal",
+   "galaxy",
+   "gb",
+   "mp",
+   "s10",
+   "tab",
+   "tela",
+   "wifi"
+  ],
+  "telegram_message_id": 283
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "19:40",
+  "kind": "coupon",
+  "id": "amazon-auto-73581",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Cupom de desconto Amazon: 20% OFF em Artigos Natalinos",
+  "tokens": [
+   "20",
+   "amazon",
+   "artigos",
+   "cupom",
+   "desconto",
+   "natalinos",
+   "off"
+  ],
+  "telegram_message_id": 284
  }
 ]

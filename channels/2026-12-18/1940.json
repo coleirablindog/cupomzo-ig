@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "19:40",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "4caba42a-4b09-43b1-9dbd-9fb0d31b3a96",
+   "external_id": "MLB79784522",
+   "code": null,
+   "title": "Drone Controle Remoto Futebol Voador Ze-k26max Um Presente Preto",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Drone Controle Remoto Futebol Voador Ze-k26max Um Presente Preto!</b>\n\n💰 De <s>R$ 359,00</s> por <b>R$ 89,99</b>\n\n🔗 https://meli.la/1f52WTn\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 282
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "f6c72b5c-4679-4601-b4b8-e50b3bf42fab",
+   "external_id": "B0DGJ8P2MG",
+   "code": null,
+   "title": "Galaxy Tab S10+, 256 GB, Tela 12.4\", Wifi, Cinza, Câmera Frontal 12 MP",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Galaxy Tab S10+, 256 GB, Tela 12.4\", Wifi, Cinza, Câmera Frontal 12 MP!</b>\n\n💰 De <s>R$ 8.999,00</s> por <b>R$ 5.099,00</b>\n\n🔗 https://cupomzo.com.br/r/khFit\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 283
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73581",
+   "external_id": null,
+   "code": null,
+   "title": "Cupom de desconto Amazon: 20% OFF em Artigos Natalinos",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Artigos Natalinos</b>\n\n🏷️ <b>20% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73581\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 284
+    }
+   }
+  }
+ ]
+}
