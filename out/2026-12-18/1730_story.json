@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "slot": "17:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-18/1730_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/1730_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "afe786d9-48f0-4bd3-8c8a-543a2979e9d1",
+  "store": "amazon",
+  "external_id": "B00NHQF6MG",
+  "title": "LEGO Classic Caixa Grande De Peças Criativas",
+  "price": 258.77,
+  "old_price": 599.99,
+  "discount_pct": 57,
+  "savings": 341.22,
+  "trend": null,
+  "score": 398.6
+ },
+ "status": "pending_publish"
+}

@@ -1548,5 +1548,65 @@
   "kind": "mais_vendidos",
   "category": "electronics",
   "url": "https://www.amazon.com.br/dp/B0BX8V5SDW"
+ },
+ "B0HPLD9D7N": {
+  "store": "amazon",
+  "external_id": "B0HPLD9D7N",
+  "rank": 1,
+  "title": "Grand Theft Auto VI: Original Score by Justice [3 LP]",
+  "live_price": 484.69,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B0HPLD9D7N"
+ },
+ "B017IIM8SS": {
+  "store": "amazon",
+  "external_id": "B017IIM8SS",
+  "rank": 2,
+  "title": "The Best Of Sade [Disco de Vinil]",
+  "live_price": 286.44,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B017IIM8SS"
+ },
+ "B0HP6M7FJY": {
+  "store": "amazon",
+  "external_id": "B0HP6M7FJY",
+  "rank": 3,
+  "title": "Back to the Beginning[Half-Speed 2 LP/Blu-ray/4K UHD]",
+  "live_price": 535.33,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B0HP6M7FJY"
+ },
+ "B06Y6J6XV1": {
+  "store": "amazon",
+  "external_id": "B06Y6J6XV1",
+  "rank": 4,
+  "title": "Pearl Jam",
+  "live_price": 239.71,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B06Y6J6XV1"
+ },
+ "B006ZWLXZ8": {
+  "store": "amazon",
+  "external_id": "B006ZWLXZ8",
+  "rank": 5,
+  "title": "Born to Die [Disco de Vinil]",
+  "live_price": 280.43,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B006ZWLXZ8"
+ },
+ "B00NMPSQQU": {
+  "store": "amazon",
+  "external_id": "B00NMPSQQU",
+  "rank": 6,
+  "title": "Songs from the Big Chair [Disco de Vinil]",
+  "live_price": 320.37,
+  "kind": "mais_vendidos",
+  "category": "geral",
+  "url": "https://www.amazon.com.br/dp/B00NMPSQQU"
  }
 }

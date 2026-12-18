@@ -1853,5 +1853,46 @@
    "preto"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "17:30",
+  "type": "offer",
+  "id": "b34a0ab7-6d90-4f1f-9e74-a44d98347d9f",
+  "store": "mercadolivre",
+  "external_id": "MLB75880596",
+  "code": null,
+  "title": "Drone Dli Air One Com Gps E Câmera 4k Para Voo 2 Baterias Prateado",
+  "tokens": [
+   "4k",
+   "air",
+   "baterias",
+   "camera",
+   "dli",
+   "drone",
+   "gps",
+   "one",
+   "prateado",
+   "voo"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "17:30",
+  "type": "story",
+  "id": "afe786d9-48f0-4bd3-8c8a-543a2979e9d1",
+  "store": "amazon",
+  "external_id": "B00NHQF6MG",
+  "code": null,
+  "title": "LEGO Classic Caixa Grande De Peças Criativas",
+  "tokens": [
+   "caixa",
+   "classic",
+   "criativas",
+   "grande",
+   "lego"
+  ],
+  "dry_run": false
  }
 ]
