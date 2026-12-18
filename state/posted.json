@@ -1036,7 +1036,7 @@
  },
  {
   "date": "2026-12-18",
-  "slot": "queue-reel-19:20",
+  "slot": "queue-reel-19:32",
   "type": "offer",
   "id": "1ed10f66-8e46-4543-ac97-2c08ef7176bd",
   "store": "amazon",
@@ -1055,7 +1055,7 @@
    "sonicpro"
   ],
   "dry_run": false,
-  "reserved": true,
+  "reserved": false,
   "queue_id": "2026-12-17-reel4"
  },
  {
