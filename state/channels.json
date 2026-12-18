@@ -4792,5 +4792,70 @@
    "pro"
   ],
   "telegram_message_id": 209
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:00",
+  "kind": "offer",
+  "id": "56aa324d-6e01-4e96-8ba1-71ece4b715f7",
+  "store": "mercadolivre",
+  "external_id": "MLB29349067",
+  "code": null,
+  "title": "Mini Drone SJRC L600 Pro Max 8K com Câmera e 2 Baterias",
+  "tokens": [
+   "8k",
+   "baterias",
+   "camera",
+   "drone",
+   "l600",
+   "max",
+   "mini",
+   "pro",
+   "sjrc"
+  ],
+  "telegram_message_id": 210
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:00",
+  "kind": "offer",
+  "id": "90605e49-7f85-4b19-a26d-abdc705580ba",
+  "store": "shopee",
+  "external_id": "768604265.20846672583",
+  "code": null,
+  "title": "Clareador de Virilha e Axila Creme Clareador Partes Intimas - Clear Beauty Original",
+  "tokens": [
+   "axila",
+   "beauty",
+   "clareador",
+   "clear",
+   "creme",
+   "intimas",
+   "original",
+   "partes",
+   "virilha"
+  ],
+  "telegram_message_id": 211
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:00",
+  "kind": "offer",
+  "id": "321860be-5254-43e1-b387-3c0273d74520",
+  "store": "mercadolivre",
+  "external_id": "MLB31401587",
+  "code": null,
+  "title": "Impressora 3d Creality Ender-3 V3 SE cor Preto",
+  "tokens": [
+   "3d",
+   "cor",
+   "creality",
+   "ender",
+   "impressora",
+   "preto",
+   "se",
+   "v3"
+  ],
+  "telegram_message_id": 212
  }
 ]

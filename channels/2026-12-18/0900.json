@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "09:00",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "56aa324d-6e01-4e96-8ba1-71ece4b715f7",
+   "external_id": "MLB29349067",
+   "code": null,
+   "title": "Mini Drone SJRC L600 Pro Max 8K com Câmera e 2 Baterias",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Mini Drone SJRC L600 Pro Max 8K com Câmera e 2 Baterias!</b>\n\n💰 De <s>R$ 4.588,00</s> por <b>R$ 1.468,00</b>\n\n🔗 https://meli.la/1UG5x3A\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 210
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "shopee",
+   "id": "90605e49-7f85-4b19-a26d-abdc705580ba",
+   "external_id": "768604265.20846672583",
+   "code": null,
+   "title": "Clareador de Virilha e Axila Creme Clareador Partes Intimas - Clear Beauty Original",
+   "caption": "🏷️ <b>SHOPEE</b>\n\n⚡ <b>Clareador de Virilha e Axila Creme Clareador Partes Intimas!</b>\n\n💰 De <s>R$ 164,95</s> por <b>R$ 32,99</b>\n\n🔗 https://cupomzo.com.br/r/cZLuk\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 211
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "321860be-5254-43e1-b387-3c0273d74520",
+   "external_id": "MLB31401587",
+   "code": null,
+   "title": "Impressora 3d Creality Ender-3 V3 SE cor Preto",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Impressora 3d Creality Ender-3 V3 SE cor Preto!</b>\n\n💰 De <s>R$ 4.000,00</s> por <b>R$ 1.488,00</b>\n\n🔗 https://meli.la/2j2z9t3\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 212
+    }
+   }
+  }
+ ]
+}
