@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "15:41",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "979509de-c0c3-4ada-8480-44c4a9f835b4",
+   "external_id": "MLB41370035",
+   "code": null,
+   "title": "Fone de Ouvido Monster E62 Open-Ear Bluetooth, com Cancelamento de Ruído e Microfone",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone de Ouvido Monster E62 Open-Ear Bluetooth!</b>\n\n💰 De <s>R$ 400,00</s> por <b>R$ 99,99</b>\n\n🔗 https://meli.la/2y2exyU\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 261
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "05f3cd27-c23f-44a5-b5d6-8bfc21563a4e",
+   "external_id": "B0H1T7241Z",
+   "code": null,
+   "title": "Barbie Casa dos Sonhos, Casa de Bonecas, 3+ Anos",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Barbie Casa dos Sonhos, Casa de Bonecas, 3+ Anos!</b>\n\n💰 De <s>R$ 1.699,99</s> por <b>R$ 819,99</b>\n\n🔗 https://cupomzo.com.br/r/wtWM4\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 262
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "34455e7a-ef3d-425a-9424-e9fb5d061fbb",
+   "external_id": "MLB41766018",
+   "code": null,
+   "title": "Ventilador de Teto FANSVENTO 28 Polegadas 71cm Preto Com Luz LED 3 Cores Controle Remoto 6 Velocidades Motor DC…",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Ventilador de Teto FANSVENTO 28 Polegadas 71cm Preto!</b>\n\n💰 De <s>R$ 699,88</s> por <b>R$ 279,95</b>\n\n🔗 https://meli.la/2kgu775\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 263
+    }
+   }
+  }
+ ]
+}

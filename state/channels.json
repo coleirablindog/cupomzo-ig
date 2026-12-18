@@ -5966,5 +5966,74 @@
   "tokens": [],
   "telegram_message_id": 260,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "15:41",
+  "kind": "offer",
+  "id": "979509de-c0c3-4ada-8480-44c4a9f835b4",
+  "store": "mercadolivre",
+  "external_id": "MLB41370035",
+  "code": null,
+  "title": "Fone de Ouvido Monster E62 Open-Ear Bluetooth, com Cancelamento de Ruído e Microfone",
+  "tokens": [
+   "bluetooth",
+   "cancelamento",
+   "e62",
+   "ear",
+   "fone",
+   "microfone",
+   "monster",
+   "open",
+   "ouvido",
+   "ruido"
+  ],
+  "telegram_message_id": 261
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "15:41",
+  "kind": "offer",
+  "id": "05f3cd27-c23f-44a5-b5d6-8bfc21563a4e",
+  "store": "amazon",
+  "external_id": "B0H1T7241Z",
+  "code": null,
+  "title": "Barbie Casa dos Sonhos, Casa de Bonecas, 3+ Anos",
+  "tokens": [
+   "anos",
+   "barbie",
+   "bonecas",
+   "casa",
+   "sonhos"
+  ],
+  "telegram_message_id": 262
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "15:41",
+  "kind": "offer",
+  "id": "34455e7a-ef3d-425a-9424-e9fb5d061fbb",
+  "store": "mercadolivre",
+  "external_id": "MLB41766018",
+  "code": null,
+  "title": "Ventilador de Teto FANSVENTO 28 Polegadas 71cm Preto Com Luz LED 3 Cores Controle Remoto 6 Velocidades Motor DC…",
+  "tokens": [
+   "28",
+   "71cm",
+   "controle",
+   "cores",
+   "dc",
+   "fansvento",
+   "led",
+   "luz",
+   "motor",
+   "polegadas",
+   "preto",
+   "remoto",
+   "teto",
+   "velocidades",
+   "ventilador"
+  ],
+  "telegram_message_id": 263
  }
 ]
