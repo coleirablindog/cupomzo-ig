@@ -4645,5 +4645,86 @@
    "use"
   ],
   "telegram_message_id": 203
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:20",
+  "kind": "offer",
+  "id": "b34a0ab7-6d90-4f1f-9e74-a44d98347d9f",
+  "store": "mercadolivre",
+  "external_id": "MLB75880596",
+  "code": null,
+  "title": "Drone Dli Air One Com Gps E Câmera 4k Para Voo 2 Baterias Prateado",
+  "tokens": [
+   "4k",
+   "air",
+   "baterias",
+   "camera",
+   "dli",
+   "drone",
+   "gps",
+   "one",
+   "prateado",
+   "voo"
+  ],
+  "telegram_message_id": 204
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:20",
+  "kind": "offer",
+  "id": "a0aebe4e-c7d2-4964-a6df-075273334016",
+  "store": "amazon",
+  "external_id": "B0F6NSM3CW",
+  "code": null,
+  "title": "Samsung Tablet Galaxy Tab S10 FE+ WiFi 128GB, 8GB, Tela 13.1\" 90Hz, S Pen e Capa Inclusas (Cinza, 128 GB)",
+  "tokens": [
+   "128",
+   "128gb",
+   "13",
+   "8gb",
+   "90hz",
+   "capa",
+   "cinza",
+   "fe",
+   "galaxy",
+   "gb",
+   "inclusas",
+   "pen",
+   "s10",
+   "samsung",
+   "tab",
+   "tablet",
+   "tela",
+   "wifi"
+  ],
+  "telegram_message_id": 205
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:20",
+  "kind": "offer",
+  "id": "102e229e-b880-45ad-8c79-3a3be11dd6fd",
+  "store": "mercadolivre",
+  "external_id": "MLB48924859",
+  "code": null,
+  "title": "Ventilador Teto Retrátil Com Controle Remoto E Som 4 Pás Dourado Led Cor Das Pás Transparente Diâmetro 48 Cm Material…",
+  "tokens": [
+   "48",
+   "controle",
+   "cor",
+   "diametro",
+   "dourado",
+   "led",
+   "material",
+   "pas",
+   "remoto",
+   "retratil",
+   "som",
+   "teto",
+   "transparente",
+   "ventilador"
+  ],
+  "telegram_message_id": 206
  }
 ]
