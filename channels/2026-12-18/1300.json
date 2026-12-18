@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "13:00",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "18deb3df-8ba9-436b-84db-1a26facabc79",
+   "external_id": "MLB64888914",
+   "code": null,
+   "title": "Headset Fone Gamer Bogast Cm7009 Microfone Removível Surround 40mm P3 Ps4 Ps5 Xbox Pc Celular Fone Com Fio P3",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Headset Fone Gamer Bogast Cm7009 Microfone Removível Surround 40mm P3!</b>\n\n💰 De <s>R$ 599,28</s> por <b>R$ 176,31</b>\n\n🔗 https://meli.la/1UXwK4L\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 244
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "f4d5b82e-548b-45a2-97d9-23ddc18ebca5",
+   "external_id": "B0C51C4ZTZ",
+   "code": null,
+   "title": "Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch!</b>\n\n💰 De <s>R$ 882,00</s> por <b>R$ 370,01</b>\n\n🔗 https://cupomzo.com.br/r/wP2wE\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 245
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73428",
+   "external_id": null,
+   "code": null,
+   "title": "Cupom de desconto Amazon: 20% OFF em Colecionáveis só no app",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Colecionáveis</b>\n\n🏷️ <b>20% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73428\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 246
+    }
+   }
+  }
+ ]
+}
