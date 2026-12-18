@@ -6245,5 +6245,84 @@
    "off"
   ],
   "telegram_message_id": 272
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "18:40",
+  "kind": "offer",
+  "id": "18e2f27b-09da-4c25-94d4-6783f4156572",
+  "store": "mercadolivre",
+  "external_id": "MLB73395543",
+  "code": null,
+  "title": "Fones de ouvido para jogos sem fio Bogast PS5/PS4/PC com microfone com cancelamento de ruído",
+  "tokens": [
+   "bogast",
+   "cancelamento",
+   "fio",
+   "fones",
+   "jogos",
+   "microfone",
+   "ouvido",
+   "pc",
+   "ps4",
+   "ps5",
+   "ruido",
+   "sem"
+  ],
+  "telegram_message_id": 273
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "18:40",
+  "kind": "offer",
+  "id": "fceb51b0-c972-4882-8779-ed51d8b5f7f4",
+  "store": "shopee",
+  "external_id": "728389176.58217601055",
+  "code": null,
+  "title": "Parafusadeira Furadeira 25V Nakasaki Sem Fio com Bateria, Kit Completo com Maleta",
+  "tokens": [
+   "25v",
+   "bateria",
+   "completo",
+   "fio",
+   "furadeira",
+   "maleta",
+   "nakasaki",
+   "parafusadeira",
+   "sem"
+  ],
+  "telegram_message_id": 274
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "18:40",
+  "kind": "offer",
+  "id": "c7487d55-d58d-444a-856b-58042430867f",
+  "store": "mercadolivre",
+  "external_id": "MLB69224213",
+  "code": null,
+  "title": "Robô Aspirador Kuanttum X10 Passa Pano 10000Pa Base Autolimpeza Esvazia Pó Mapeamento Laser LDS Wi-Fi App Tuya Alexa…",
+  "tokens": [
+   "10000pa",
+   "alexa",
+   "app",
+   "aspirador",
+   "autolimpeza",
+   "base",
+   "esvazia",
+   "fi",
+   "kuanttum",
+   "laser",
+   "lds",
+   "mapeamento",
+   "pano",
+   "passa",
+   "po",
+   "robo",
+   "tuya",
+   "wi",
+   "x10"
+  ],
+  "telegram_message_id": 275
  }
 ]
