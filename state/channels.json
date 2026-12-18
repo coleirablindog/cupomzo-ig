@@ -5852,5 +5852,44 @@
    "videogame"
   ],
   "telegram_message_id": 255
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "15:00",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-ofertanatal",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "OFERTANATAL",
+  "title": "Cupom Mercado Livre: 20% OFF em Múltiplas Categorias acima de R$ 199",
+  "tokens": [],
+  "telegram_message_id": 256,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "15:00",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-vsuiken",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "VSUIKEN",
+  "title": "Cupom Mercado Livre: 15% OFF em Ideias de Presente acima de R$ 200",
+  "tokens": [],
+  "telegram_message_id": 256,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "15:00",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-meli427",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "MELI427",
+  "title": "Cupom Mercado Livre: 10% OFF em Lojas Oficiais acima de R$ 89",
+  "tokens": [],
+  "telegram_message_id": 256,
+  "source": "juaocupons"
  }
 ]
