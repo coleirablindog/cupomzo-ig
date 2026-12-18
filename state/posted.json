@@ -1953,5 +1953,26 @@
    "wifi"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "20:59",
+  "type": "offer",
+  "id": "ac4a98b9-5c53-4ca2-9e1d-7b44db59c8b7",
+  "store": "amazon",
+  "external_id": "B0H4T7T268",
+  "code": null,
+  "title": "Bundle Nintendo Switch 2 + Nintendo Switch Sports Resort + 3 Meses de Assinatura Nintendo Switch Online",
+  "tokens": [
+   "assinatura",
+   "bundle",
+   "meses",
+   "nintendo",
+   "online",
+   "resort",
+   "sports",
+   "switch"
+  ],
+  "dry_run": false
  }
 ]
