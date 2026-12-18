@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "slot": "15:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-18/1530_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/1530_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "8c3c0190-f29c-4b4d-802f-fd4362bfbb30",
+  "store": "amazon",
+  "external_id": "B0DXR7GNWJ",
+  "title": "Apple iPhone 16e de 128 GB — Preto",
+  "price": 3299.0,
+  "old_price": 5799.0,
+  "discount_pct": 43,
+  "savings": 2500.0,
+  "trend": "Amazon mais vendidos #10 (electronics)",
+  "score": 421.2
+ },
+ "status": "pending_publish"
+}

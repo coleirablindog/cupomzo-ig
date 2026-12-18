@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-18",
+ "slot": "15:30",
+ "type": "coupon",
+ "dry_run": false,
+ "image": "out/2026-12-18/1530_coupon.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/1530_coupon.jpg",
+ "caption": "Cupom bombando! 🎁 20% OFF em várias categorias na Mercado Livre. É só usar o código OFERTANATAL em compras acima de R$ 199. Aproveita antes de vencer! Regras e validade podem mudar na loja. Link na bio ou cupomzo.com.br 💰\n\n#cupomzo #promocao #achadinhos #cupomdedesconto #ofertas #desconto #mercadolivre #blackfriday #natal #presentear #economia #compraonline #promosonline",
+ "item": {
+  "id": "mercadolivre-jc-ofertanatal",
+  "store": "mercadolivre",
+  "external_id": null,
+  "title": "Cupom Mercado Livre: 20% OFF em Múltiplas Categorias acima de R$ 199",
+  "price": null,
+  "old_price": null,
+  "discount_pct": null,
+  "savings": null,
+  "trend": null,
+  "score": 279.2,
+  "code": "OFERTANATAL",
+  "discount_text": "20% OFF acima de R$ 199",
+  "expires_at": "2026-12-20T06:00:01.697685+00:00"
+ },
+ "claude_usage": {
+  "input_tokens": 2715,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 277,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-18 15:30 kind=coupon dry_run=False model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/hi",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/hi",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/electronics",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/electronics",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 1202 products with photo, 133 active coupons; amazon trending asins: 92",
+  "claude usage claude-haiku-4-5-20251001 2715 in 277 out"
+ ],
+ "status": "pending_publish"
+}
