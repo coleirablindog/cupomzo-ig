@@ -6763,5 +6763,18 @@
    "queim"
   ],
   "telegram_message_id": 293
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "20:30",
+  "kind": "coupon",
+  "id": "amazon-jc-yoproquinze",
+  "store": "amazon",
+  "external_id": null,
+  "code": "YOPROQUINZE",
+  "title": "Cupom Amazon: 15% OFF em YoPRO",
+  "tokens": [],
+  "telegram_message_id": 294,
+  "source": "juaocupons"
  }
 ]
