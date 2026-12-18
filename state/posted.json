@@ -1894,5 +1894,64 @@
    "lego"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "19:30",
+  "type": "offer",
+  "id": "59112b2b-79ec-4743-9145-85803b8b8115",
+  "store": "mercadolivre",
+  "external_id": "MLB74279776",
+  "code": null,
+  "title": "Fone De Ouvido Headset Gamer Sem Fio Olafvi Captain 700 Pro Branco Bluetooth Microfone Pc Videogame",
+  "tokens": [
+   "700",
+   "bluetooth",
+   "branco",
+   "captain",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "microfone",
+   "olafvi",
+   "ouvido",
+   "pc",
+   "pro",
+   "sem",
+   "videogame"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "19:30",
+  "type": "story",
+  "id": "a0aebe4e-c7d2-4964-a6df-075273334016",
+  "store": "amazon",
+  "external_id": "B0F6NSM3CW",
+  "code": null,
+  "title": "Samsung Tablet Galaxy Tab S10 FE+ WiFi 128GB, 8GB, Tela 13.1\" 90Hz, S Pen e Capa Inclusas (Cinza, 128 GB)",
+  "tokens": [
+   "128",
+   "128gb",
+   "13",
+   "8gb",
+   "90hz",
+   "capa",
+   "cinza",
+   "fe",
+   "galaxy",
+   "gb",
+   "inclusas",
+   "pen",
+   "s10",
+   "samsung",
+   "tab",
+   "tablet",
+   "tela",
+   "wifi"
+  ],
+  "dry_run": false
  }
 ]

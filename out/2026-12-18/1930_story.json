@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "slot": "19:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-18/1930_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/1930_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "a0aebe4e-c7d2-4964-a6df-075273334016",
+  "store": "amazon",
+  "external_id": "B0F6NSM3CW",
+  "title": "Samsung Tablet Galaxy Tab S10 FE+ WiFi 128GB, 8GB, Tela 13.1\" 90Hz, S Pen e Capa Inclusas (Cinza, 128 GB)",
+  "price": 3086.55,
+  "old_price": 5999.0,
+  "discount_pct": 49,
+  "savings": 2912.45,
+  "trend": null,
+  "score": 396.0
+ },
+ "status": "pending_publish"
+}
