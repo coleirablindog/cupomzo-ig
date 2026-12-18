@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-17",
+ "time": "23:42",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "70cac506-6139-4cee-812d-a3d4c6dba6b1",
+   "external_id": "MLB65848475",
+   "code": null,
+   "title": "Fones de ouvido sem fio supra-aurais Tribit Quietplus 18.6",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fones de ouvido sem fio supra-aurais Tribit Quietplus 18.6!</b>\n\n💰 De <s>R$ 600,00</s> por <b>R$ 188,00</b>\n\n🔗 https://meli.la/2sxK6xZ\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 183
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "afe786d9-48f0-4bd3-8c8a-543a2979e9d1",
+   "external_id": "B00NHQF6MG",
+   "code": null,
+   "title": "LEGO Classic Caixa Grande De Peças Criativas",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>LEGO Classic Caixa Grande De Peças Criativas!</b>\n\n💰 De <s>R$ 599,99</s> por <b>R$ 258,77</b>\n\n🔗 https://cupomzo.com.br/r/qqVz4\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 184
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "a19425eb-e670-41d0-894f-56eb02dd3821",
+   "external_id": "MLB78824799",
+   "code": null,
+   "title": "Fone De Ouvido headset Gamer Corevo Tt01 headset Sem Fio Bluetooth 80h De Bateria E Microfone Preto",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone De Ouvido headset Gamer Corevo Tt01 headset Sem Fio Bluetooth!</b>\n\n💰 De <s>R$ 622,00</s> por <b>R$ 197,00</b>\n\n🔗 https://meli.la/2gv6e39\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 185
+    }
+   }
+  }
+ ]
+}
