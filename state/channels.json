@@ -5372,5 +5372,18 @@
    "ventilador"
   ],
   "telegram_message_id": 234
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:33",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-melimaistemtec",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "MELIMAISTEMTEC",
+  "title": "Cupom Mercado Livre: 10% OFF em produtos selecionados acima de R$ 199",
+  "tokens": [],
+  "telegram_message_id": 235,
+  "source": "juaocupons"
  }
 ]
