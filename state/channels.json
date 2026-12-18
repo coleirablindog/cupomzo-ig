@@ -4726,5 +4726,71 @@
    "ventilador"
   ],
   "telegram_message_id": 206
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:40",
+  "kind": "offer",
+  "id": "26ecf2f6-2977-4214-bb09-7d05ff809144",
+  "store": "mercadolivre",
+  "external_id": "MLB37835866",
+  "code": null,
+  "title": "Secador MQ Professional Turbo Black Ion 2400W",
+  "tokens": [
+   "2400w",
+   "black",
+   "ion",
+   "mq",
+   "professional",
+   "secador",
+   "turbo"
+  ],
+  "telegram_message_id": 207
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:40",
+  "kind": "offer",
+  "id": "d97d1ee7-a9af-4e69-b893-23a127378df2",
+  "store": "amazon",
+  "external_id": "B0F4JZNGT8",
+  "code": null,
+  "title": "ROBÔ ASPIRADOR DE PÓ INTELIGENTE XIAOMI H40 COM BASE DE AUTOLIMPEZA 220V, BRANCO (XM879BRA)",
+  "tokens": [
+   "220v",
+   "aspirador",
+   "autolimpeza",
+   "base",
+   "branco",
+   "h40",
+   "inteligente",
+   "po",
+   "robo",
+   "xiaomi",
+   "xm879bra"
+  ],
+  "telegram_message_id": 208
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:40",
+  "kind": "offer",
+  "id": "ebe612a7-e5d5-42fe-9721-bbd78af91709",
+  "store": "mercadolivre",
+  "external_id": "MLB65150146",
+  "code": null,
+  "title": "Impressora 3D Creality K2 Pro Combo Nivelamento Automático Bivolt",
+  "tokens": [
+   "3d",
+   "automatico",
+   "bivolt",
+   "combo",
+   "creality",
+   "impressora",
+   "k2",
+   "nivelamento",
+   "pro"
+  ],
+  "telegram_message_id": 209
  }
 ]
