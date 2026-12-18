@@ -4896,5 +4896,72 @@
   "tokens": [],
   "telegram_message_id": 213,
   "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:20",
+  "kind": "offer",
+  "id": "9b5798c0-f093-4663-8dca-a6a05a3e3a1e",
+  "store": "mercadolivre",
+  "external_id": "MLB39870243",
+  "code": null,
+  "title": "Headphone Fone Bluetooth Ugreen Max5c 75h Espacial Anc 43db Cor Preto",
+  "tokens": [
+   "43db",
+   "75h",
+   "anc",
+   "bluetooth",
+   "cor",
+   "espacial",
+   "fone",
+   "headphone",
+   "max5c",
+   "preto",
+   "ugreen"
+  ],
+  "telegram_message_id": 214
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:20",
+  "kind": "offer",
+  "id": "c258bfaf-835b-4864-81f9-3d379c2d1c89",
+  "store": "shopee",
+  "external_id": "1209650911.22198011290",
+  "code": null,
+  "title": "Smartwatch T800 Ultra 2 com Resposta ao Gesto e Carregador Sem Fio, à Prova d'Água",
+  "tokens": [
+   "agua",
+   "ao",
+   "carregador",
+   "fio",
+   "gesto",
+   "prova",
+   "resposta",
+   "sem",
+   "smartwatch",
+   "t800",
+   "ultra"
+  ],
+  "telegram_message_id": 215
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:20",
+  "kind": "coupon",
+  "id": "amazon-auto-73402",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Amazon: cupom de 40% OFF em Casa e Entretenimento",
+  "tokens": [
+   "40",
+   "amazon",
+   "casa",
+   "cupom",
+   "entretenimento",
+   "off"
+  ],
+  "telegram_message_id": 216
  }
 ]

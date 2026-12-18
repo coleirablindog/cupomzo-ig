@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "09:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "9b5798c0-f093-4663-8dca-a6a05a3e3a1e",
+   "external_id": "MLB39870243",
+   "code": null,
+   "title": "Headphone Fone Bluetooth Ugreen Max5c 75h Espacial Anc 43db Cor Preto",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Headphone Fone Bluetooth Ugreen Max5c 75h Espacial Anc 43db Cor Preto!</b>\n\n💰 De <s>R$ 599,00</s> por <b>R$ 191,68</b>\n\n🔗 https://meli.la/1HTgMwH\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 214
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "shopee",
+   "id": "c258bfaf-835b-4864-81f9-3d379c2d1c89",
+   "external_id": "1209650911.22198011290",
+   "code": null,
+   "title": "Smartwatch T800 Ultra 2 com Resposta ao Gesto e Carregador Sem Fio, à Prova d'Água",
+   "caption": "🏷️ <b>SHOPEE</b>\n\n⚡ <b>Smartwatch T800 Ultra 2 com Resposta ao Gesto e Carregador Sem Fio!</b>\n\n💰 De <s>R$ 199,96</s> por <b>R$ 45,99</b>\n\n🔗 https://cupomzo.com.br/r/Md3sv\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 215
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "amazon",
+   "id": "amazon-auto-73402",
+   "external_id": null,
+   "code": null,
+   "title": "Amazon: cupom de 40% OFF em Casa e Entretenimento",
+   "caption": "🏷️ <b>AMAZON</b>\n\n🔥 <b>Cupom Amazon em Casa e Entretenimento</b>\n\n🏷️ <b>40% OFF</b>\n\nCupom aplicado na página da loja (ative antes de comprar).\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/amazon-auto-73402\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 216
+    }
+   }
+  }
+ ]
+}
