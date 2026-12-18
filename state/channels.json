@@ -4857,5 +4857,44 @@
    "v3"
   ],
   "telegram_message_id": 212
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:00",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-melijab",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "MELIJAB",
+  "title": "Cupom Mercado Livre: R$ 20 OFF em produtos selecionados acima de R$ 119",
+  "tokens": [],
+  "telegram_message_id": 213,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:00",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-vwmeli",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "VWMELI",
+  "title": "Cupom Mercado Livre: R$ 40 OFF em produtos selecionados acima de R$ 399",
+  "tokens": [],
+  "telegram_message_id": 213,
+  "source": "juaocupons"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:00",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-tnmel1",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "TNMEL1",
+  "title": "Cupom Mercado Livre: R$ 100 OFF em produtos selecionados acima de R$ 999",
+  "tokens": [],
+  "telegram_message_id": 213,
+  "source": "juaocupons"
  }
 ]
