@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-18",
+ "slot": "11:00",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-18/1100_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/1100_offer.jpg",
+ "caption": "Cafeteira Expresso Nescafé Dolce Gusto Arno Genio S Basic saiu no preço! De R$ 799,99 por R$ 399 — metade do valor! ☕ Prepara café, cappuccino, chocolate... tudo em segundos. Super prática pra casa. Link na bio cupomzo.com.br 🎯\n\nPreços e disponibilidade podem mudar a qualquer momento.\n\n#promocao #achadinhos #cupomdedesconto #ofertas #cafeteira #cafeteiracaseira #nescafdolcegusto #eletrodomesticos #amazon #desconto #achado #cupomzo",
+ "item": {
+  "id": "27b4f7b9-c7a3-49ad-b35e-5a4a68e75298",
+  "store": "amazon",
+  "external_id": "B08JPLVFF7",
+  "title": "Cafeteira Expresso Nescafé Dolce Gusto, Arno, Genio S Basic DGS1, 220v",
+  "price": 399.0,
+  "old_price": 799.99,
+  "discount_pct": 50,
+  "savings": 400.99,
+  "trend": null,
+  "score": 400.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 2645,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 284,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-18 11:00 kind=offer dry_run=False model=claude-haiku-4-5-20251001",
+  "OK  36 https://www.amazon.com.br/gp/bestsellers/",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/pet-products",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/pet-products captcha page",
+  "OK  30 https://www.amazon.com.br/gp/bestsellers/hpc",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/hpc captcha page",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 1202 products with photo, 126 active coupons; amazon trending asins: 96",
+  "claude usage claude-haiku-4-5-20251001 2645 in 284 out"
+ ],
+ "status": "pending_publish"
+}

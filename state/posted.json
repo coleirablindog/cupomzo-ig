@@ -1775,5 +1775,58 @@
    "wi"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:00",
+  "type": "offer",
+  "id": "27b4f7b9-c7a3-49ad-b35e-5a4a68e75298",
+  "store": "amazon",
+  "external_id": "B08JPLVFF7",
+  "code": null,
+  "title": "Cafeteira Expresso Nescafé Dolce Gusto, Arno, Genio S Basic DGS1, 220v",
+  "tokens": [
+   "220v",
+   "arno",
+   "basic",
+   "cafeteira",
+   "dgs1",
+   "dolce",
+   "expresso",
+   "genio",
+   "gusto",
+   "nescafe"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "11:00",
+  "type": "story",
+  "id": "953263e1-9e90-42fe-b524-d3741f9c6526",
+  "store": "mercadolivre",
+  "external_id": "MLB63331708",
+  "code": null,
+  "title": "Headset Gamer Fone Sem Fio Olafvi 2.4g Bluetooth 5.3 Com Microfone Estéreo Anti-ruído Ps5 Ps4 Pc Switch 40h",
+  "tokens": [
+   "40h",
+   "4g",
+   "anti",
+   "bluetooth",
+   "estereo",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "microfone",
+   "olafvi",
+   "pc",
+   "ps4",
+   "ps5",
+   "ruido",
+   "sem",
+   "switch"
+  ],
+  "dry_run": false
  }
 ]

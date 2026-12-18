@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "slot": "11:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-18/1100_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/1100_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "953263e1-9e90-42fe-b524-d3741f9c6526",
+  "store": "mercadolivre",
+  "external_id": "MLB63331708",
+  "title": "Headset Gamer Fone Sem Fio Olafvi 2.4g Bluetooth 5.3 Com Microfone Estéreo Anti-ruído Ps5 Ps4 Pc Switch 40h",
+  "price": 231.4,
+  "old_price": 740.46,
+  "discount_pct": 69,
+  "savings": 509.06,
+  "trend": null,
+  "score": 476.0
+ },
+ "status": "pending_publish"
+}
