@@ -1012,7 +1012,7 @@
  },
  {
   "date": "2026-12-18",
-  "slot": "queue-reel-12:20",
+  "slot": "queue-reel-12:51",
   "type": "offer",
   "id": "b6315539-7173-4092-ada0-34a9b7fe7abb",
   "store": "mercadolivre",
@@ -1031,7 +1031,7 @@
    "wave"
   ],
   "dry_run": false,
-  "reserved": true,
+  "reserved": false,
   "queue_id": "2026-12-17-reel3"
  },
  {

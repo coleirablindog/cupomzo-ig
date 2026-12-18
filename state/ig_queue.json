@@ -281,7 +281,12 @@
      "discount_pct": 68
     }
    ],
-   "status": "pending"
+   "status": "published",
+   "container_id": "18038970341684172",
+   "container_created_at": "2026-12-18T12:50:13-03:00",
+   "ig_media_id": "18023511278952556",
+   "published_at": "2026-12-18T12:51:03-03:00",
+   "permalink": "https://www.instagram.com/reel/DhGHXfZBUgY/"
   },
   {
    "id": "2026-12-17-carousel_2",
