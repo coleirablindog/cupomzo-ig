@@ -4230,5 +4230,102 @@
    "tt01"
   ],
   "telegram_message_id": 185
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "01:00",
+  "kind": "offer",
+  "id": "4cc4a33f-1748-4c8b-ae1c-19748fe44b7a",
+  "store": "mercadolivre",
+  "external_id": "MLB81167615",
+  "code": null,
+  "title": "Monster Ac530 Fone de Ouvido Bluetooth TWS 6.0 IA Sem Fio Tradução AI Bass Potente de Autonomia Intra Auricular IPX5…",
+  "tokens": [
+   "ac530",
+   "ai",
+   "auricular",
+   "autonomia",
+   "bass",
+   "bluetooth",
+   "fio",
+   "fone",
+   "ia",
+   "intra",
+   "ipx5",
+   "monster",
+   "ouvido",
+   "potente",
+   "sem",
+   "traducao",
+   "tws"
+  ],
+  "telegram_message_id": 186
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "01:00",
+  "kind": "offer",
+  "id": "34ab8dc9-7803-4a25-b74d-ac4a64f2d5ae",
+  "store": "amazon",
+  "external_id": "B0F2JMYPQ9",
+  "code": null,
+  "title": "WAP Parafusadeira e Furadeira de Impacto WF 12K4.2 3/8\" 12V",
+  "tokens": [
+   "12k4",
+   "12v",
+   "furadeira",
+   "impacto",
+   "parafusadeira",
+   "wap",
+   "wf"
+  ],
+  "telegram_message_id": 187
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "01:00",
+  "kind": "offer",
+  "id": "cce4b3fa-9885-4598-9ad9-c348b6b96c14",
+  "store": "mercadolivre",
+  "external_id": "MLB7910917552",
+  "code": null,
+  "title": "Fone Bluetooth Tradutor Ai Esportivo Gancho Preto Masculino Preto",
+  "tokens": [
+   "ai",
+   "bluetooth",
+   "esportivo",
+   "fone",
+   "gancho",
+   "masculino",
+   "preto",
+   "tradutor"
+  ],
+  "telegram_message_id": 188
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "01:00",
+  "kind": "offer",
+  "id": "cd745de7-7fb9-415c-9455-ff19a7f8b1ba",
+  "store": "shopee",
+  "external_id": "1579353989.58206209035",
+  "code": null,
+  "title": "Espelho Verona Oval Base Reta Corpo Inteiro Com Moldura em Couro Premium 120x50 Sala Quarto",
+  "tokens": [
+   "120x50",
+   "base",
+   "corpo",
+   "couro",
+   "espelho",
+   "inteiro",
+   "moldura",
+   "oval",
+   "premium",
+   "quarto",
+   "reta",
+   "sala",
+   "verona"
+  ],
+  "telegram_message_id": 189
  }
 ]
