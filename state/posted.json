@@ -1828,5 +1828,48 @@
    "switch"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "12:30",
+  "type": "offer",
+  "id": "25c8872d-dd34-45da-b713-30196e42babc",
+  "store": "shopee",
+  "external_id": "1146529360.58166421663",
+  "code": null,
+  "title": "Espelho Retangular com Moldura em Couro Decorativo para Hall Closet Quarto, 100x35 90x40",
+  "tokens": [
+   "100x35",
+   "90x40",
+   "closet",
+   "couro",
+   "decorativo",
+   "espelho",
+   "hall",
+   "moldura",
+   "quarto",
+   "retangular"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "12:30",
+  "type": "story",
+  "id": "d6415f41-760a-4b8e-a399-2bfed8900162",
+  "store": "mercadolivre",
+  "external_id": "MLB81067646",
+  "code": null,
+  "title": "Fone de Ouvido oraimo Bluetooth Cancelamento de Ruído(ANC)",
+  "tokens": [
+   "anc",
+   "bluetooth",
+   "cancelamento",
+   "fone",
+   "oraimo",
+   "ouvido",
+   "ruido"
+  ],
+  "dry_run": false
  }
 ]

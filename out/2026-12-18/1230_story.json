@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "slot": "12:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-18/1230_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/1230_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "d6415f41-760a-4b8e-a399-2bfed8900162",
+  "store": "mercadolivre",
+  "external_id": "MLB81067646",
+  "title": "Fone de Ouvido oraimo Bluetooth Cancelamento de Ruído(ANC)",
+  "price": 195.7,
+  "old_price": 629.17,
+  "discount_pct": 69,
+  "savings": 433.47,
+  "trend": null,
+  "score": 476.0
+ },
+ "status": "pending_publish"
+}
