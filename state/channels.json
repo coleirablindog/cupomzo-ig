@@ -4433,5 +4433,91 @@
    "vonder"
   ],
   "telegram_message_id": 193
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "05:58",
+  "kind": "offer",
+  "id": "e8522c62-3a6e-42b2-8f3a-c77d274be70e",
+  "store": "mercadolivre",
+  "external_id": "MLB79386651",
+  "code": null,
+  "title": "Fone Bluetooth Open Ear Clip Esportivo Sem Fio para Academia e Corrida Monoise Q15 4 Microfones ENC Graves Potentes…",
+  "tokens": [
+   "academia",
+   "bluetooth",
+   "clip",
+   "corrida",
+   "ear",
+   "enc",
+   "esportivo",
+   "fio",
+   "fone",
+   "graves",
+   "microfones",
+   "monoise",
+   "open",
+   "potentes",
+   "q15",
+   "sem"
+  ],
+  "telegram_message_id": 194
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "05:58",
+  "kind": "offer",
+  "id": "71883a05-4a47-4aa4-bd0b-70191e4e8291",
+  "store": "amazon",
+  "external_id": "B08R91NTHY",
+  "code": null,
+  "title": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
+  "tokens": [
+   "12l",
+   "220v",
+   "air",
+   "fritadeira",
+   "fryer",
+   "pfr2200p",
+   "philco",
+   "pt"
+  ],
+  "telegram_message_id": 195
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "05:58",
+  "kind": "offer",
+  "id": "3273e661-c794-4e73-b073-c913649b20ae",
+  "store": "mercadolivre",
+  "external_id": "MLB36753783",
+  "code": null,
+  "title": "Cooktop De Indução Pctq1 Função Turbo 4 Bocas Philco",
+  "tokens": [
+   "bocas",
+   "cooktop",
+   "funcao",
+   "inducao",
+   "pctq1",
+   "philco",
+   "turbo"
+  ],
+  "telegram_message_id": 196
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "05:58",
+  "kind": "offer",
+  "id": "9e367a87-cc4b-4df0-8b84-5d40e627449e",
+  "store": "amazon",
+  "external_id": "B0FJT5N7WF",
+  "code": null,
+  "title": "NBA 2K26 - PlayStation 5",
+  "tokens": [
+   "2k26",
+   "nba",
+   "playstation"
+  ],
+  "telegram_message_id": 197
  }
 ]
