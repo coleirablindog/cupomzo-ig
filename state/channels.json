@@ -4963,5 +4963,74 @@
    "off"
   ],
   "telegram_message_id": 216
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:40",
+  "kind": "offer",
+  "id": "bd39a15b-6636-4f2d-a6b3-337e85374fb9",
+  "store": "mercadolivre",
+  "external_id": "MLB44009823",
+  "code": null,
+  "title": "Cooktop Fit Line Fischer 4 Bocas Chama Rapida Trempe Iron Vidro Preto",
+  "tokens": [
+   "bocas",
+   "chama",
+   "cooktop",
+   "fischer",
+   "fit",
+   "iron",
+   "line",
+   "preto",
+   "rapida",
+   "trempe",
+   "vidro"
+  ],
+  "telegram_message_id": 217
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:40",
+  "kind": "offer",
+  "id": "da90742d-ffc2-4533-8bb3-346085696023",
+  "store": "amazon",
+  "external_id": "B0GVSYZJ4W",
+  "code": null,
+  "title": "Celular Samsung Galaxy A37 5G, 256GB, 8GB, 50MP Tela 6.7\" - Lavanda",
+  "tokens": [
+   "256gb",
+   "50mp",
+   "5g",
+   "8gb",
+   "a37",
+   "celular",
+   "galaxy",
+   "lavanda",
+   "samsung",
+   "tela"
+  ],
+  "telegram_message_id": 218
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "09:40",
+  "kind": "offer",
+  "id": "b51818ae-61d2-4679-8047-80f70ad0f854",
+  "store": "mercadolivre",
+  "external_id": "MLB35142061",
+  "code": null,
+  "title": "Impressora 3d Creality Ender-3 V3 Se Fdm 250mm/s Impressão",
+  "tokens": [
+   "250mm",
+   "3d",
+   "creality",
+   "ender",
+   "fdm",
+   "impressao",
+   "impressora",
+   "se",
+   "v3"
+  ],
+  "telegram_message_id": 219
  }
 ]
