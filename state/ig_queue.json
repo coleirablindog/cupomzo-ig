@@ -346,7 +346,9 @@
      "discount_pct": 63
     }
    ],
-   "status": "pending"
+   "status": "skipped_price_changed",
+   "skipped_at": "2026-12-18T16:10:24-03:00",
+   "note": "0ae8d959-32a3-45b7-b42d-ed3da6dd311c price 192.85 -> 190.0"
   },
   {
    "id": "2026-12-17-reel4",
