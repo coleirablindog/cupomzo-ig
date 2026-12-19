@@ -7069,5 +7069,75 @@
    "ventilador"
   ],
   "telegram_message_id": 307
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "23:00",
+  "kind": "offer",
+  "id": "f5266f22-6925-4679-8660-9d39f0623712",
+  "store": "mercadolivre",
+  "external_id": "MLB78387952",
+  "code": null,
+  "title": "Robô Aspirador e Passa Pano Anker eufy C28 Rolo HydroJet Autolimpante Escova Dupla Espiral Antiembaraço LiDAR IA Evita…",
+  "tokens": [
+   "anker",
+   "antiembaraco",
+   "aspirador",
+   "autolimpante",
+   "c28",
+   "dupla",
+   "escova",
+   "espiral",
+   "eufy",
+   "evita",
+   "hydrojet",
+   "ia",
+   "lidar",
+   "pano",
+   "passa",
+   "robo",
+   "rolo"
+  ],
+  "telegram_message_id": 308
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "23:00",
+  "kind": "offer",
+  "id": "1089303a-35f1-47ff-90b5-e6596ce41e44",
+  "store": "shopee",
+  "external_id": "1628808691.58217427489",
+  "code": null,
+  "title": "Espelho Orgânico Grande 120x50 Lapidado Com Suporte Invisível Florence",
+  "tokens": [
+   "120x50",
+   "espelho",
+   "florence",
+   "grande",
+   "invisivel",
+   "lapidado",
+   "organico",
+   "suporte"
+  ],
+  "telegram_message_id": 309
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "23:00",
+  "kind": "coupon",
+  "id": "amazon-auto-73580",
+  "store": "amazon",
+  "external_id": null,
+  "code": null,
+  "title": "Garanta 20% OFF em Brinquedos com cupom Amazon",
+  "tokens": [
+   "20",
+   "amazon",
+   "brinquedos",
+   "cupom",
+   "garanta",
+   "off"
+  ],
+  "telegram_message_id": 310
  }
 ]
