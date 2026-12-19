@@ -2021,5 +2021,25 @@
    "sdssda3n"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "22:47",
+  "type": "offer",
+  "id": "a9bd3214-acd6-4a6c-9f0c-233336f96bc6",
+  "store": "amazon",
+  "external_id": "B0DGMFW4VB",
+  "code": null,
+  "title": "Apple iPhone 16 Plus (256 GB) – Branco",
+  "tokens": [
+   "16",
+   "256",
+   "apple",
+   "branco",
+   "gb",
+   "iphone",
+   "plus"
+  ],
+  "dry_run": false
  }
 ]
