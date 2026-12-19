@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "21:00",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "7662672c-70cf-432f-b6a5-5093725386eb",
+   "external_id": "MLB61376155",
+   "code": null,
+   "title": "Fone de Ouvido In-Ear Oraolo IE03 TWS Bluetooth com Display LED e IPX6",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone de Ouvido In-Ear Oraolo IE03 TWS Bluetooth com Display LED e IPX6!</b>\n\n💰 De <s>R$ 300,00</s> por <b>R$ 68,99</b>\n\n🔗 https://meli.la/1DkQtVy\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 296
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "c4a96160-ee51-4aa0-82d7-340f31316c0a",
+   "external_id": "B0CP6CR795",
+   "code": null,
+   "title": "Apple iPhone 15 (128 GB) — Azul",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Apple iPhone 15 (128 GB) — Azul!</b>\n\n💰 De <s>R$ 5.999,00</s> por <b>R$ 3.499,00</b>\n\n🔗 https://cupomzo.com.br/r/FqW4o\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 297
+    }
+   }
+  },
+  {
+   "kind": "coupon",
+   "store": "mercadolivre",
+   "id": "mercadolivre-baratoagora",
+   "external_id": null,
+   "code": "BARATOAGORA",
+   "title": "Cupom Mercado Livre: 30% OFF (até R$ 500) em Casa, Esportes e mais",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n🔥 <b>Cupom Mercado Livre em Casa, Esportes e mais</b>\n\n🏷️ <b>30% OFF</b>\n\nCupom: <code>BARATOAGORA</code>\n\nResgate aqui: https://cupomzo.com.br/ir/cupom/mercadolivre-baratoagora\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 298
+    }
+   }
+  }
+ ]
+}

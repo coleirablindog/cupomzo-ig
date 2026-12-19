@@ -6797,5 +6797,71 @@
    "switch"
   ],
   "telegram_message_id": 295
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21:00",
+  "kind": "offer",
+  "id": "7662672c-70cf-432f-b6a5-5093725386eb",
+  "store": "mercadolivre",
+  "external_id": "MLB61376155",
+  "code": null,
+  "title": "Fone de Ouvido In-Ear Oraolo IE03 TWS Bluetooth com Display LED e IPX6",
+  "tokens": [
+   "bluetooth",
+   "display",
+   "ear",
+   "fone",
+   "ie03",
+   "in",
+   "ipx6",
+   "led",
+   "oraolo",
+   "ouvido",
+   "tws"
+  ],
+  "telegram_message_id": 296
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21:00",
+  "kind": "offer",
+  "id": "c4a96160-ee51-4aa0-82d7-340f31316c0a",
+  "store": "amazon",
+  "external_id": "B0CP6CR795",
+  "code": null,
+  "title": "Apple iPhone 15 (128 GB) — Azul",
+  "tokens": [
+   "128",
+   "15",
+   "apple",
+   "azul",
+   "gb",
+   "iphone"
+  ],
+  "telegram_message_id": 297
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21:00",
+  "kind": "coupon",
+  "id": "mercadolivre-baratoagora",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "BARATOAGORA",
+  "title": "Cupom Mercado Livre: 30% OFF (até R$ 500) em Casa, Esportes e mais",
+  "tokens": [
+   "30",
+   "500",
+   "ate",
+   "casa",
+   "cupom",
+   "esportes",
+   "livre",
+   "mais",
+   "mercado",
+   "off"
+  ],
+  "telegram_message_id": 298
  }
 ]
