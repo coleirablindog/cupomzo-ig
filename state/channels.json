@@ -7381,5 +7381,18 @@
    "watch8"
   ],
   "telegram_message_id": 320
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "08:08",
+  "kind": "coupon",
+  "id": "mercadolivre-jc-bhdjebu",
+  "store": "mercadolivre",
+  "external_id": null,
+  "code": "BHDJEBU",
+  "title": "Cupom Mercado Livre: 20% OFF em Entregas Full acima de R$ 119",
+  "tokens": [],
+  "telegram_message_id": 321,
+  "source": "juaocupons"
  }
 ]
