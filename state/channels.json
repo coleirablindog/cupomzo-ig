@@ -6937,5 +6937,63 @@
    "w51"
   ],
   "telegram_message_id": 301
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21:40",
+  "kind": "offer",
+  "id": "0d8d940d-5ee0-4192-9c25-d4b5472acb84",
+  "store": "mercadolivre",
+  "external_id": "MLB26578444",
+  "code": null,
+  "title": "Secador de cabelo TaiffClássica Style prata",
+  "tokens": [
+   "cabelo",
+   "prata",
+   "secador",
+   "style",
+   "taiffclassica"
+  ],
+  "telegram_message_id": 302
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21:40",
+  "kind": "offer",
+  "id": "755f6106-8501-45b3-b13e-246340830f95",
+  "store": "amazon",
+  "external_id": "B0GMRWN4YR",
+  "code": null,
+  "title": "Tênis Glide Osklen Masculino",
+  "tokens": [
+   "glide",
+   "masculino",
+   "osklen",
+   "tenis"
+  ],
+  "telegram_message_id": 303
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21:40",
+  "kind": "offer",
+  "id": "256a380c-a299-4f41-8b23-a0dd1dcd7b3a",
+  "store": "mercadolivre",
+  "external_id": "MLB66912953",
+  "code": null,
+  "title": "Drone M3 Tela Mini Portátil Com Dupla Câmera Dupla Wifi Hd Preto",
+  "tokens": [
+   "camera",
+   "drone",
+   "dupla",
+   "hd",
+   "m3",
+   "mini",
+   "portatil",
+   "preto",
+   "tela",
+   "wifi"
+  ],
+  "telegram_message_id": 304
  }
 ]
