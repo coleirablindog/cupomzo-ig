@@ -6863,5 +6863,79 @@
    "off"
   ],
   "telegram_message_id": 298
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21:20",
+  "kind": "offer",
+  "id": "6fd1ff36-95ed-46ce-a6b9-a539d7b87cd8",
+  "store": "mercadolivre",
+  "external_id": "MLB46512751",
+  "code": null,
+  "title": "Fone de Ouvido Monster E22 Clip-ear Bluetooth 5.3 com Case de Carregamento",
+  "tokens": [
+   "bluetooth",
+   "carregamento",
+   "case",
+   "clip",
+   "e22",
+   "ear",
+   "fone",
+   "monster",
+   "ouvido"
+  ],
+  "telegram_message_id": 299
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21:20",
+  "kind": "offer",
+  "id": "e2f1c790-f7f4-4bca-962c-45a0a432aa5d",
+  "store": "amazon",
+  "external_id": "B0DCLNM6ZY",
+  "code": null,
+  "title": "WAAW by ALOK Caixa de Som HYPERBOOM 1000 Bluetooth, À Prova D'Água, Até 12h de Autonomia, Tecnologia TWS, 180W RMS",
+  "tokens": [
+   "1000",
+   "12h",
+   "180w",
+   "agua",
+   "alok",
+   "ate",
+   "autonomia",
+   "bluetooth",
+   "by",
+   "caixa",
+   "hyperboom",
+   "prova",
+   "rms",
+   "som",
+   "tecnologia",
+   "tws",
+   "waaw"
+  ],
+  "telegram_message_id": 300
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21:20",
+  "kind": "offer",
+  "id": "6cd035f4-fa23-4f8e-9911-0172c7a167fc",
+  "store": "mercadolivre",
+  "external_id": "MLB50664499",
+  "code": null,
+  "title": "Fone de Ouvido Bluetooth Monster W51 para Música e Chamadas Com Graves Profundos",
+  "tokens": [
+   "bluetooth",
+   "chamadas",
+   "fone",
+   "graves",
+   "monster",
+   "musica",
+   "ouvido",
+   "profundos",
+   "w51"
+  ],
+  "telegram_message_id": 301
  }
 ]

@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "21:20",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "6fd1ff36-95ed-46ce-a6b9-a539d7b87cd8",
+   "external_id": "MLB46512751",
+   "code": null,
+   "title": "Fone de Ouvido Monster E22 Clip-ear Bluetooth 5.3 com Case de Carregamento",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone de Ouvido Monster E22 Clip-ear Bluetooth 5.3!</b>\n\n💰 De <s>R$ 300,00</s> por <b>R$ 69,99</b>\n\n🔗 https://meli.la/1FZzSb1\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 299
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "e2f1c790-f7f4-4bca-962c-45a0a432aa5d",
+   "external_id": "B0DCLNM6ZY",
+   "code": null,
+   "title": "WAAW by ALOK Caixa de Som HYPERBOOM 1000 Bluetooth, À Prova D'Água, Até 12h de Autonomia, Tecnologia TWS, 180W RMS",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>WAAW by ALOK Caixa de Som HYPERBOOM 1000 Bluetooth, À Prova D'Água!</b>\n\n💰 De <s>R$ 1.899,90</s> por <b>R$ 1.129,55</b>\n\n🔗 https://cupomzo.com.br/r/KSkAL\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 300
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "6cd035f4-fa23-4f8e-9911-0172c7a167fc",
+   "external_id": "MLB50664499",
+   "code": null,
+   "title": "Fone de Ouvido Bluetooth Monster W51 para Música e Chamadas Com Graves Profundos",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Fone de Ouvido Bluetooth Monster W51 para Música e Chamadas!</b>\n\n💰 De <s>R$ 300,00</s> por <b>R$ 69,99</b>\n\n🔗 https://meli.la/32CzwUA\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 301
+    }
+   }
+  }
+ ]
+}
