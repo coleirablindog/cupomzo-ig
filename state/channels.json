@@ -7280,5 +7280,106 @@
    "sem"
   ],
   "telegram_message_id": 316
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "05:29",
+  "kind": "offer",
+  "id": "4451dfe8-e5d6-46bb-a756-a300cb4d564d",
+  "store": "mercadolivre",
+  "external_id": "MLB62802757",
+  "code": null,
+  "title": "Headset Gamer 2.4GHz 5.3GHz com Microfone Fone de Ouvido Bluetooth Sem Fio PS5 PC XBOX Adaptador Receptor 7.1 LED RGB…",
+  "tokens": [
+   "3ghz",
+   "4ghz",
+   "adaptador",
+   "bluetooth",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "led",
+   "microfone",
+   "ouvido",
+   "pc",
+   "ps5",
+   "receptor",
+   "rgb",
+   "sem",
+   "xbox"
+  ],
+  "telegram_message_id": 317
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "05:29",
+  "kind": "offer",
+  "id": "34ab8dc9-7803-4a25-b74d-ac4a64f2d5ae",
+  "store": "amazon",
+  "external_id": "B0F2JMYPQ9",
+  "code": null,
+  "title": "WAP Parafusadeira e Furadeira de Impacto WF 12K4.2 3/8\" 12V",
+  "tokens": [
+   "12k4",
+   "12v",
+   "furadeira",
+   "impacto",
+   "parafusadeira",
+   "wap",
+   "wf"
+  ],
+  "telegram_message_id": 318
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "05:29",
+  "kind": "offer",
+  "id": "4cc4a33f-1748-4c8b-ae1c-19748fe44b7a",
+  "store": "mercadolivre",
+  "external_id": "MLB81167615",
+  "code": null,
+  "title": "Monster Ac530 Fone de Ouvido Bluetooth TWS 6.0 IA Sem Fio Tradução AI Bass Potente de Autonomia Intra Auricular IPX5…",
+  "tokens": [
+   "ac530",
+   "ai",
+   "auricular",
+   "autonomia",
+   "bass",
+   "bluetooth",
+   "fio",
+   "fone",
+   "ia",
+   "intra",
+   "ipx5",
+   "monster",
+   "ouvido",
+   "potente",
+   "sem",
+   "traducao",
+   "tws"
+  ],
+  "telegram_message_id": 319
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "05:29",
+  "kind": "offer",
+  "id": "d34ee3dd-d901-4aea-b8b9-5901c48f702a",
+  "store": "amazon",
+  "external_id": "B0FDX5NC1G",
+  "code": null,
+  "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+  "tokens": [
+   "40mm",
+   "ai",
+   "bt",
+   "galaxy",
+   "grafite",
+   "samsung",
+   "smartwatch",
+   "watch8"
+  ],
+  "telegram_message_id": 320
  }
 ]
