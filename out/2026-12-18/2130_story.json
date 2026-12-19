@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "slot": "21:30",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-18/2130_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/2130_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "f275c183-8a4c-4a2d-82d7-8cc2a09d841a",
+  "store": "amazon",
+  "external_id": "B0CN3PBS2Z",
+  "title": "SanDisk SDSSDA3N-500G-G26 Memória Interna 500GB",
+  "price": 594.79,
+  "old_price": 1160.71,
+  "discount_pct": 49,
+  "savings": 565.92,
+  "trend": null,
+  "score": 396.0
+ },
+ "status": "pending_publish"
+}

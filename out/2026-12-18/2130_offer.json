@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-18",
+ "slot": "21:30",
+ "type": "offer",
+ "dry_run": false,
+ "image": "out/2026-12-18/2130_offer.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-18/2130_offer.jpg",
+ "caption": "Fone com tradução simultânea por IA? Isso existe! 🤯 MONOISE P-G2 Pro: open ear, Bluetooth 6.0, perfeito pra corrida e treino. Saiu de R$ 699 e tá R$ 223,68 agora. Economia de R$ 475! Link na bio ou cupomzo.com.br 🎧 Preços e disponibilidade podem mudar a qualquer momento.\n\n#promocao #achadinhos #cupomdedesconto #fonedeouvidoai #fonebluetooth #esportes #corrida #academia #mercadolivre #ofertas #desconto #cupomzo #acheincrivel",
+ "item": {
+  "id": "2a2def0e-0753-4d60-909e-f6fa42336077",
+  "store": "mercadolivre",
+  "external_id": "MLB81498028",
+  "title": "Fone de Ouvido com Tradução Simultânea por IA MONOISE P-G2 Pro Sem Fio Open Ear para Corrida Bluetooth 6.0 4…",
+  "price": 223.68,
+  "old_price": 699.0,
+  "discount_pct": 68,
+  "savings": 475.32,
+  "trend": null,
+  "score": 472.0,
+  "code": null,
+  "discount_text": null,
+  "expires_at": null
+ },
+ "claude_usage": {
+  "input_tokens": 3120,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 303,
+  "service_tier": "standard",
+  "inference_geo": "not_available",
+  "speed": "standard"
+ },
+ "log": [
+  "run 2026-12-18 21:30 kind=offer dry_run=False model=claude-haiku-4-5-20251001",
+  "ERR https://www.amazon.com.br/gp/bestsellers/ captcha page",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/ captcha page",
+  "ERR https://www.amazon.com.br/gp/bestsellers/fashion captcha page",
+  "ERR https://www.amazon.com.br/gp/movers-and-shakers/fashion captcha page",
+  "ERR https://www.amazon.com.br/gp/bestsellers/books captcha page",
+  "OK   0 https://www.amazon.com.br/gp/movers-and-shakers/books",
+  "BLOCKED https://api.mercadolibre.com/trends/MLB (403 / suspicious-traffic wall)",
+  "SKIP shopee (JS-only SPA, no public data without login)",
+  "site: 1202 products with photo, 131 active coupons; amazon trending asins: 0",
+  "claude usage claude-haiku-4-5-20251001 3120 in 303 out"
+ ],
+ "status": "pending_publish"
+}

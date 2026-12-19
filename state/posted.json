@@ -1974,5 +1974,52 @@
    "switch"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21:30",
+  "type": "offer",
+  "id": "2a2def0e-0753-4d60-909e-f6fa42336077",
+  "store": "mercadolivre",
+  "external_id": "MLB81498028",
+  "code": null,
+  "title": "Fone de Ouvido com Tradução Simultânea por IA MONOISE P-G2 Pro Sem Fio Open Ear para Corrida Bluetooth 6.0 4…",
+  "tokens": [
+   "bluetooth",
+   "corrida",
+   "ear",
+   "fio",
+   "fone",
+   "g2",
+   "ia",
+   "monoise",
+   "open",
+   "ouvido",
+   "pro",
+   "sem",
+   "simultanea",
+   "traducao"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "21:30",
+  "type": "story",
+  "id": "f275c183-8a4c-4a2d-82d7-8cc2a09d841a",
+  "store": "amazon",
+  "external_id": "B0CN3PBS2Z",
+  "code": null,
+  "title": "SanDisk SDSSDA3N-500G-G26 Memória Interna 500GB",
+  "tokens": [
+   "500g",
+   "500gb",
+   "g26",
+   "interna",
+   "memoria",
+   "sandisk",
+   "sdssda3n"
+  ],
+  "dry_run": false
  }
 ]
