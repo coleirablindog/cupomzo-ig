@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "time": "22:40",
+ "forced": false,
+ "repost": false,
+ "offers": [
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "87933d72-8d67-455b-bebd-676de847e498",
+   "external_id": "MLB7983176576",
+   "code": null,
+   "title": "Ventilador 50cm De Teto Led App Temperatura Cor Ajustável 50 Cm Branco 85/265v 7",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Ventilador 50cm De Teto Led App Temperatura Cor Ajustável 50 Cm!</b>\n\n💰 De <s>R$ 1.199,00</s> por <b>R$ 539,54</b>\n\n🔗 https://meli.la/2zxgDRy\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 305
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "amazon",
+   "id": "68987cf7-be38-4437-9cfa-f5c545ec20ee",
+   "external_id": "B0FR6PC1FB",
+   "code": null,
+   "title": "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+   "caption": "🏷️ <b>AMAZON</b>\n\n⚡ <b>Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses!</b>\n\n💰 De <s>R$ 2.699,90</s> por <b>R$ 1.849,90</b>\n\n🔗 https://cupomzo.com.br/r/RfE2g\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 306
+    }
+   }
+  },
+  {
+   "kind": "offer",
+   "store": "mercadolivre",
+   "id": "79a903fd-831e-4e81-b19c-5d106f020085",
+   "external_id": "MLB7334825366",
+   "code": null,
+   "title": "Ventilador De Teto Led 50cm 3 Cores Smart Controle Remoto 50 Cm Branco 85/265v 7",
+   "caption": "🏷️ <b>MERCADO LIVRE</b>\n\n⚡ <b>Ventilador De Teto Led 50cm 3 Cores Smart Controle Remoto 50 Cm!</b>\n\n💰 De <s>R$ 1.199,00</s> por <b>R$ 539,54</b>\n\n🔗 https://meli.la/1RqpprJ\n\n📣 Anúncio\n\n⚠️ Oferta por tempo limitado.",
+   "results": {
+    "telegram": {
+     "ok": true,
+     "message_id": 307
+    }
+   }
+  }
+ ]
+}

@@ -6995,5 +6995,79 @@
    "wifi"
   ],
   "telegram_message_id": 304
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "22:40",
+  "kind": "offer",
+  "id": "87933d72-8d67-455b-bebd-676de847e498",
+  "store": "mercadolivre",
+  "external_id": "MLB7983176576",
+  "code": null,
+  "title": "Ventilador 50cm De Teto Led App Temperatura Cor Ajustável 50 Cm Branco 85/265v 7",
+  "tokens": [
+   "265v",
+   "50",
+   "50cm",
+   "85",
+   "ajustavel",
+   "app",
+   "branco",
+   "cor",
+   "led",
+   "temperatura",
+   "teto",
+   "ventilador"
+  ],
+  "telegram_message_id": 305
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "22:40",
+  "kind": "offer",
+  "id": "68987cf7-be38-4437-9cfa-f5c545ec20ee",
+  "store": "amazon",
+  "external_id": "B0FR6PC1FB",
+  "code": null,
+  "title": "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+  "tokens": [
+   "assinatura",
+   "bros",
+   "bundle",
+   "mario",
+   "meses",
+   "nintendo",
+   "oled",
+   "online",
+   "super",
+   "switch",
+   "wonder"
+  ],
+  "telegram_message_id": 306
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "22:40",
+  "kind": "offer",
+  "id": "79a903fd-831e-4e81-b19c-5d106f020085",
+  "store": "mercadolivre",
+  "external_id": "MLB7334825366",
+  "code": null,
+  "title": "Ventilador De Teto Led 50cm 3 Cores Smart Controle Remoto 50 Cm Branco 85/265v 7",
+  "tokens": [
+   "265v",
+   "50",
+   "50cm",
+   "85",
+   "branco",
+   "controle",
+   "cores",
+   "led",
+   "remoto",
+   "smart",
+   "teto",
+   "ventilador"
+  ],
+  "telegram_message_id": 307
  }
 ]
