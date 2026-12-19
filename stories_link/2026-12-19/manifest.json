@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-19",
+ "note": "link = cupomzo.com.br/ir/<id> (redirects to the store)",
+ "stories": [
+  {
+   "image": "1_1100.jpg",
+   "link": "https://cupomzo.com.br/ir/9abc9b38-a0fb-4ae0-a193-2c809753b9de",
+   "suggested_time": "2026-12-19T11:00:00-03:00",
+   "store": "amazon",
+   "title": "LEGO Set Icons 10330 McLaren MP4/4 e Ayrton Senna 693 peças",
+   "price": 375.33,
+   "old_price": 799.99,
+   "discount_pct": 53,
+   "link_sticker_text": "Ver oferta"
+  },
+  {
+   "image": "2_1600.jpg",
+   "link": "https://cupomzo.com.br/ir/a19425eb-e670-41d0-894f-56eb02dd3821",
+   "suggested_time": "2026-12-19T16:00:00-03:00",
+   "store": "mercadolivre",
+   "title": "Fone De Ouvido headset Gamer Corevo Tt01 headset Sem Fio Bluetooth 80h De Bateria E Microfone Preto",
+   "price": 197.0,
+   "old_price": 622.0,
+   "discount_pct": 68,
+   "link_sticker_text": "Ver oferta"
+  },
+  {
+   "image": "3_2030.jpg",
+   "link": "https://cupomzo.com.br/ir/d97d1ee7-a9af-4e69-b893-23a127378df2",
+   "suggested_time": "2026-12-19T20:30:00-03:00",
+   "store": "amazon",
+   "title": "ROBÔ ASPIRADOR DE PÓ INTELIGENTE XIAOMI H40 COM BASE DE AUTOLIMPEZA 220V, BRANCO (XM879BRA)",
+   "price": 1994.05,
+   "old_price": 3799.99,
+   "discount_pct": 48,
+   "link_sticker_text": "Ver oferta"
+  }
+ ]
+}

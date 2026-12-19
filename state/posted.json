@@ -2041,5 +2041,122 @@
    "plus"
   ],
   "dry_run": false
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "08:00",
+  "type": "offer",
+  "id": "61f96115-278a-43fb-a8d3-ddd92f35f380",
+  "store": "mercadolivre",
+  "external_id": "MLB4916685281",
+  "code": null,
+  "title": "Ventilador De Teto 95cm Led Controle Remoto 6 Velocidades 95 Cm Branco 127/220v 5",
+  "tokens": [
+   "127",
+   "220v",
+   "95",
+   "95cm",
+   "branco",
+   "controle",
+   "led",
+   "remoto",
+   "teto",
+   "velocidades",
+   "ventilador"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "08:00",
+  "type": "story",
+  "id": "d923698c-1549-4c04-90f7-c4d9f8f8bb34",
+  "store": "amazon",
+  "external_id": "B0FMYYGFQF",
+  "code": null,
+  "title": "Troféu Oficial da Copa do Mundo FIFA LEGO Editions Sports",
+  "tokens": [
+   "copa",
+   "editions",
+   "fifa",
+   "lego",
+   "mundo",
+   "oficial",
+   "sports",
+   "trofeu"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "08:00",
+  "type": "story_link",
+  "id": "9abc9b38-a0fb-4ae0-a193-2c809753b9de",
+  "store": "amazon",
+  "external_id": "B0CGY57KKM",
+  "code": null,
+  "title": "LEGO Set Icons 10330 McLaren MP4/4 e Ayrton Senna 693 peças",
+  "tokens": [
+   "10330",
+   "693",
+   "ayrton",
+   "icons",
+   "lego",
+   "mclaren",
+   "mp4",
+   "senna",
+   "set"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "08:00",
+  "type": "story_link",
+  "id": "a19425eb-e670-41d0-894f-56eb02dd3821",
+  "store": "mercadolivre",
+  "external_id": "MLB78824799",
+  "code": null,
+  "title": "Fone De Ouvido headset Gamer Corevo Tt01 headset Sem Fio Bluetooth 80h De Bateria E Microfone Preto",
+  "tokens": [
+   "80h",
+   "bateria",
+   "bluetooth",
+   "corevo",
+   "fio",
+   "fone",
+   "gamer",
+   "headset",
+   "microfone",
+   "ouvido",
+   "preto",
+   "sem",
+   "tt01"
+  ],
+  "dry_run": false
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "08:00",
+  "type": "story_link",
+  "id": "d97d1ee7-a9af-4e69-b893-23a127378df2",
+  "store": "amazon",
+  "external_id": "B0F4JZNGT8",
+  "code": null,
+  "title": "ROBÔ ASPIRADOR DE PÓ INTELIGENTE XIAOMI H40 COM BASE DE AUTOLIMPEZA 220V, BRANCO (XM879BRA)",
+  "tokens": [
+   "220v",
+   "aspirador",
+   "autolimpeza",
+   "base",
+   "branco",
+   "h40",
+   "inteligente",
+   "po",
+   "robo",
+   "xiaomi",
+   "xm879bra"
+  ],
+  "dry_run": false
  }
 ]

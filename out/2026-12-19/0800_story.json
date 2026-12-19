@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-19",
+ "slot": "08:00",
+ "type": "story",
+ "media_type": "STORIES",
+ "dry_run": false,
+ "image": "out/2026-12-19/0800_story.jpg",
+ "image_url": "https://raw.githubusercontent.com/coleirablindog/cupomzo-ig/main/out/2026-12-19/0800_story.jpg",
+ "caption": "",
+ "item": {
+  "id": "d923698c-1549-4c04-90f7-c4d9f8f8bb34",
+  "store": "amazon",
+  "external_id": "B0FMYYGFQF",
+  "title": "Troféu Oficial da Copa do Mundo FIFA LEGO Editions Sports",
+  "price": 749.99,
+  "old_price": 1699.99,
+  "discount_pct": 56,
+  "savings": 950.0,
+  "trend": null,
+  "score": 424.0
+ },
+ "status": "pending_publish"
+}
