@@ -7139,5 +7139,73 @@
    "off"
   ],
   "telegram_message_id": 310
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "23:34",
+  "kind": "offer",
+  "id": "386855af-124e-450c-869c-8319dee294a2",
+  "store": "mercadolivre",
+  "external_id": "MLB67993151",
+  "code": null,
+  "title": "Robô Aspirador Pó S10 Wifi Aplicativo Tuya 10.000Pa Laser Lds Robot Vacuum Cor Branco Bivolt",
+  "tokens": [
+   "000pa",
+   "10",
+   "aplicativo",
+   "aspirador",
+   "bivolt",
+   "branco",
+   "cor",
+   "laser",
+   "lds",
+   "po",
+   "robo",
+   "robot",
+   "s10",
+   "tuya",
+   "vacuum",
+   "wifi"
+  ],
+  "telegram_message_id": 311
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "23:34",
+  "kind": "offer",
+  "id": "3b514347-4a2e-4073-9aed-c617a125630e",
+  "store": "amazon",
+  "external_id": "B0GVSY9479",
+  "code": null,
+  "title": "Celular Samsung Galaxy A57 5g 256GB",
+  "tokens": [
+   "256gb",
+   "5g",
+   "a57",
+   "celular",
+   "galaxy",
+   "samsung"
+  ],
+  "telegram_message_id": 312
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "23:34",
+  "kind": "offer",
+  "id": "f9fc6d32-610b-476e-ba35-2e763b59f2fc",
+  "store": "mercadolivre",
+  "external_id": "MLB46219793",
+  "code": null,
+  "title": "Monster E31-b Fone De Ouvido Esportivo Bluetooth Preto Preto",
+  "tokens": [
+   "bluetooth",
+   "e31",
+   "esportivo",
+   "fone",
+   "monster",
+   "ouvido",
+   "preto"
+  ],
+  "telegram_message_id": 313
  }
 ]
