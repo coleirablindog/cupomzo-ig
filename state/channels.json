@@ -7207,5 +7207,78 @@
    "preto"
   ],
   "telegram_message_id": 313
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "23:41",
+  "kind": "offer",
+  "id": "05134bed-7c34-4125-9cce-77586a01f6d4",
+  "store": "mercadolivre",
+  "external_id": "MLB72899500",
+  "code": null,
+  "title": "Drone Profissional Gt8 Pro 4k Ultra Hd Com Câmera Aérea Desvio Inteligente De Obstáculos Controle Por Gestos Motor Sem…",
+  "tokens": [
+   "4k",
+   "aerea",
+   "camera",
+   "controle",
+   "desvio",
+   "drone",
+   "gestos",
+   "gt8",
+   "hd",
+   "inteligente",
+   "motor",
+   "obstaculos",
+   "pro",
+   "profissional",
+   "sem",
+   "ultra"
+  ],
+  "telegram_message_id": 314
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "23:41",
+  "kind": "offer",
+  "id": "4361a825-bedd-4adc-8bb7-0c55d89dddcc",
+  "store": "shopee",
+  "external_id": "1258554467.29535501772",
+  "code": null,
+  "title": "Jogo de Chave Catraca 40/46 Peças com Caixa de Ferramentas Reversível, Soquetes e Maleta",
+  "tokens": [
+   "40",
+   "46",
+   "caixa",
+   "catraca",
+   "chave",
+   "ferramentas",
+   "jogo",
+   "maleta",
+   "reversivel",
+   "soquetes"
+  ],
+  "telegram_message_id": 315
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "23:41",
+  "kind": "offer",
+  "id": "2d2ebdb3-5a3d-4159-a69a-f297de42081b",
+  "store": "mercadolivre",
+  "external_id": "MLB41109706",
+  "code": null,
+  "title": "Fone de Ouvido Monster E29 Gamer Sem Fio Bluetooth 5.4",
+  "tokens": [
+   "bluetooth",
+   "e29",
+   "fio",
+   "fone",
+   "gamer",
+   "monster",
+   "ouvido",
+   "sem"
+  ],
+  "telegram_message_id": 316
  }
 ]
